@@ -1,0 +1,11 @@
+# Neorg
+
+### Usage (for the everyday neorg user)
+- Modules, what are they and how do I enable them?
+- How do I configure modules?
+
+### For the programmer
+- Writing my own module
+- Inbuilt modules:
+    - `core.autocommands`
+    - `core.keybinds`
