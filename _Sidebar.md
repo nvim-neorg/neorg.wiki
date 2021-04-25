@@ -11,5 +11,5 @@
 ### For the programmer
 - Writing my own module
 - Inbuilt modules:
-    - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/modules/core/Autocommand.md)
-    - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/modules/core/Keybinds.md)
+    - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/Autocommand)
+    - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/Keybinds)
