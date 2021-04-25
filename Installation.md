@@ -97,7 +97,7 @@ use { 'vhyrro/neorg', config = function()
 end}
 ```
 
-All of these configuration options are exactly the same as can be seen in the [default vlog.nvim config](https://github.com/tjdevries/vlog.nvim/blob/master/log.lua#L10). The values you see are the defaults.
+All of these configuration options are exactly the same as can be seen in the [default vlog.nvim config](https://github.com/tjdevries/vlog.nvim/blob/master/log.lua#L10). The values you see are the defaults for neorg.
 
 # Configuring Individual Modules
 Once you have acquainted yourself with all the information above, it's time you learn how to configure each module individually. This is explained in the [Configuring Modules](https://github.com/vhyrro/neorg/wiki/Configuring-Modules) section of the wiki. See you there!

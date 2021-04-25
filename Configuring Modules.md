@@ -1,6 +1,6 @@
 <div align="center">
 
-# Configuring Module in Neorg
+# Configuring Modules in Neorg
 
 A small guide
 
