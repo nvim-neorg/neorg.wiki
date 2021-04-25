@@ -1,4 +1,7 @@
+<div align="center">
 # Neorg
+
+</div>
 
 ### Usage (for the everyday neorg user)
 - Modules, what are they and how do I enable them?
