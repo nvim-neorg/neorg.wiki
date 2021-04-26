@@ -1,12 +1,12 @@
 <div align="center">
 
-# Neorg
+# :star2: Neorg
 
 </div>
 
 ### Usage (for the everyday neorg user)
 - [Modules, what are they and how do I enable them?](https://github.com/vhyrro/neorg/wiki/Installation)
-- How do I configure modules?
+- [How do I configure modules?](https://github.com/vhyrro/neorg/wiki/Configuring-Modules)
 
 ### For the programmer
 - Writing my own module
