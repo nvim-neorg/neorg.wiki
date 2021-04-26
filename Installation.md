@@ -101,3 +101,14 @@ All of these configuration options are exactly the same as can be seen in the [d
 
 # Configuring Individual Modules
 Once you have acquainted yourself with all the information above, it's time you learn how to configure each module individually. This is explained in the [Configuring Modules](https://github.com/vhyrro/neorg/wiki/Configuring-Modules) section of the wiki. See you there!
+
+---
+
+<div align="center">
+
+# Still confused?
+You may be asking yourself a lot of questions like "But why am I learning about modules - shouldn't those be for the programmer?" so I'll reinstantiate it one last time. **Currently there are no features for you yet**, features for you will be available with the 0.1 release. What you're currently learning is how to enable and configure modules and the logger. If you still are confused, then simply ease your mind and wait until 0.1, then all will become clear.
+
+If you are still interested however then continue with the other pages found on the wiki.
+
+</div>

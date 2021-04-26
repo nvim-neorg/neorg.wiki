@@ -6,6 +6,9 @@ Want to know how to properly use neorg? Your answers are contained here.
 
 </div>
 
+# DISCLAIMER:
+Since neorg doesn't have any end-user functionality yet, a portion of the stuff you read here will be purely theoretical. Please keep that in mind as you read these docs.
+
 ---
 
 Table of contents:
