@@ -9,7 +9,7 @@
 - [How do I configure modules?](https://github.com/vhyrro/neorg/wiki/Configuring-Modules)
 
 ### For the programmer
-- Writing my own module
+- [Writing my own module](https://github.com/vhyrro/neorg/wiki/Creating-Modules)
 - Inbuilt modules:
     - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/Autocommands)
     - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/Keybinds)
