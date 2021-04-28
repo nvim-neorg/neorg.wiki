@@ -13,3 +13,4 @@
 - Inbuilt modules:
     - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/Autocommands)
     - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/Keybinds)
+- [Hotswapping modules](https://github.com/vhyrro/neorg/wiki/Hotswapping-Modules)
