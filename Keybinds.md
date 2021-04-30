@@ -73,6 +73,7 @@ require('neorg').setup {
 					["<Leader>oa"] = {
 						name = "my_keybind", -- Make sure to give it the same name
 						mode = "n",
+						prefix = false,
 						opts = { noremap = true, silent = true }
 					}
 				}
