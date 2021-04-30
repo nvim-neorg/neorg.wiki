@@ -40,6 +40,7 @@ test.config.public = {
 		["<Leader>ot"] = {
 			name = "my_keybind",
 			mode = "n",
+			prefix = true,
 			opts = { noremap = true }
 		}
 	}
@@ -52,7 +53,7 @@ The process of defining a keybind is a bit more complex than defining e.g. an au
 
 - The event path - the event path is a bit different here than it is normally. Whenever you receive an event, you're used to the path looking like this: `<module_path>.events.<event_name>`. Here, however, the path looks like this: `<module_path>.events.test.module.<event_name>`. 
 Why is that? Well, the module operates a bit differently under the hood. Whenever I press a key, I only really want the event to be *only* sent to me, right? I wouldn't want some other module snooping on the keypresses my module interacts with. The `core.keybinds` module uses the `neorg.events.send_event()` command under the hood, rather than `neorg.events.broadcast_event()`. This means it needs to know which recipient to send the event to, hence why the path also contains the name of the module. It also allows to differentiate the same potential keybind between several different recipients.
-- The `test.config.public.keybinds` table - this table holds all the keybind definitions. Note that the `name` field is the same as the name of the event you receive through the `on_event` function. The `mode` and `opts` fields should be self-explanatory as they are the arguments passed to `vim.api.nvim_set_keymap()`.
+- The `test.config.public.keybinds` table - this table holds all the keybind definitions. Note that the `name` field is the same as the name of the event you receive through the `on_event` function. The `mode` and `opts` fields should be self-explanatory as they are the arguments passed to `vim.api.nvim_set_keymap()`. The `prefix` variable is explained [in its own section](#using-the-prefix-variable).
 - `event.split_type[2]` - The `split_type` field is the `type` field except split into two. The split point is `.events.`, meaning if the event type is e.g. "core.keybinds.events.test.module.my_keybind" the value of `split_type` will be `{ "core.keybinds", "test.module.my_keybind" }`.
 
 Now, upon pressing `<Leader>ot` you will get the log message "Keybind my_keybind has been pressed!".
@@ -80,4 +81,89 @@ require('neorg').setup {
 	}
 }
 
+```
+
+### Setting a Custom Key Handler
+The key handler is the function that gets invoked everytime we want to actually bind a key. By default, this function is just a wrapper around `vim.api.nvim_set_keymap()`, but you can make it whatever you want - as long as it binds the key, of course. Here's a potential use case: you could make a module that changes this function using the `core.keybinds.public.set_key_handler()` public function and make it call [which-key.nvim](https://github.com/folke/which-key.nvim) instead, meaning you could add descriptions to keybinds! Sounds neat, eh?
+
+The key handler looks like this:
+```lua
+key_handler = function(module_name, keybind, key)
+	module_name (string) - the name of the module whose keybind will be bound to
+	keybind (string) - the actual key (e.g. "<Leader>oid")
+	key (table) - data about the key itself; consists of name, mode and opts fields
+```
+
+Default implementation:
+
+```lua
+key_handler = function(module_name, keybind, key)
+
+	local event_name = module_name .. '.' .. key.name
+	vim.api.nvim_set_keymap(key.mode, keybind, ":lua _neorg_module_keybinds_callback(\"" .. module_name .. "\", \"core.keybinds.events." .. event_name .. "\")<CR>", key.opts)
+
+end
+```
+
+# Using the Prefix Variable
+The `prefix` value is a special value that allows for easier mass rebinding of keybindings.
+
+The value of this variable gets prepended before every keybind that doesn't start with a `<` character.
+
+By default, the `prefix` variable's value is `<Leader>o` (o for "organization"). This variable resides in the `core.keybinds.config.public` table. Let's see how it works:
+
+When defining a keybind, if your keybind doesn't begin with `<`, the value of `prefix` will be prepended as shown in the below code snippet.
+
+```lua
+module.config.public = {
+	keybinds = {
+		["id"] = { -- Will become prefix + id automatically, so by default <Leader>oid
+			name = "insert_date",
+			mode = "n",
+			opts = {}
+		},
+
+		["<C-x>"] = { -- Will stay as <C-x> since the keybind begins with a '<'
+			name = "some_other_thing",
+			mode = "n",
+			opts = {}
+		},
+
+		["rd"] = {
+			name = "remove_date",
+			mode = "n",
+			opts = {},
+			prefix = false -- Force core.keybinds to not prepend prefix (not recommended)
+		},
+
+		["<C-h>"] = {
+			name = "something_else",
+			mode = "n",
+			opts = {},
+			prefix = true -- Force core.keybinds to prepend prefix (not recommended)
+		}
+	}
+}
+```
+
+Since it resides in the public configuration table, it can be overwritten in 2 ways.
+
+First:
+```lua
+require('neorg').setup {
+	load = {
+		["core.keybinds"] = {
+			config = {
+				prefix = "<Leader>n" -- Rebinds the prefix to <Leader>n
+			}
+		},
+	}
+}
+```
+Second:
+```lua
+-- Somewhere within code --
+
+ -- Rebinds the prefix to <Leader>n
+require('neorg').modules.get_module_config("core.keybinds").prefix = "<Leader>n"
 ```
