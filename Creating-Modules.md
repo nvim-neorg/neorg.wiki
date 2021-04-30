@@ -632,6 +632,6 @@ Currently neorg has all the barebones ready for implementing grabbing from githu
 ---
 
 # THE END
-Congratulations! If you are still alive while reading this, then you made it! You should have enough basic knowledge to now extend and bend neorg to your will. For *all* available module tables and function alongside explanations, see [the base file](/lua/neorg/modules/base.lua).
+Congratulations! If you are still alive while reading this, then you made it! You should have enough basic knowledge to now extend and bend neorg to your will. For *all* available module tables and function alongside explanations, see [the base file](https://github.com/Vhyrro/neorg/blob/main/lua/neorg/modules/base.lua).
 
 Thank you so much for reading! :heart:
