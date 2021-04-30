@@ -40,7 +40,7 @@ test.config.public = {
 		["<Leader>ot"] = {
 			name = "my_keybind",
 			mode = "n",
-			prefix = true,
+			prefix = false,
 			opts = { noremap = true }
 		}
 	}
