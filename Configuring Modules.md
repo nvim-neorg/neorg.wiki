@@ -14,7 +14,7 @@ Each module exposes something called the `config` table. This table can be overr
 Let's suppose we have a module called `core.test`. Let's also say it has its own custom github with a README. In that README, the following is said:
 
 > Configuration:
-```
+```lua
 config = {
 
 	my_special_value = true,
