@@ -16,3 +16,4 @@
     - [`core.neorgcmd`](https://github.com/vhyrro/neorg/wiki/Neorg-Command)
 - [Hotswapping modules](https://github.com/vhyrro/neorg/wiki/Hotswapping-Modules)
 - [Difference between module.public and module.config.public](https://github.com/vhyrro/neorg/wiki/Public-vs-Public-Config)
+- [Metamodules](https://github.com/vhyrro/neorg/wiki/Metamodules)
