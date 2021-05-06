@@ -250,15 +250,15 @@ Let's take a look at how we set up neorg. If you've seen the code in the README,
 
 use { 'vhyrro/neorg', config = function()
 
-  require('neorg').setup {
-	  load = {
+require('neorg').setup {
+	load = {
 		...
-	  },
+	},
 
-	  logger = {
+	logger = {
 		level = "trace"
-	  }
-  }
+	}
+}
 
 end}
 
@@ -270,11 +270,11 @@ We're going to modify this to suit our needs, then we will explain what's happen
 
 use { 'vhyrro/neorg', config = function()
 
-    require('neorg').setup {
+require('neorg').setup {
 	load = {
 		["utilities.dateinserter"] = {}
 	},
-    
+
 	logger = {
 		level = "trace"
 	}
@@ -369,7 +369,7 @@ module.events.subscribed = {
 return module
 ```
 
-If you now save the file and enter a new `.org` or `.norg` file, you should see that nothing has changed. That's good! It means that the event is being delivered to your module and your module *only*. No other module will be able to see it.
+If you now enter a new `.org` or `.norg` file, you should see that nothing has changed. That's good! It means that the event is being delivered to your module and your module *only*. No other module will be able to see it.
 
 # Configuration
 Every bit of software needs to be configurable, right? Thankfully neorg allows for exactly that - you can expose your own options to be configurable.
@@ -390,24 +390,26 @@ module.config = {
 }
 ```
 
-We just added a new table to our module - it's called `config`. Inside of this table we will always have **2** subtables - private and public. Whatever you put in private is yours and yours only. It can be used for internal debug options or whatever you don't want the user to dabble with. Whatever you put in public, on the other hand, can be modified by the user at will; it's also exposed to any module wanting to change your behaviour. We expose a simple variable called `enabled`, which will allow the user to toggle the module on and off - kinda useless, but it's nice for a learning experience.
+We just added a new table to our module - it's called `config`. Inside of this table we will always have **2** subtables - private and public. Whatever you put in private is yours and yours only. It can be used for internal debug options or whatever you don't want the user to dabble with. Whatever you put in public, on the other hand, can be modified by the user at will; it's also exposed to any module wanting to change your behaviour. We expose a simple variable called `enabled`, which will allow the user to toggle the module on and off - kinda useless, but it's nice for a learning experience. Remember when I talked about the `public` table? It's recommended you put your functions inside the `module.public` table, and all variables in either `module.config.private` or `module.config.public`.
 
 ### How do we change it?
 If you're a module wanting to query the configuration for a module, you can use the `neorg.modules.get_module_config(module_name)`. It will return `nil` if the module cannot be found, but will return the whole public config table otherwise.
 If you're a regular user, however, you can just change this code:
 
 ```lua
-use { 'Vhyrro/neorg', config = function()
+use { 'vhyrro/neorg', config = function()
 
-    require('neorg').setup {
-       load = {
-         ["utilities.dateinserter"] = {}
-       },
-    
-       logger = {
-         use_console = true
-       }
-    }
+require('neorg').setup {
+
+	load = {
+		["utilities.dateinserter"] = {}
+	},
+
+	logger = {
+		level = "trace"
+	}
+
+}
     
 end}
 ```
@@ -417,19 +419,21 @@ Into this:
 ```lua
 use { 'Vhyrro/neorg', config = function()
 
-    require('neorg').setup {
-       load = {
-         ["utilities.dateinserter"] = { 
-	 	config = { 
-			enabled = false
+require('neorg').setup {
+
+	load = {
+		["utilities.dateinserter"] = {
+			config = {
+				enabled = false
+			}
 		}
-	 }
-       },
-    
-       logger = {
-         use_console = true
-       }
-    }
+	},
+
+	logger = {
+		level = "trace"
+	}
+
+}
     
 end}
 ```
@@ -459,7 +463,7 @@ end
 
 ```
 
-That's it! Let's see whether the changes will take effect. If using packer, make sure to `:PackerCompile` before testing! You should see that on entering any norg file nothing happens. It's cause the user overrode our config options! That's how you expose configuration.
+That's it! Let's see whether the changes will take effect. If using packer, make sure to `:PackerCompile` before testing! You should see that on entering any norg file nothing happens. It's cause the user overrode our `enabled` option! That's how you expose configuration.
 
 # Basics figured out
 Alright! Well done! You've got the basics out of the way, but it's not over yet. We still have some more things to cover, so hold out just a little longer. If it's hard to read so much text for you, imagine how I must've felt writing it, lol.
@@ -535,7 +539,7 @@ module.public = {
 module.events.subscribed = {
 
   ["core.autocommands"] = {
-    insertenter = true
+    insertenter = true -- All autocommands are lowercase
   }
 
 }
