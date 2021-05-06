@@ -90,7 +90,7 @@ Not too crazy, but should be at least a bit more interesting than the stuff we w
 In order to make the module readable by neorg, we have to place it in the correct directory.
 If our module name is to be `utilities.dateinserter`, we need to create the directory `neorg/modules/utilities/dateinserter`.
 
-Locate where your modules are loaded by neorg (you can probably find it in `stdpath('data') .. '/site'`), and enter the directory we specified above. For me the output of pwd is `~/.local/share/nvim/site/pack/packer/start/neorg/lua/modules/utilities/dateinserter`. Inside here let's create a `module.lua` file, this is the file that will get sourced by neorg automatically upon load.
+Locate where your modules are loaded by neorg (you can probably find it in `stdpath('data') .. '/site'`), and enter the directory we specified above. For me the output of pwd is `~/.local/share/nvim/site/pack/packer/start/neorg/lua/neorg/modules/utilities/dateinserter`. Inside here let's create a `module.lua` file, this is the file that will get sourced by neorg automatically upon load.
 
 Here's some example contents, let's go over the file bit by bit:
 
@@ -109,18 +109,19 @@ return module
 
 So... what is there to know about our current bit of code?
 
-At top we provide an explanation about the module - this is important as it lets others know how to use the module and what the module actually does.
+At the top we provide an explanation about the module - this is important as it lets others know how to use the module and what the module actually does.
 
 Next, we require `neorg.modules.base`, which is a file every module needs to include. It contains all the barebones and basic stuff you'll need to create a module for neorg.
 
 Afterwards, we create a local variable `module` with the `neorg.modules.create()` function. This function takes in an **absolute** path to the module. Since our `module.lua` is in `modules/utilities/dateinserter/`, we *need* to pass `utilities.dateinserter` into the create() function. Not doing so will cause a lot of unintended side effects, so try not to lie to a machine, will you now.
 
 ### Adding functionality through neorg callbacks
-The return value of `neorg.modules.create()` is an implementation of a fully fledged neorg module. Let's look at the functions provided to us by neorg and then they are invoked:
+The return value of `neorg.modules.create()` is an implementation of a fully fledged neorg module. Let's look at the functions provided to us by neorg and when they are invoked:
   - `module.setup()` -> the first ever function to be called. The goal of this function is to do some very early setup and to return some basic metadata about our plugin for neorg to parse.
   - `module.load()` -> gets invoked after all dependencies for the module are loaded and after everything is set up and stable - here you can do the serious initialization.
   - `module.on_event(event)` -> triggered whenever an `event` is broadcasted to the module. Events will be talked about more later on.
   - `module.unload()` -> gets invoked whenever the module is unloaded, you can do your cleanup here.
+  - `module.neorg_post_load()` -> gets invoked after *all* neorg modules have been initialized.
  
 So let's add all the barebones!
 
@@ -155,9 +156,16 @@ return module
 Woah, we added quite the bit of stuff now, what's going on?
 
 Let's start with the easiest things first:
-  - The logger - here we require `neorg.external.log`, which gives us a global instance of the logger. Note that the logger is a slightly modified version of [vlog.nvim](https://github.com/tjdevries/vlog.nvim), and you can find the docs there.
+  - The logger - here we require `neorg.external.log`, which gives us a global instance of the logger. Note that the logger is a slightly modified version of [vlog.nvim](https://github.com/tjdevries/vlog.nvim), and you can find the docs there. By default, the neorg logger only logs errors and fatal messages to the console. To change it, make sure to properly configure the logger:
+	```lua
+	require('neorg').setup {
+		logger = {
+			level = "trace" -- Show trace, info, warning, error and fatal messages
+		}
+	}
+	```
   - The `public` table, what is it?
-    - The `public` table is what allows you to expose your own custom functionality to other modules that are loaded - you can put anything in this table, functions, variables, whatever. Note that it's good practice to expose a `module.public.version` variable with the current version stored as a string.
+    - The `public` table is what allows you to expose your own custom functionality to other modules that are loaded - you can put anything in this table, functions, variables, whatever. It's recommended to *only* put functions here though, we'll talk about that in the future. Note that it's good practice to expose a `module.public.version` variable with the current version stored as a string.
     - We add the `insert_datetime` function that will be able to be called from anywhere in the neorg environment, pretty neat!
 
 # Events - an Introduction
@@ -222,7 +230,7 @@ return module
 ```
 
 ### Explanation time!
-What have we added in the above code snippet? Well, first of all, we added a new require statement! Since we're going to be dealing with events now, we'll `require('neorg.events')`. This contains all the important functions regarding creating, broadcasting, manipulating events.
+What have we added in the above code snippet? Well, first of all, we added a new require statement! Since we're going to be dealing with events now, we'll `require('neorg.events')`. This contains all the important functions regarding creating, broadcasting and manipulating events.
 
 We added a new inbuilt function - `module.on_event()`; this function is invoked whenever we receive an event. It just simply logs the event that we received upon receiving it.
 
@@ -240,12 +248,16 @@ Let's take a look at how we set up neorg. If you've seen the code in the README,
 
 ```lua
 
-use { 'Vhyrro/neorg', config = function()
+use { 'vhyrro/neorg', config = function()
 
   require('neorg').setup {
-      load = {
-        ...
-      }
+	  load = {
+		...
+	  },
+
+	  logger = {
+		level = "trace"
+	  }
   }
 
 end}
@@ -256,25 +268,23 @@ We're going to modify this to suit our needs, then we will explain what's happen
 
 ```lua
 
-use { 'Vhyrro/neorg', config = function()
+use { 'vhyrro/neorg', config = function()
 
     require('neorg').setup {
-       load = {
-         ["utilities.dateinserter"] = {}
-       },
+	load = {
+		["utilities.dateinserter"] = {}
+	},
     
-       logger = {
-         use_console = true
-       }
-    }
-    
+	logger = {
+		level = "trace"
+	}
+}
+   
 end}
 
 ```
 
 Here in the `setup` function we configure the modules we would like to load. We do this by setting `["utilities.dateinserter"]` to an empty table. Certain info can be put into this empty table, but we will worry about that later.
-
-Further down we change the settings for the neorg logger. By default logging to the console is disabled, but since we're creating our own test plugin and logging certain things we definitely want this to be set to `true` for our convenience.
 
 ### We should be good to go now!
 To trigger neorg and therefore all the modules defined in the `load` table we need to either enter a `.org` file or a `.norg` file. Entering either one of such files should trigger everything, and you should see the event in the messages down below! To view all of it, type `:messages` into the command bar.
