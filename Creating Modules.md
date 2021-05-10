@@ -623,7 +623,7 @@ First, we require the `core.keybinds` module in the `setup()` function, then we 
 
 Just gonna go off on a small tangent here, but I wanted to let you know that `core.keybinds` uses an inbuilt function called `neorg_post_load()`. What is that, you may ask? It's a function that gets invoked after *all* modules have been initialized and loaded, you can define it yourself, like so: `module.neorg_post_load = function() ...`. 
 
-`core.keybinds` uses this to read every single loaded module's `module.config.public.keybinds` table, and uses the things defined there to create keybinds! That's why it all happens automagically without you having to do something like `module.required["core.keybinds"].add_keybind(...)`. *END OF SMALL TANGENT*
+`core.keybinds` uses this to read every single loaded module's `module.config.public.keybinds` table, and uses the things defined there to create keybinds! That's why it all happens automagically without you having to do something like `module.required["core.keybinds"].add_keybind(...)`. *End of small tangent*
 
 Inside the `module.config.public.keybinds` we define keymaps. The formula looks like so:
 
@@ -641,7 +641,52 @@ Inside the `module.config.public.keybinds` we define keymaps. The formula looks 
 If you look at the `on_event()` function, you can see we're using some magic function called `vim.schedule_wrap`. What's that? If you don't know, it just delays the execution of that function until it is safe for neovim to call. Doing it without this function will result in an error, as `on_event()` calls happen asynchronously.
 
 # Pushing our Modules to Git and Pulling them from There
-Currently neorg has all the barebones ready for implementing grabbing from github, but the actual code that calls `git` is not ready yet. Should be implemented soon though! As more features get implemented, they'll become available here.
+Pushing code to and from GitHub should be very simple - we just need to do some reformatting. Let's begin!
+
+First, let's move all our code into a new directory which is going to be our GitHub repo - I'm going to call it `neorg-dateinserter`. Now let's look at how I'm going to lay out the file tree:
+
+```
+•
+├── neorg
+│   └── modules
+│       └── utilities
+│           └── dateinserter
+│               └── module.lua
+└── README.md
+```
+
+Each module that is pullable from github follows this format - you can have your readme and other files in the root but you must have a neorg directory present for the module to be considered valid.
+Inside that `neorg` directory you must have a `modules` directory, this is where you can place all of your favourite modules.
+
+That's it! You can push your module to github and have a great time. Now we need to pull it.
+
+### Pulling our Module
+In order to pull our module, make sure you have enabled the `core.neorgcmd` module. It comes bundled as part of the `core.defaults` metamodule, so if you're using that you're already set. Don't know what metamodules are? Read about them [here](https://github.com/vhyrro/neorg/wiki/Metamodules).
+
+By default, all of our modules will be stored under `stdpath('cache') .. "/neorg_community_modules"`. This can be changed in the neorg configuration, like so:
+
+```lua
+require('neorg').setup {
+	load = { ... },
+
+	community_module_path = "/my/custom/path"
+}
+```
+Neorg will handle the creation and management of this directory for you, which is neat.
+
+With all that out of the way, we can run `:Neorg install your/repo` (**without** the github.com/ prefix) and hit enter, if all goes according to plan you should get a success message. From that point on your plugin will be installed in the `community_module_path` location!
+You can now load that module as if it were a regular one, like so:
+
+```lua
+require('neorg').setup {
+	load = {
+		["core.defaults"] = {},
+		["utilities.dateinserter"] = {}
+	}
+}
+```
+
+Voila!
 
 ---
 

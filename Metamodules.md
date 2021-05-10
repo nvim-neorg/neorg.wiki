@@ -1,4 +1,4 @@
-# Metamodules - an Introduction (Currently Only in Unstable Branch)
+# Metamodules - an Introduction
 In short, metamodules are special types of modules that can batch together a bunch of different modules into one easy-to-load group.
 Neorg currently has one inbuilt metamodule - `core.defaults`, which houses all the default modules we would want to load into neorg.
 
