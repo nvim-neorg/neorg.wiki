@@ -16,6 +16,7 @@ Table of Contents:
   - [Configuring modules](#configuration)
   - Inbuilt modules:
     - [The core.autocommands module](#coreautocommands)
+	- [Using core.mode to create custom modes](#creating-custom-modes)
     - [The core.keybinds module](#corekeybinds)
   - [Publishing our module to github and downloading it from there](#pushing-our-modules-to-git-and-pulling-them-from-there)
 
@@ -471,6 +472,7 @@ Alright! Well done! You've got the basics out of the way, but it's not over yet.
 ---
 
 # Inbuilt Modules
+
 ## core.autocommands
 Ever wanted to bind an event to an autocommand? Well, maybe it crossed your mind, but I wouldn't imagine it being a dream of yours or something. Anyway, we can do that with neorg's own `core.autocommands` module.
 
@@ -554,13 +556,97 @@ Here we've cut some unnecessary stuff out and left all the important stuff in. I
 
 After enabling the autocommand, we need to listen for it - we do so in the `module.events.subscribed` table. You should know the drill by now. Let's test! If you launch an norg file and enter insert mode you should get the current date and time pasted into your buffer!
 
+## Creating Custom Modes
+Neorg has the ability to isolate select parts of any module with the magic of modes.
+Extend Neovim's modal design and embrace it.
+
+Modules need to support modes, they are not enforced upon developers by default.
+Having to work with modes as an extra layer on top of the whole neorg environment would
+introduce a lot of unnecessary complexity.
+
+Let's take a look at how we can support these modes ourselves and how other modules in the neorg environment
+utilize this feature.
+
+Modes can be added and managed via the `core.mode` module. Let's change up our `utilities.dateinserter` module to add some special support!
+
+```lua
+--[[
+    DATEINSERTER
+    This module is responsible for handling the insertion of date and time into a neorg buffer.
+--]]
+
+require('neorg.modules.base')
+require('neorg.events')
+
+local module = neorg.modules.create("utilities.dateinserter")
+
+module.setup = function()
+	return { success = true, requires = { "core.mode", "core.neorgcmd" } }
+end
+
+module.load = function()
+	module.required["core.mode"].add_mode("our_mode")
+end
+
+module.on_event = function(event)
+	if event.type == "core.mode.events.mode_set" then
+		if event.content.new == "our_mode" then
+			module.public.insert_datetime()
+		end
+	end
+end
+
+module.public = {
+
+	version = "0.4",
+
+	insert_datetime = function()
+		vim.cmd("put =strftime('%c')")
+	end
+
+}
+
+module.events.subscribed = {
+
+	["core.mode"] = {
+		mode_set = true
+	}
+
+}
+
+return module
+```
+
+### Explanation
+`core.mode` exposes two events - `mode_created` and `mode_set`. As the names suggest, `mode_created` is triggered whenever a new mode is created and `mode_set` is triggered whenever a mode is set.
+We only really need `mode_set` in this case, since we only want to track when a mode is set.
+
+Upon receiving any of the 2 events mentioned above, we will retrieve an event with the format below:
+- The `content` table of the event will contain two values, `current` and `new`. In the case of `mode_set`, `current` will be the name of the mode
+before the new mode was set, and `new` will contain the name of the new mode that was just set.
+In the case of `mode_created`, `current` will contain the name of the mode neorg is currently in and `new` will contain the name of the new mode that was just created.
+
+In the `module.load` function we tell `core.mode` to add a new mode to the list of known modes - we call it `our_mode` as an example.
+You may be wondering why we require `core.neorgcmd` alongside `core.mode` in `module.setup()` - let me explain.
+The only way for a user to change the current neorg mode without having to write code is with the `:Neorg` command.
+This walkthrough does not cover the workings of `core.neorgcmd`, [this](https://github.com/vhyrro/neorg/wiki/Neorg-Command) wiki entry does that, but a decent amount of that knowledge isn't necessary here - just know `core.neorgcmd` enables the `:Neorg` command.
+Whenever we add a mode, if `core.mode` detects that `core.neorgcmd` is loaded, it'll add that mode to the autocompletion list for the `:Neorg` command.
+The user can then change the mode using `:Neorg set-mode <mode>` and by tab-completing our mode.
+
+In the `module.on_event` function we say that if the event is `core.mode.events.mode_set` and the new mode
+we have switched to was `our_mode`, then we should paste the current date and time into the buffer.
+Meaning if you run `:Neorg set-mode our_mode`, you should get the current date and time pasted into your buffer, sweet!
+
+Side note: All neorg buffers launch in the `norg` mode on startup.
+
+After reading this, it's time to move on to a practical example of where `core.mode` is utilized fully, it's time to bind some keys! Explore how `core.keybinds` can completely overhaul keybinds depending on the current mode.
+
 ## core.keybinds
 It's time we bind some keys! Keybinds are one of the most important foundations of any plugin as they allow fine control without having to navigate menus to execute a command.
-As always, official documentation for the module can be found here in the `USAGE:` block.
+As always, official documentation for the module can be found [here](https://github.com/vhyrro/neorg/wiki/Keybinds).
 Here's our code for this section, then we'll explain it bit by bit:
 
 ```lua
-
 --[[
     DATEINSERTER
     This module is responsible for handling the insertion of date and time into a neorg buffer.
@@ -583,19 +669,19 @@ end
 
 module.public = {
 
-  version = "0.4",
+	version = "0.5",
 
-  insert_datetime = function()
-    vim.cmd("put =strftime('%c')")
-  end
+	insert_datetime = function()
+		vim.cmd("put =strftime('%c')")
+	end
 
 }
 
 module.events.subscribed = {
 
-  ["core.keybinds"] = {
-    ["utilities.dateinserter.insert_datetime"] = true
-  }
+	["core.keybinds"] = {
+		["utilities.dateinserter.insert_datetime"] = true
+	}
 
 }
 
@@ -603,10 +689,12 @@ module.config.public = {
 
 	keybinds = {
 
-		["<Leader>oid"] = {
-			name = "insert_datetime",
-			mode = "n",
-			opts = { silent = true }
+		all = {
+			["<Leader>oid"] = {
+				name = "insert_datetime",
+				mode = "n",
+				opts = { silent = true }
+			}
 		}
 
 	}
@@ -614,7 +702,6 @@ module.config.public = {
 }
 
 return module
-
 ```
 
 Well, let's give it everything we've got, it's explaining time!
@@ -625,12 +712,47 @@ Just gonna go off on a small tangent here, but I wanted to let you know that `co
 
 `core.keybinds` uses this to read every single loaded module's `module.config.public.keybinds` table, and uses the things defined there to create keybinds! That's why it all happens automagically without you having to do something like `module.required["core.keybinds"].add_keybind(...)`. *End of small tangent*
 
-Inside the `module.config.public.keybinds` we define keymaps. The formula looks like so:
+This code snippet shows where the magic of modes shines. In the `keybinds` table we define a value `all`. This means the keybind we have assigned will work on all neorg modes.
+This, however, isn't preferable. We want to give some breathing room for other developers who create their own modes, correct?
+
+If we prefer, we may want to bind ourselves to only one mode instead. Since neorg always boots into
+`norg` mode, we can write `norg = {` instead of `all = {`. Now whenever we change mode from `norg` to some other mode this keybind
+will get unbound and will get automatically rebound when we enter `norg` mode again.
+
+You can also bind to several modes easily, like so:
+
+```lua
+module.config.public = {
+
+	keybinds = {
+
+		norg = {
+			["<Leader>oid"] = {
+				name = "insert_datetime",
+				mode = "n",
+				opts = { silent = true }
+			}
+		},
+
+		some_other_mode = {
+			["<Leader>something"] = { ... }
+		}
+
+	}
+
+}
+```
+
+Those keybinds will be bound accordingly, as you would expect.
+It's also possible to chain these in a sort of way - if we're in the `norg` mode and we have keybinds
+defined for both `all` and `norg` modes both of those keymaps will be used at the same time - the current mode will always take precedence over
+`all`, meaning if `norg` defines the same keymap as `all` does, the keybind from `norg` will be used.
+
+Inside the `module.config.public.keybinds.<mode>` table we define keymaps. The formula looks like so:
 
 ```lua
 
 ["keybind_here"] = {
-
 	name = "some_name", 	-- The name of the keybind. Make it descriptive
 	mode = "n", 		-- Which mode the keybind should run in, can be 'n', 'v', 'i' etc.
 	opts = {} 		-- Options to pass into vim.api.nvim_set_keymap
