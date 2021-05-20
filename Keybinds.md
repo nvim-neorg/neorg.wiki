@@ -37,11 +37,13 @@ test.events.subscribed = {
 test.config.public = {
 
 	keybinds = {
-		["<Leader>ot"] = {
-			name = "my_keybind",
-			mode = "n",
-			prefix = false,
-			opts = { noremap = true }
+		all = {
+			["<Leader>ot"] = {
+				name = "my_keybind",
+				mode = "n",
+				prefix = false,
+				opts = { noremap = true }
+			}
 		}
 	}
 
@@ -53,10 +55,51 @@ The process of defining a keybind is a bit more complex than defining e.g. an au
 
 - The event path - the event path is a bit different here than it is normally. Whenever you receive an event, you're used to the path looking like this: `<module_path>.events.<event_name>`. Here, however, the path looks like this: `<module_path>.events.test.module.<event_name>`. 
 Why is that? Well, the module operates a bit differently under the hood. Whenever I press a key, I only really want the event to be *only* sent to me, right? I wouldn't want some other module snooping on the keypresses my module interacts with. The `core.keybinds` module uses the `neorg.events.send_event()` command under the hood, rather than `neorg.events.broadcast_event()`. This means it needs to know which recipient to send the event to, hence why the path also contains the name of the module. It also allows to differentiate the same potential keybind between several different recipients.
-- The `test.config.public.keybinds` table - this table holds all the keybind definitions. Note that the `name` field is the same as the name of the event you receive through the `on_event` function. The `mode` and `opts` fields should be self-explanatory as they are the arguments passed to `vim.api.nvim_set_keymap()`. The `prefix` variable is explained [in its own section](#using-the-prefix-variable).
+- The `test.config.public.keybinds.<mode>` table - this table holds all the keybind definitions. Note that the `name` field is the same as the name of the event you receive through the `on_event` function. The `mode` and `opts` fields should be self-explanatory as they are the arguments passed to `vim.api.nvim_set_keymap()`. The `prefix` variable is explained [in its own section](#using-the-prefix-variable). The \<mode\> part will be explained below.
 - `event.split_type[2]` - The `split_type` field is the `type` field except split into two. The split point is `.events.`, meaning if the event type is e.g. "core.keybinds.events.test.module.my_keybind" the value of `split_type` will be `{ "core.keybinds", "test.module.my_keybind" }`.
 
 Now, upon pressing `<Leader>ot` you will get the log message "Keybind my_keybind has been pressed!".
+
+The above code snippet shows where the magic of *modes* shines. Modes are a way to isolate different parts of the neorg environment easily. `core.mode`, the module designed to manage modes, is explained in the Creating Modules file and in its own page.
+
+In the `keybinds` table we define a value `all`. This means the keybind we have assigned will work on all neorg modes.
+This, however, isn't preferable. We want to give some breathing room for other developers who create their own modes, correct?
+
+If we prefer, we may want to bind ourselves to only one mode instead. Since neorg always boots into
+`norg` mode, we can write `norg = {` instead of `all = {`. Now whenever we change mode from `norg` to some other mode this keybind
+will get unbound and will get automatically rebound when we enter `norg` mode again.
+
+You can also bind to several modes easily, like so:
+
+```lua
+module.config.public = {
+
+	keybinds = {
+
+		norg = {
+			["<Leader>ot"] = {
+				name = "my_keybind",
+				mode = "n",
+				prefix = false,
+				opts = { noremap = true }
+			}
+		},
+
+		some_other_mode = {
+			["<Leader>something"] = { ... }
+		}
+
+	}
+
+}
+```
+
+Those keybinds will be bound accordingly, as you would expect.
+It's also possible to chain these in a sort of way - if we're in the `norg` mode and we have keybinds
+defined for both `all` and `norg` modes both of those keymaps will be used at the same time - the current mode will always take precedence over
+`all`, meaning if `norg` defines the same keymap as `all` does, the keybind from `norg` will be used.
+
+To change the current mode as the user of neorg you can run `:Neorg set-mode <mode>` if `core.neorgcmd` is loaded.
 
 ### Configuration
 Since the `keybinds` table *always* resides in the public configuration, it can be modified by any user at any given time. That's what you want keybinds to do, right? You always want them to be remappable. Neorg enforces this behaviour for a better user experience.
@@ -70,11 +113,13 @@ require('neorg').setup {
 		["test.module"] = {
 			config = {
 				keybinds = {
-					["<Leader>oa"] = {
-						name = "my_keybind", -- Make sure to give it the same name
-						mode = "n",
-						prefix = false,
-						opts = { noremap = true, silent = true }
+					norg = {
+						["<Leader>oa"] = {
+							name = "my_keybind", -- Make sure to give it the same name
+							mode = "n",
+							prefix = false,
+							opts = { noremap = true, silent = true }
+						}
 					}
 				}
 			}
@@ -98,12 +143,12 @@ key_handler = function(module_name, keybind, key)
 Default implementation:
 
 ```lua
-key_handler = function(module_name, keybind, key)
+key_bind_handler = function(module_name, keybind, key)
 
 	local event_name = module_name .. '.' .. key.name
-	vim.api.nvim_set_keymap(key.mode, keybind, ":lua _neorg_module_keybinds_callback(\"" .. module_name .. "\", \"core.keybinds.events." .. event_name .. "\")<CR>", key.opts)
+	vim.api.nvim_buf_set_keymap(0, key.mode, keybind, ":lua _neorg_module_keybinds_callback(\"" .. module_name .. "\", \"core.keybinds.events." .. event_name .. "\")<CR>", key.opts)
 
-end
+end,
 ```
 
 # Using the Prefix Variable
