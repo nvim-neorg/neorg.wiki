@@ -60,7 +60,7 @@ Why is that? Well, the module operates a bit differently under the hood. Wheneve
 
 Now, upon pressing `<Leader>ot` you will get the log message "Keybind my_keybind has been pressed!".
 
-The above code snippet shows where the magic of *modes* shines. Modes are a way to isolate different parts of the neorg environment easily. `core.mode`, the module designed to manage modes, is explained in the Creating Modules file and in its own page.
+The above code snippet shows where the magic of *modes* shines. Modes are a way to isolate different parts of the neorg environment easily. `core.mode`, the module designed to manage modes, is explained in the [Creating Modules](https://github.com/vhyrro/neorg/wiki/Creating-Modules#creating-custom-modes) file and in its own page.
 
 In the `keybinds` table we define a value `all`. This means the keybind we have assigned will work on all neorg modes.
 This, however, isn't preferable. We want to give some breathing room for other developers who create their own modes, correct?
