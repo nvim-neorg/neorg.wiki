@@ -33,14 +33,16 @@ Modules are pieces of code that can be loaded and unloaded at will. This means s
 What you need to know as the user is their naming convention. An example name for a module is `core.autocommands`, where 'core' is the category of the module and 'autocommands' is the actual name.
 
 ### Enabling our own modules
-Currently neorg doesn't have any real modules that can do something independently yet, so you'll have to use your imagination on this one. Let's say hypothetically that a module called `core.org.headings` exists. How do we tell neorg to use it? We do it like so:
+Neorg has several modules, a list of which can be found [here](https://github.com/vhyrro/neorg/wiki/Home#builtin-modules). The main ones you should worry about
+are `core.defaults` and `core.norg.concealer`. `core.defaults` provides all the main things you'd expect from neorg as a plugin, whilst `core.norg.concealer` is an
+extension of the `core.norg` module and enhances your editing experience by using icons for certain text patterns rather than raw, boring text. To enable them, you'd do this:
 ```lua
 use { 'vhyrro/neorg', config = function()
 
 	require('neorg').setup {
 		load = {
-			["core.org.headings"] = {},	-- Tells neorg to load this module
-			["core.some_other_module"] = {} -- If we have another module called "core.some_other_module", load it as well
+			["core.defaults"] = {},	-- Tells neorg to load the module called core.defaults with no extra data
+			["core.norg.concealer"] = {} -- Since this module isn't part of core.defaults, we can include it ourselves, like so
 		}
 	}
 
@@ -49,10 +51,9 @@ end}
 
 That's how you define what modules you want.
 
-As soon as neorg gets some actually useful modules that will provide functionality this part will be updated, so fear not :)
-
 ### Metamodules
-In the near future, the concept of `metamodules` will be introduced. These modules will exist solely for the purpose of batching together a bunch of other modules so you don't have to include each one individually. Once they get implemented, their usage will be described here.
+Metamodules are modules that exist solely for the purpose of batching together a bunch of other modules so you don't have to include each one individually. `core.defaults` is a prime example of a metamodule,
+it batches all the things you might need into one easy-to-load module so you can get up and running with minimal hassle.
 
 # Keybinds in Neorg
 This is just a quick bit of info about how keybinds are going to work in Neorg. By default, most keybinds are going to be bound under `<Leader>o` (o for "organization").
