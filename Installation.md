@@ -56,7 +56,9 @@ Metamodules are modules that exist solely for the purpose of batching together a
 it batches all the things you might need into one easy-to-load module so you can get up and running with minimal hassle.
 
 # Keybinds in Neorg
-This is just a quick bit of info about how keybinds are going to work in Neorg. By default, most keybinds are going to be bound under `<Leader>o` (o for "organization").
+Keybinds are a very verbose and big topic when it comes to neorg - every module can expose some keybinds and *all* keybinds are remappable by you, the user.
+A list of all keybinds that neorg currently provides can be found in its [corresponding document](https://github.com/vhyrro/neorg/wiki/User-Keybinds).
+Be aware though, you're gonna have to do a bit of reading!
 
 # Configuring the Logger
 Neorg comes with an inbuilt logger, which is a modification of [vlog.nvim](https://github.com/tjdevries/vlog.nvim). It can be configured like so:

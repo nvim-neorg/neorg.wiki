@@ -7,6 +7,7 @@
 ### Usage (for the everyday neorg user)
 - [Modules, what are they and how do I enable them?](https://github.com/vhyrro/neorg/wiki/Installation)
 - [How do I configure modules?](https://github.com/vhyrro/neorg/wiki/Configuring-Modules)
+- [User Keybinds](https://github.com/vhyrro/neorg/wiki/User-Keybinds)
 
 ### For the programmer
 - [Writing my own module](https://github.com/vhyrro/neorg/wiki/Creating-Modules)
