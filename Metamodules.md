@@ -25,4 +25,20 @@ require('neorg').setup {
 }
 ```
 
-Just a small convenience feature, hope you like it!
+### Disabling modules we don't care about
+It's also possible to selectively disable any modules that we don't deem worthy of being part of our environment.
+We can do it easily like so:
+```lua
+require('neorg').setup {
+	load = {
+		["core.defaults"] = { -- Metamodule that contains all the essential stuff a user can expect from neorg
+			config = {
+				disable = { "core.norg.qol.todo_items" } -- Disables these modules
+			}
+		}
+	}
+}
+```
+
+The above code snippet will load all modules that are part of the `core.defaults` metatable *apart* from `core.norg.qol.todo_items`, which is
+a module responsible for keybinds related to TODO items.
