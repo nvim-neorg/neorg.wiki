@@ -139,7 +139,7 @@ Try running `:Neorg test_command test_subcommand my args` and see for yourself! 
 
 # Other Methods of Adding Commands
 There's a couple more methods of adding commands, let's discuss them!
-- Adding by module - it's possible to store your commands inside the `module.config.public.neorg_commands` table instead of passing them into `add_command_from_table()`. After all modules are initialized `core.neorgcmd` will automatically search for this table and automagically apply all of its contents! Pretty neat, eh?
+- Adding by module - it's possible to store your commands inside the `module.public.neorg_commands` table instead of passing them into `add_command_from_table()`. After all modules are initialized `core.neorgcmd` will automatically search for this table and automagically apply all of its contents! Pretty neat, eh?
 - Adding by command module - there's an extra bit of info you should accomodate yourself with - **command modules**. These are regular modules but are stored in a special directory: `neorg/modules/core/neorgcmd/commands/`. They can be loaded easily, like so:
 ```lua
 require('neorg').setup {
@@ -157,37 +157,9 @@ require('neorg').setup {
 
 }
 ```
-Those modules must have a `module.config.public.neorg_commands` table and will be managed and loaded by `core.neorgcmd` itself.
+Those modules must have a `module.public.neorg_commands` table and will be managed and loaded by `core.neorgcmd` itself.
 Apart from the `load` table you also have `core.neorgcmd.public.add_commands_from_file(module_name)` which achieves the exact same thing as loading the module via `load`. Note that the `module_name` parameter takes in the same relative path as the `load` table would. `add_commands_from_file()` also loads the module if it's not available.
 - Adding via `add_commands(module_name)` - this command probably shouldn't be used, but it's here anyway. It takes in an absolute path to a module and parses its `neorg_commands` table. The reason this command has no real use is that after all modules are loaded `core.neorgcmd` will automatically perform this step for you, but oh well, it could be useful for when you dynamically load a module later on in the neorg lifetime and want it to be parsed.
-
-# Customizing Commands
-While it's impossible to *change* a command (that would introduce a lot of breaking changes!) you can add your aliases for commands if you please! How?
-
-Just overwrite the config table! Like so:
-```lua
-require('neorg').setup {
-
-	load = {
-		["core.neorgcmd"] = {
-			config = {
-				neorg_commands = {
-					definitions = {
-						my_custom_alias = {}
-					},
-					data = {
-						my_custom_alias = {
-							args = 0,
-							name = "list.modules" -- Make sure this is an existing and valid name!
-						}
-					}
-				}
-			}
-		}
-	}
-
-}
-```
 
 After defining a custom command with the same `name` as another command, executing `:Neorg my_custom_alias` will be the equivalent of `:Neorg list modules` (since the `list modules` command triggers an event of type `core.neorgcmd.events.list.modules` and so does ours).
 
