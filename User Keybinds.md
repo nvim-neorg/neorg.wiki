@@ -4,17 +4,10 @@
 
 </div>
 
-This document contains information about all the keybinds that are defined by neorg and which modules
-contain them. It will also show code snippets to override those keybinds.
+This document contains information about all the keybinds that are mappable by neorg and which modules
+contain them. It will also show code snippets to set/override those keybinds.
 
-This document will grow as neorg grows. You may want to read [this](https://github.com/vhyrro/neorg/wiki/Keybinds#using-the-prefix-variable) before continuing
-in order to get a better grasp of the prefix value in neorg, although that is not necessary.
-
-Defining keybinds may seem very verbose, and that's because it is! We have to make sure that whatever you write will always
-yield the same result 100% of the time. There are plans to eventually create a custom `core.user_keybinds` module that will simplify
-this process by creating a wrapper around everything, making the process a lot simpler, but it is unavailable for now.
-
-The format for each entry is as follows:
+This document will grow as neorg grows. The format for each entry is as follows:
 
 # A General Description
 Information about the module's name and some extra info.
@@ -35,6 +28,7 @@ print("Code snippet explaining the configuration process")
 
 # Table of Contents
 - [Managing TODO Items](#managing-todo-items)
+- [Keybind Megalist](#keybind-megalist)
 
 # Managing Todo Items
 The module that is responsible for managing TODO items is `core.norg.qol.todo_items`.
@@ -43,28 +37,28 @@ The module that is responsible for managing TODO items is `core.norg.qol.todo_it
 - `gtd` - *g t(ask) d(one)*, marks a task as done. *Name: `todo.task_done`*
 - `gtu` - *g t(ask) u(ndone)*, marks a task as undone. *Name: `todo.task_undone`*
 - `gtp` - *g t(ask) p(ending)*, marks a task as pending. *Name: `todo.task_pending`*
+- `gtt` - *g t(ask) t(oggle)*, toggles between all the task states. *Name: `todo.task_cycle`*
 
 ### Configuration
 ```lua
-require('neorg').setup {
-	load = {
-		["core.defaults"] = {},
-		["core.norg.qol.todo_items"] = {
-			config = {
-				keybinds = {
-					norg = {
-						["<some_keybind>"] = {
-							mode = "n",
-							-- Make sure this is the same as one of the names provided above
-							name = "todo.task_done"
-							opts = { noremap = true, silent = true }
-							-- You can read about the prefix value in the hyperlink at the top of the document
-							prefix = nil,
-						}
-					}
-				}
-			}
-		}
-	}
-}
+vim.api.nvim_set_keymap("n", "gtd", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_done", { silent = true })
+vim.api.nvim_set_keymap("n", "gtu", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_undone", { silent = true })
+vim.api.nvim_set_keymap("n", "gtp", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_pending", { silent = true })
+vim.api.nvim_set_keymap("n", "gtt", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_cycle", { silent = true })
+```
+
+# Keybind Megalist
+This is a massive code block that you can easily copy and paste into any configuration and be up and running with all the recommended default keybinds and features that neorg provides:
+```lua
+-- This sets the leader for all neorg keybinds. It is separate from the regular <Leader>,
+-- And allows you to shove every neorg keybind under one "umbrella".
+local neorg_leader = "<Leader>" -- You may also want to set this to <Leader>o for "organization"
+
+-- NEORG KEYBINDS
+
+-- Keys for managing TODO items and setting their states
+vim.api.nvim_set_keymap("n", "gtd", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_done", { silent = true })
+vim.api.nvim_set_keymap("n", "gtu", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_undone", { silent = true })
+vim.api.nvim_set_keymap("n", "gtp", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_pending", { silent = true })
+vim.api.nvim_set_keymap("n", "gtt", ":Neorg keybind norg core.norg.qol.todo_items.todo.task_cycle", { silent = true })
 ```

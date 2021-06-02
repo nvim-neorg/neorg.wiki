@@ -520,7 +520,7 @@ end
 
 module.on_event = function(event)
 	if event.type == "core.autocommands.events.insertenter" then
-		(vim.schedule_wrap(function() module.public.insert_datetime() end))()
+		vim.schedule(function() module.public.insert_datetime() end)
 	end
 end
 
@@ -661,9 +661,13 @@ module.setup = function()
 	return { success = true, requires = { "core.keybinds" } }
 end
 
+module.load = function()
+	module.required["core.keybinds"].register_keybind(module.name, "insert_datetime")
+end
+
 module.on_event = function(event)
 	if event.split_type[2] == "utilities.dateinserter.insert_datetime" then
-		(vim.schedule_wrap(function() module.public.insert_datetime() end))()
+		vim.schedule(function() module.public.insert_datetime() end)
 	end
 end
 
@@ -685,82 +689,23 @@ module.events.subscribed = {
 
 }
 
-module.config.public = {
-
-	keybinds = {
-
-		all = {
-			["<Leader>oid"] = {
-				name = "insert_datetime",
-				mode = "n",
-				opts = { silent = true }
-			}
-		}
-
-	}
-
-}
-
 return module
 ```
 
 Well, let's give it everything we've got, it's explaining time!
 
-First, we require the `core.keybinds` module in the `setup()` function, then we subscribe to the event. You'll notice some quirkiness here though, because we have an absolute path inside a place where there should be a relative path! What's going on? Well, whenever you bind a key, it needs to be bound to *your* module specifically. To do this, `core.keybinds` utilizes the event system to store your module name as well. So, whenever you receive an event, it will look like this (for example): `core.keybinds.events.utilities.dateinserter.<your keybind name>`, where `<your keybind name>` is the value of `["<Leader>oid"].name` (in this case). Whew, what a mouthful.
+First, we require the `core.keybinds` module in the `setup()` function, then we subscribe to the event. You'll notice some quirkiness here though, because we have an absolute path inside a place where there should be a relative path! What's going on? Well, whenever you bind a key, it needs to be bound to *your* module specifically. To do this, `core.keybinds` utilizes the event system to store your module name as well. So, whenever you receive an event, it will look like this: `core.keybinds.events.utilities.dateinserter.<your keybind name>`.
 
-Just gonna go off on a small tangent here, but I wanted to let you know that `core.keybinds` uses an inbuilt function called `neorg_post_load()`. What is that, you may ask? It's a function that gets invoked after *all* modules have been initialized and loaded, you can define it yourself, like so: `module.neorg_post_load = function() ...`. 
+In the `module.load()` function we invoke the `register_keybind` function, which takes the name of the current module that is invoking the function and the name of our keybind.
 
-`core.keybinds` uses this to read every single loaded module's `module.config.public.keybinds` table, and uses the things defined there to create keybinds! That's why it all happens automagically without you having to do something like `module.required["core.keybinds"].add_keybind(...)`. *End of small tangent*
-
-This code snippet shows where the magic of modes shines. In the `keybinds` table we define a value `all`. This means the keybind we have assigned will work on all neorg modes.
-This, however, isn't preferable. We want to give some breathing room for other developers who create their own modes, correct?
-
-If we prefer, we may want to bind ourselves to only one mode instead. Since neorg always boots into
-`norg` mode, we can write `norg = {` instead of `all = {`. Now whenever we change mode from `norg` to some other mode this keybind
-will get unbound and will get automatically rebound when we enter `norg` mode again.
-
-You can also bind to several modes easily, like so:
+Afterwards, we may run the following code somewhere in our config:
 
 ```lua
-module.config.public = {
-
-	keybinds = {
-
-		norg = {
-			["<Leader>oid"] = {
-				name = "insert_datetime",
-				mode = "n",
-				opts = { silent = true }
-			}
-		},
-
-		some_other_mode = {
-			["<Leader>something"] = { ... }
-		}
-
-	}
-
-}
+vim.api.nvim_set_keymap("n", "<Leader>id", ":Neorg keybind norg utilities.dateinserter.insert_datetime", { silent = true })
 ```
 
-Those keybinds will be bound accordingly, as you would expect.
-It's also possible to chain these in a sort of way - if we're in the `norg` mode and we have keybinds
-defined for both `all` and `norg` modes both of those keymaps will be used at the same time - the current mode will always take precedence over
-`all`, meaning if `norg` defines the same keymap as `all` does, the keybind from `norg` will be used.
-
-Inside the `module.config.public.keybinds.<mode>` table we define keymaps. The formula looks like so:
-
-```lua
-
-["keybind_here"] = {
-	name = "some_name", 	-- The name of the keybind. Make it descriptive
-	mode = "n", 		-- Which mode the keybind should run in, can be 'n', 'v', 'i' etc.
-	opts = {} 		-- Options to pass into vim.api.nvim_set_keymap
-}
-
-```
-
-If you look at the `on_event()` function, you can see we're using some magic function called `vim.schedule_wrap`. What's that? If you don't know, it just delays the execution of that function until it is safe for neovim to call. Doing it without this function will result in an error, as `on_event()` calls happen asynchronously.
+To bind the key! If you want to know more of the ins and outs and whatnot read the dedicated [wiki page](https://github.com/vhyrro/neorg/wiki/Keybinds) to learn more about `:Neorg keybind`.
+If you press `<Leader>id` now you should see the current date and time get pasted into the buffer, epic!
 
 # Pushing our Modules to Git and Pulling them from There
 Pushing code to and from GitHub should be very simple - we just need to do some reformatting. Let's begin!

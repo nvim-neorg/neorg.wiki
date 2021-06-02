@@ -41,4 +41,4 @@ require('neorg').setup {
 ```
 
 The above code snippet will load all modules that are part of the `core.defaults` metatable *apart* from `core.norg.qol.todo_items`, which is
-a module responsible for keybinds related to TODO items.
+a module responsible for operations related to TODO items.
