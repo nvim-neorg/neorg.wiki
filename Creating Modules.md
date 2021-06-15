@@ -196,7 +196,7 @@ local log = require('neorg.external.log')
 
 module.load = function()
   log.info("DATEINSERTER loaded!")
-  neorg.events.broadcast_event(module, neorg.events.create(module, "utilities.dateinserter.events.our_event"))
+  neorg.events.broadcast_event(neorg.events.create(module, "utilities.dateinserter.events.our_event"))
 end
 
 module.on_event = function(event)
@@ -235,7 +235,7 @@ What have we added in the above code snippet? Well, first of all, we added a new
 
 We added a new inbuilt function - `module.on_event()`; this function is invoked whenever we receive an event. It just simply logs the event that we received upon receiving it.
 
-Inside the `module.load()` function we broadcast a new event using the `neorg.events.broadcast_event()` function! It takes in the current module that is invoking the function and an **instance** of an event template. We can create such an instance using `neorg.events.create()`. Note that `neorg.events.create()` takes an **absolute** path to the event, that's why we use `utilities.dateinserter.events.our_event` as a parameter.
+Inside the `module.load()` function we broadcast a new event using the `neorg.events.broadcast_event()` function! It takes in an **instance** of an event template. We can create such an instance using `neorg.events.create()`. Note that `neorg.events.create()` takes an **absolute** path to the event, that's why we use `utilities.dateinserter.events.our_event` as a parameter.
 
 Inside `module.events.defined` we define our first event! We call it `our_event` and set it to `neorg.events.define(module, "our_event")` where `module` is the module that's invoking the function (that's us!) and `"our_event"` is the **relative address** for the event. This is our first time encountering such an addressing mode - can you start to get an idea of how they work now? Since we are already in the context of our module (`utilities.dateinserter`), we don't need the full path to define an event, since only we can define our own events. Neorg knows this and can infer the rest by itself.
 
@@ -320,7 +320,7 @@ What you see above are both all the default elements that come with every event 
   - `line_content` - the content of the current line the user was on at the time of triggering the event
 
 ### I wanna be more private
-Let's say we don't really want the entire world to know that we have just broadcasted an event. What then? Instead of using `neorg.events.broadcast_event()`, we can just use `neorg.events.send_event(module, recipient, event)`. As you can see, it takes an extra argument in the middle which is the recipient - the target module we want to notify. Let's change up our code again to use `send_event` now:
+Let's say we don't really want the entire world to know that we have just broadcasted an event. What then? Instead of using `neorg.events.broadcast_event()`, we can just use `neorg.events.send_event(recipient, event)`. As you can see, it takes an extra argument in the middle which is the recipient - the target module we want to notify. Let's change up our code again to use `send_event` now:
 
 ```lua
 --[[
@@ -336,7 +336,7 @@ local log = require('neorg.external.log')
 
 module.load = function()
   log.info("DATEINSERTER loaded!")
-  neorg.events.send_event(module, "utilities.dateinserter", neorg.events.create(module, "utilities.dateinserter.events.our_event"))
+  neorg.events.send_event("utilities.dateinserter", neorg.events.create(module, "utilities.dateinserter.events.our_event"))
 end
 
 module.on_event = function(event)

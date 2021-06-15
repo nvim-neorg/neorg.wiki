@@ -57,7 +57,7 @@ it batches all the things you might need into one easy-to-load module so you can
 
 # Keybinds in Neorg
 Keybinds are a pretty big topic - you must bind all keys yourself in the form of callbacks to the neorg environment. Sounds scary!
-A list of all keybinds that neorg currently provides can be found in its [corresponding document](https://github.com/vhyrro/neorg/wiki/User-Keybinds).
+A list of all keybinds that Neorg currently provides can be found in its [corresponding document](https://github.com/vhyrro/neorg/wiki/User-Keybinds).
 There you will be able to find a categorized list of available keys that you may want to bind alongside a megalist which you can copy and paste into your own
 config and have everything up and running. Neorg used to enforce keybinds but after realizing that's a terrible design choice we have elected to do it this way
 instead - no more spoonfeeding you keys!
