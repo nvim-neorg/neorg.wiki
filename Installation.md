@@ -12,6 +12,7 @@ Table of Contents:
 - [Enabling our own modules](#enabling-our-own-modules)
 - [Keybinds](#keybinds-in-neorg)
 - [Logger configuration](#configuring-the-logger)
+- [Hooking ourselves into the Neorg environment](#user-callbacks)
 
 ---
 
@@ -103,6 +104,10 @@ end}
 ```
 
 What you see above are the default options for the logger.
+
+# User Callbacks
+User Callbacks are ways to hook youself into and extend the Neorg environment to your heart's content.
+You can read more about the topic [here](https://github.com/vhyrro/neorg/wiki/User-Callbacks).
 
 # Configuring Individual Modules
 Once you have acquainted yourself with all the information above, it's time you learn how to configure each module individually. This is explained in the [Configuring Modules](https://github.com/vhyrro/neorg/wiki/Configuring-Modules) section of the wiki. See you there!
