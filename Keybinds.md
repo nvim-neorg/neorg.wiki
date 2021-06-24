@@ -57,17 +57,30 @@ To invoke a keybind, we can then use `:Neorg keybind norg test.module.my_keybind
 `:Neorg keybind` tells `core.neorgcmd` to invoke a keybind, and the next argument (`norg`) is the *mode* that the keybind should be executed in.
 Modes are a way to isolate different parts of the neorg environment easily, this includes keybinds too.
 `core.mode`, the module designed to manage modes, is explained in the [Creating Modules](https://github.com/vhyrro/neorg/wiki/Creating-Modules#creating-custom-modes) file and in its own page.
-Just know that by default neorg launches into the `norg` mode, so you'd most likely want to bind to that. All the recommended keybinds can be found [here](https://github.com/vhyrro/neorg/wiki/User-Keybinds).
-After the mode you can find the path to the keybind we want to trigger. Soo let's bind it!
+Just know that by default neorg launches into the `norg` mode, so you'd most likely want to bind to that.
+After the mode you can find the path to the keybind we want to trigger. Soo let's bind it! You should have already read the [user keybinds](https://github.com/vhyrro/neorg/wiki/User-Keybinds#keybind-megalist)
+document that details where and how to bind keys, the below code snippet is an extension of that:
 
 `<somewhere in your own config>`
 ```lua
--- If you want the keybind to only be active in norg mode
--- Note that you probably don't want noremap to be set if you have the same key bound to different modes
-vim.api.nvim_set_keymap('n', "<Leader>o", ":Neorg keybind norg test.module.my_keybind", { silent = true })
+-- Require the user callbacks module, which allows us to tap into the core of Neorg
+local neorg_callbacks = require('neorg.callbacks')
 
--- If you want your keybind to work in every mode use the inbuilt "all" mode
-vim.api.nvim_set_keymap('n', "<Leader>o", ":Neorg keybind all test.module.my_keybind", { silent = true })
+-- Listen for the enable_keybinds event, which signals a "ready" state meaning we can bind keys.
+-- This hook will be called several times, e.g. whenever the Neorg Mode changes or an event that
+-- needs to reevaluate all the bound keys is invoked
+neorg_callbacks.on_event("core.keybinds.events.enable_keybinds", function(_, keybinds)
+
+	-- All your other keybinds
+
+	-- Map all the below keybinds only when the "norg" mode is active
+	keybinds.map_event_to_mode("norg", {
+		n = {
+			{ "<Leader>o", "test.module.my_keybind" }
+		}
+	}, { silent = true, noremap = true })
+
+end)
 ```
 
 Thanks to the above code snippet you should now have working keybinds, as you'd expect!
@@ -76,7 +89,7 @@ To change the current mode as a user of neorg you can run `:Neorg set-mode <mode
 you will see that all the keybinds you bound to the `norg` mode won't work anymore! They'll start working again if you reset the mode back via `:Neorg set-mode norg`.
 
 # Extra Bits
-It is also possible to mass create keybindings via the public `register_keybinds` function. It can be used like so:
+It is also possible to mass initialize keybindings via the public `register_keybinds` function. It can be used like so:
 
 ```lua
 test.load = function()
