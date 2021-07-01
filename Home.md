@@ -26,6 +26,5 @@ Neorg comes with its own builtin modules to make development easier. Below is a 
 - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/Autocommands) - a module for wrapping events around autocommands
 - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/Keybinds) - a module for binding events to keybinds
 - [`core.neorgcmd`](https://github.com/vhyrro/neorg/wiki/Neorg-Command) - a module for interacting with the `:Neorg` command
-- [`core.gitgrabber`](https://github.com/vhyrro/neorg/wiki/Grabbing-From-Git) - a module for managing, installing and updating repos
-- [`core.module_manager`](https://github.com/vhyrro/neorg/wiki/Managing-Community-Modules) - a module for managing community-made modules. Essentially a wrapper around `core.gitgrabber`
-- [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing) - beautifies your text editing experience by using sleek icons in place of certain patterns of text.
+- [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing) - beautifies your text editing experience by using sleek icons in place of certain patterns of text
+- [`core.norg.dirman`](https://github.com/vhyrro/neorg/wiki/Dirman) - manages your directories as workspaces that you can easily jump to

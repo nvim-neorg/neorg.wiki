@@ -83,4 +83,4 @@ in an `if` statement instead.
 - `map_to_mode()` - higher level function, maps a set of keybinds only when a certain Neorg Mode is active.
 - `map_event_to_mode()` - higher level function, maps a set of Neorg events to a certain Neorg Mode. The difference
 between this function and the previous one is that the `rhs` parameter is not an entire neovim command but rather
-a Neorg keybind. The actual final command will look like this: `:Neorg keybind %s<CR>`, where %s is the string the user provided.
+a Neorg keybind. The actual final command will look like this: `:Neorg keybind <neorg mode supplied in first arg> %s<CR>`, where %s is the string the user provided.
