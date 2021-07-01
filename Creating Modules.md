@@ -249,19 +249,20 @@ Let's take a look at how we set up neorg. If you've seen the code in the README,
 
 ```lua
 
-use { 'vhyrro/neorg', config = function()
-
-require('neorg').setup {
-	load = {
-		...
-	},
-
-	logger = {
-		level = "trace"
-	}
+use { 
+    'vhyrro/neorg',
+    config = function()
+        require('neorg').setup {
+            load = {
+               ...
+            },
+           
+            logger = {
+                level = "trace"
+            }
+        }
+    end
 }
-
-end}
 
 ```
 
@@ -269,19 +270,20 @@ We're going to modify this to suit our needs, then we will explain what's happen
 
 ```lua
 
-use { 'vhyrro/neorg', config = function()
-
-require('neorg').setup {
-	load = {
-		["utilities.dateinserter"] = {}
-	},
-
-	logger = {
-		level = "trace"
-	}
+use { 
+    'vhyrro/neorg',
+    config = function()
+        require('neorg').setup {
+            load = {
+               ["utilities.datainserter"] = {}
+            },
+           
+            logger = {
+                level = "trace"
+            }
+        }
+    end
 }
-   
-end}
 
 ```
 
@@ -698,14 +700,11 @@ First, we require the `core.keybinds` module in the `setup()` function, then we 
 
 In the `module.load()` function we invoke the `register_keybind` function, which takes the name of the current module that is invoking the function and the name of our keybind.
 
-Afterwards, we may run the following code somewhere in our config:
+Afterwards, we may want to bind our key to something like `<Leader>id`.
+If you want to know how to bind keys read the dedicated [wiki page](https://github.com/vhyrro/neorg/wiki/User-Keybinds).
+To learn more about `:Neorg keybind`, read the [separate wiki entry](https://github.com/vhyrro/neorg/wiki/Keybinds).
 
-```lua
-vim.api.nvim_set_keymap("n", "<Leader>id", ":Neorg keybind norg utilities.dateinserter.insert_datetime", { silent = true })
-```
-
-To bind the key! If you want to know more of the ins and outs and whatnot read the dedicated [wiki page](https://github.com/vhyrro/neorg/wiki/Keybinds) to learn more about `:Neorg keybind`.
-If you press `<Leader>id` now you should see the current date and time get pasted into the buffer, epic!
+After binding your key if you press `<Leader>id` now you should see the current date and time get pasted into the buffer, epic!
 
 # Pushing our Modules to Git and Pulling them from There
 Pushing code to and from GitHub should be very simple - we just need to do some reformatting. Let's begin!
@@ -713,47 +712,48 @@ Pushing code to and from GitHub should be very simple - we just need to do some 
 First, let's move all our code into a new directory which is going to be our GitHub repo - I'm going to call it `neorg-dateinserter`. Now let's look at how I'm going to lay out the file tree:
 
 ```
-•
-├── neorg
-│   └── modules
-│       └── utilities
-│           └── dateinserter
-│               └── module.lua
-└── README.md
+.
+└── lua
+    └── neorg
+        └── modules
+            └── utilities
+                └── dateinserter
+                    └── module.lua
 ```
 
-Each module that is pullable from github follows this format - you can have your readme and other files in the root but you must have a neorg directory present for the module to be considered valid.
-Inside that `neorg` directory you must have a `modules` directory, this is where you can place all of your favourite modules.
+Each module that is pullable from github follows this format - it's the same format as a regular Lua plugin for Neovim.
+Inside the `lua/neorg` directory you want to have a `modules` directory, this is where you can place all of your favourite modules.
 
 That's it! You can push your module to github and have a great time. Now we need to pull it.
 
 ### Pulling our Module
-In order to pull our module, make sure you have enabled the `core.neorgcmd` module. It comes bundled as part of the `core.defaults` metamodule, so if you're using that you're already set. Don't know what metamodules are? Read about them [here](https://github.com/vhyrro/neorg/wiki/Metamodules).
+Pulling our module is incredibly simple, as all we have to do is grab the module with our favourite package
+manager!
 
-By default, all of our modules will be stored under `stdpath('cache') .. "/neorg_community_modules"`. This can be changed in the neorg configuration, like so:
+This is how you might wanna do it with [Packer](https://github.com/wbthomason/packer.nvim):
 
 ```lua
-require('neorg').setup {
-	load = { ... },
-
-	community_module_path = "/my/custom/path"
+use {
+	"vhyrro/neorg",
+	<other stuff>,
+	requires = "our/module"
 }
 ```
-Neorg will handle the creation and management of this directory for you, which is neat.
 
-With all that out of the way, we can run `:Neorg install your/repo` (**without** the github.com/ prefix) and hit enter, if all goes according to plan you should get a success message. From that point on your plugin will be installed in the `community_module_path` location!
-You can now load that module as if it were a regular one, like so:
-
+After that it's as easy as loading our module normally:
 ```lua
-require('neorg').setup {
-	load = {
-		["core.defaults"] = {},
-		["utilities.dateinserter"] = {}
+config = function()
+	require('neorg').setup {
+		load = {
+			["core.defaults"] = {},
+			<whatever else you may have>,
+			["utilities.dateinserter"] = {}
+		}
 	}
-}
+end
 ```
 
-Voila!
+Voila! Simple :)
 
 ---
 

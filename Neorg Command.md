@@ -158,10 +158,10 @@ require('neorg').setup {
 }
 ```
 Those modules must have a `module.public.neorg_commands` table and will be managed and loaded by `core.neorgcmd` itself.
-Apart from the `load` table you also have `core.neorgcmd.public.add_commands_from_file(module_name)` which achieves the exact same thing as loading the module via `load`. Note that the `module_name` parameter takes in the same relative path as the `load` table would. `add_commands_from_file()` also loads the module if it's not available.
+Apart from the `load` table you also have `core.neorgcmd.public.add_commands_from_file(module_name)` which achieves the exact same thing as loading a command module via the `load` table. Note that the `module_name` parameter takes in the same relative path as the `load` table would. `add_commands_from_file()` also loads the module if it's not available.
 - Adding via `add_commands(module_name)` - this command probably shouldn't be used, but it's here anyway. It takes in an absolute path to a module and parses its `neorg_commands` table. The reason this command has no real use is that after all modules are loaded `core.neorgcmd` will automatically perform this step for you, but oh well, it could be useful for when you dynamically load a module later on in the neorg lifetime and want it to be parsed.
 
-After defining a custom command with the same `name` as another command, executing `:Neorg my_custom_alias` will be the equivalent of `:Neorg list modules` (since the `list modules` command triggers an event of type `core.neorgcmd.events.list.modules` and so does ours).
+Using the naming system you can create aliases to commands if you wish. As long as your alias and the command you want to alias to have the same `name` associated with them they will be treated as the same command.
 
 # Still Got Questions?
-You can create an issue if you need further explanation, but more preferably you can come ask on [the discord!](https://discord.gg/T6EgTAX7ht)
+You can create an issue if you need further explanation, but more preferably you can come ask on [the discord](https://discord.gg/T6EgTAX7ht)!

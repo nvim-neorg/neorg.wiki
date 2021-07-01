@@ -18,9 +18,6 @@ Information about the module's name and some extra info.
 - `<some keybind>` - \<expanded abbreviation\> - \<description\>. \<event_name\>
 - `<some other keybind>` - \<expanded abbreviation\> - \<description\>. \<event_name\>
 
----
-
-
 # Table of Contents
 - [Quickstart](#quickstart)
 - [Managing TODO Items](#managing-todo-items)
@@ -43,8 +40,8 @@ use { 'vhyrro/neorg', config = function()
 end}
 ```
 
-Add a **post-load hook**, which will call the function you give it _after_ Neorg knows it has entered a .norg file and _before_
-any modules are loaded. To add a post-load hook, you may alter your configuration as such:
+Add a **post-init hook**, which will call the function you give it _after_ Neorg knows it has entered a .norg file and _before_
+any modules are loaded. To add a post-init hook, you may alter your configuration as such:
 ```lua
 use { 'vhyrro/neorg', config = function()
 
@@ -65,6 +62,16 @@ end}
 - Copy and paste the [Keybind Megalist](#keybind-megalist) into the `hook` function, or alternatively source a seperate
 lua file containing the Keybind Megalist code.
 
+If you want to learn more, please read the entry in the [User Callbacks](https://github.com/vhyrro/neorg/wiki/User-Callbacks#binding-keys-with-user-callbacks)
+section of the wiki - you can find an in-depth explanation of all the features regarding keybinds that Neorg provides there.
+
+<br>
+
+---
+---
+
+<br>
+
 # Managing Todo Items
 The module that is responsible for managing TODO items is `core.norg.qol.todo_items`.
 ### Keybinds
@@ -72,7 +79,14 @@ The module that is responsible for managing TODO items is `core.norg.qol.todo_it
 - `gtd` - _g t(ask) d(one)_, marks a task as done. *Name: `todo.task_done`*
 - `gtu` - _g t(ask) u(ndone)_, marks a task as undone. *Name: `todo.task_undone`*
 - `gtp` - _g t(ask) p(ending)_, marks a task as pending. *Name: `todo.task_pending`*
-- `gtt` - _g t(ask) t(oggle)_, toggles between all the task states. *Name: `todo.task_cycle`*
+- `<C-Space>` - \<no special meaning\>, toggles between all the task states. *Name: `todo.task_cycle`*
+
+<br>
+
+---
+---
+
+<br>
 
 # Keybind Megalist
 This is a massive code block that you can easily copy and paste into any configuration and be up and running with all the recommended default keybinds and features that neorg provides:
@@ -97,7 +111,7 @@ neorg_callbacks.on_event("core.keybinds.events.enable_keybinds", function(_, key
 			{ "gtd", "core.norg.qol.todo_items.todo.task_done" },
 			{ "gtu", "core.norg.qol.todo_items.todo.task_undone" },
 			{ "gtp", "core.norg.qol.todo_items.todo.task_pending" },
-			{ "gtt", "core.norg.qol.todo_items.todo.task_cycle" }
+			{ "<C-Space>", "core.norg.qol.todo_items.todo.task_cycle" }
 
 		},
 	}, { silent = true, noremap = true })

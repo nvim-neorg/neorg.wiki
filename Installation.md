@@ -35,15 +35,17 @@ What you need to know as the user is their naming convention. An example name fo
 
 ### Enabling our own modules
 Neorg has several modules, a list of which can be found [here](https://github.com/vhyrro/neorg/wiki/Home#builtin-modules). The main ones you should worry about
-are `core.defaults` and `core.norg.concealer`. `core.defaults` provides all the main things you'd expect from neorg as a plugin, whilst `core.norg.concealer` is an
-extension of the `core.norg` module and enhances your editing experience by using icons for certain text patterns rather than raw, boring text. To enable them, you'd do this:
+are `core.defaults`, `core.norg.concealer` and `core.norg.dirman`. `core.defaults` provides all the main things you'd expect from neorg as a plugin, whilst `core.norg.concealer` is an
+extension of the `core.norg` module and enhances your editing experience by using icons for certain text patterns rather than raw, boring text.
+`core.norg.dirman` manages your Neorg workspaces so you can jump between them in just a few keypresses. To enable them, you'd do this:
 ```lua
 use { 'vhyrro/neorg', config = function()
 
 	require('neorg').setup {
 		load = {
 			["core.defaults"] = {},	-- Tells neorg to load the module called core.defaults with no extra data
-			["core.norg.concealer"] = {} -- Since this module isn't part of core.defaults, we can include it ourselves, like so
+			["core.norg.concealer"] = {}, -- Since this module isn't part of core.defaults, we can include it ourselves, like so
+			["core.norg.dirman"] = {}, -- Loads the directory manager with no configuration
 		}
 	}
 
