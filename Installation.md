@@ -85,7 +85,7 @@ use { 'vhyrro/neorg', config = function()
 		  use_file = true,
 
 		  -- Any messages above this level will be logged.
-		  level = "error",
+		  level = "warn",
 
 		  -- Level configuration
 		  modes = {
