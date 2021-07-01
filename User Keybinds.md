@@ -59,6 +59,8 @@ use { 'vhyrro/neorg', config = function()
 end}
 ```
 
+- Make sure you don't have `core.keybinds` configured to autogenerate keybindings. This can be achieved by setting its `default_keybinds` config
+option to false or by simply not providing any configuration.
 - Copy and paste the [Keybind Megalist](#keybind-megalist) into the `hook` function, or alternatively source a seperate
 lua file containing the Keybind Megalist code.
 
