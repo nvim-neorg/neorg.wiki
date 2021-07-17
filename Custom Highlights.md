@@ -1,6 +1,6 @@
 # Adding Your Own Spec of Colour to Neorg
 
-### Adding Highlights
+### Customizing Highlights
 Sometimes you'll find yourself wanting to modify the colours that Neorg comes with.
 Thankfully this task isn't difficult! Let's take a look at how to do it.
 
@@ -127,3 +127,8 @@ Evaluates to:
 ```
 highlight! NeorgDrawerTitle guifg=#ffffff
 ```
+
+## API Calls for `core.highlights`
+- `trigger_highlights()` - goes through the publicly defined table of highlights and applies every highlight (i.e. creating them and linking them)
+- `clear_highlights()` - completely clears all currently applied highlights
+- `add_highlights(highlights)` - takes in a table of highlights and merges it into the main highlight table. Also invokes `trigger_highlights()` to apply them
