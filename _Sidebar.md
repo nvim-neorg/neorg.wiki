@@ -10,6 +10,7 @@
 - [User Keybinds](https://github.com/vhyrro/neorg/wiki/User-Keybinds)
 - [User Callbacks](https://github.com/vhyrro/neorg/wiki/User-Callbacks)
 - [Managing Workspaces](https://github.com/vhyrro/neorg/wiki/Workspace-Management)
+- [Modifying Neorg Highlights](https://github.com/vhyrro/neorg/wiki/Custom-Highlights)
 
 ### For the programmer
 - [Writing my own module](https://github.com/vhyrro/neorg/wiki/Creating-Modules)
