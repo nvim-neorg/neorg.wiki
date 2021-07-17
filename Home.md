@@ -26,6 +26,6 @@ Neorg comes with its own builtin modules to make development easier. Below is a 
 - [`core.autocommands`](https://github.com/vhyrro/neorg/wiki/Autocommands) - a module for wrapping events around autocommands
 - [`core.keybinds`](https://github.com/vhyrro/neorg/wiki/Keybinds) - a module for binding events to keybinds
 - [`core.neorgcmd`](https://github.com/vhyrro/neorg/wiki/Neorg-Command) - a module for interacting with the `:Neorg` command
-- [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing) - beautifies your text editing experience by using sleek icons in place of certain patterns of text
+- [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing#api-functions) - beautifies your text editing experience by using sleek icons in place of certain patterns of text
 - [`core.norg.dirman`](https://github.com/vhyrro/neorg/wiki/Dirman) - manages your directories as workspaces that you can easily jump to
-- [`core.highlights`](https://github.com/vhyrro/neorg/wiki/Custom-Highlights#api-calls-for-core-highlights) - manages Neorg highlight groups and their colours.
+- [`core.highlights`](https://github.com/vhyrro/neorg/wiki/Custom-Highlights#api-calls-for-corehighlights) - manages Neorg highlight groups and their colours.
