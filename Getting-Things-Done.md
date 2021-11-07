@@ -15,6 +15,18 @@ It's here where the keybinds and commands are created in order to interact with 
 - `core.gtd.ui`: for gtd UI components
 - `core.neorgcmd`: to add commands capabilities
 
+## Usage
+### How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.gtd.base"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
+
 ## Developer Usage
 ### Examples
 None Provided
