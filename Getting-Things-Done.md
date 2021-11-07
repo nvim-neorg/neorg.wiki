@@ -28,9 +28,8 @@ None Provided
 
 ## Extra Info
 ### Version
-The `core.gtd.base` module is currently at version **0.1**.
-
-For reference the current Neorg version is **0.0.8**.
+This module supports at least version **0.1**.
+The current Neorg version is **0.0.8**.
 
 ### Requires
 - `core.norg.dirman` - undocumented module
