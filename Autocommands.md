@@ -1,8 +1,10 @@
-# AUTOCOMMAND MODULE FOR NEORG
-
-This module exposes functionality for subscribing to autocommands and performing actions based on those autocommands
+# The `core.autocommands` Module
 
 ## Summary
+Handles the creation and management of Neovim's autocommands.
+
+## Overview
+This module exposes functionality for subscribing to autocommands and performing actions based on those autocommands.
 
 In your `module.setup()`, make sure to require core.autocommands (requires = { "core.autocommands" })
 Afterwards in a function of your choice that gets called *after* core.autocommmands gets intialized e.g. load():

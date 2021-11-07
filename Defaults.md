@@ -1,4 +1,9 @@
+# The `core.defaults` Module
 
+## Summary
+Metamodule for storing the most necessary modules.
+
+## Overview
 This file contains all of the most important
 modules that any user would want to have a "just works" experience.
 
