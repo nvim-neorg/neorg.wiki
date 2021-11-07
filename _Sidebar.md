@@ -24,6 +24,7 @@
     - [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing#api-functions)
     - [`core.norg.dirman`](https://github.com/vhyrro/neorg/wiki/Dirman)
     - [`core.highlights`](https://github.com/vhyrro/neorg/wiki/Custom-Highlights#api-calls-for-corehighlights)
+    - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
 - [Hotswapping modules](https://github.com/vhyrro/neorg/wiki/Hotswapping-Modules)
 - [Difference between module.public and module.config.public](https://github.com/vhyrro/neorg/wiki/Public-vs-Public-Config)
 - [Metamodules](https://github.com/vhyrro/neorg/wiki/Metamodules)
