@@ -21,6 +21,7 @@ None Provided
 ## Extra Info
 ### Version
 The `core.defaults` module is currently at version **0.0.1**.
+
 For reference the current Neorg version is **0.1**.
 
 ### Requires

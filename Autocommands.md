@@ -92,6 +92,7 @@ return mymodule
 ## Extra Info
 ### Version
 The `core.autocommands` module is currently at version **0.0.9**.
+
 For reference the current Neorg version is **0.1**.
 
 ### Requires
