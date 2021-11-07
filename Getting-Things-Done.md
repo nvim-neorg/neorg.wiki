@@ -14,3 +14,7 @@ It's here where the keybinds and commands are created in order to interact with 
 - `core.keybinds`: (check KEYBINDS for usage)
 - `core.gtd.ui`: for gtd UI components
 - `core.neorgcmd`: to add commands capabilities
+
+## Developer Usage
+### Examples
+None Provided
