@@ -28,7 +28,7 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.1**.
+This module supports at least version **0.0.8**.
 The current Neorg version is **0.0.8**.
 
 ### Requires
