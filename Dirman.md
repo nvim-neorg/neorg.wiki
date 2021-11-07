@@ -46,6 +46,17 @@ This segment will detail all of the functions `core.dirman` exposes. All of thes
   -- @Description Updates completions for the :Neorg command
   sync = function()
   ```
+- ```lua
+    -- @Summary Creates a new Neorg file
+    -- @Description Takes in a path (can include directories) and creates a .norg file from that path
+    -- @Param  path (string) - a path to place the .norg file in
+    create_file = function(path)
+  ```
+- ```lua
+    -- @Summary Sets the current workspace to the last cached workspace
+    -- @Description Reads the neorg_last_workspace.txt file and loads the cached workspace from there
+    set_last_workspace = function()
+  ```
 
 ### Events
 `core.dirman` exposes two events you can hook into - `workspace_changed` and `workspace_added`.

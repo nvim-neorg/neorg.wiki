@@ -14,6 +14,7 @@
 
 ### Usage
 - [Managing Workspaces](https://github.com/vhyrro/neorg/wiki/Workspace-Management)
+- [Constructing a Workflow](https://github.com/vhyrro/neorg/wiki/Constructing-a-Workflow)
 
 ### For the programmer
 - [Writing my own module](https://github.com/vhyrro/neorg/wiki/Creating-Modules)
