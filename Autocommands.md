@@ -54,7 +54,6 @@ mymodule.load = function()
 end
 
 -- Listen for any incoming events
-
 mymodule.on_event = function(event)
     -- If it's the event we're looking for then do something!
     if event.type == "core.autocommands.events.insertleave" then
