@@ -30,3 +30,10 @@ It's here where the keybinds and commands are created in order to interact with 
 ## Developer Usage
 ### Examples
 None Provided
+
+## Extra Info
+### Requires
+- `core.norg.dirman` - undocumented module
+- `core.keybinds` - undocumented module
+- `core.gtd.ui` - undocumented module
+- `core.neorgcmd` - undocumented module

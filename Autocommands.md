@@ -1,4 +1,4 @@
-# Autocommand module for Neorg
+# AUTOCOMMAND MODULE FOR NEORG
 
 This module exposes functionality for subscribing to autocommands and performing actions based on those autocommands
 
@@ -35,7 +35,7 @@ Upon receiving an event, it will come in this format:
 
 ## Usage
 ### How to Apply
-- This module is already present in the `core.defaults` metamodule.
+- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
   ["core.defaults"] = {},
@@ -88,3 +88,7 @@ mymodule.events.subscribed = {
 return mymodule
 ```
 
+
+## Extra Info
+### Requires
+This module does not require any other modules to operate.

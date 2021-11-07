@@ -1,5 +1,6 @@
-    This file contains all of the most important
-    modules that any user would want to have a "just works" experience.
+
+This file contains all of the most important
+modules that any user would want to have a "just works" experience.
 
 ## Usage
 ### How to Apply
@@ -16,3 +17,7 @@
 ## Developer Usage
 ### Examples
 None Provided
+
+## Extra Info
+### Requires
+This module does not require any other modules to operate.
