@@ -29,3 +29,4 @@ Neorg comes with its own builtin modules to make development easier. Below is a 
 - [`core.norg.concealer`](https://github.com/vhyrro/neorg/wiki/Concealing#api-functions) - beautifies your text editing experience by using sleek icons in place of certain patterns of text
 - [`core.norg.dirman`](https://github.com/vhyrro/neorg/wiki/Dirman) - manages your directories as workspaces that you can easily jump to
 - [`core.highlights`](https://github.com/vhyrro/neorg/wiki/Custom-Highlights#api-calls-for-corehighlights) - manages Neorg highlight groups and their colours.
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - manage your tasks with Neorg, using the Getting Things Done methodology
