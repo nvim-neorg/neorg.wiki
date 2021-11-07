@@ -25,7 +25,7 @@ It's here where the keybinds and commands are created in order to interact with 
      }
   }
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
+  Consult the [configuration](###Configuration) section to see how you can configure `core.gtd.base` to your liking.
 
 ## Developer Usage
 ### Examples
