@@ -1,4 +1,4 @@
-# Base module for the Getting Things Done methodology
+# Base module for GTD workflow
 
 ## Summary
 Manages your tasks with Neorg using the Getting Things Done methodology.
