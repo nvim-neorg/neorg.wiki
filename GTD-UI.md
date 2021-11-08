@@ -25,21 +25,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_waiting_for`
-- `edit_task_at_cursor`
 - `display_weekly_summary`
-- `close_buffer`
-- `show_views_popup`
 - `get_by_var`
-- `display_contexts`
+- `display_waiting_for`
 - `toggle_details`
+- `goto_node`
+- `display_someday`
+- `edit_task`
+- `display_contexts`
+- `show_views_popup`
+- `refetch_data_not_extracted`
 - `display_today_tasks`
 - `display_projects`
-- `display_someday`
-- `goto_node`
-- `edit_task`
+- `edit_task_at_cursor`
 - `show_capture_popup`
-- `refetch_data_not_extracted`
+- `close_buffer`
 
 ### Examples
 None Provided
@@ -63,3 +63,6 @@ The current Neorg version is **0.0.8**.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Get tasks, projects and useful informations for GTD
 - `core.integrations.treesitter` - undocumented module
 - `core.mode` - undocumented module
+
+### Required by
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.

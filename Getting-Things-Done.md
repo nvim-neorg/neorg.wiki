@@ -59,3 +59,6 @@ This module does not import any other files.
 - `core.keybinds` - undocumented module
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely display GTD related informations
 - `core.neorgcmd` - undocumented module
+
+### Required by
+This module isn't required by any other module.
