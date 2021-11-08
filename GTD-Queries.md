@@ -21,19 +21,21 @@ Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
 
 ## Developer Usage
 ### Public API
-- `get`
+This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
+
+- `date_converter`
 - `diff_with_today`
-- `get_end_project`
-- `update`
-- `create`
-- `modify`
-- `delete`
+- `get`
 - `get_at_cursor`
 - `sort_by`
-- `date_converter`
-- `starting_after_today`
+- `delete`
 - `add_metadata`
+- `get_end_project`
+- `starting_after_today`
+- `modify`
+- `update`
 - `get_end_document_content`
+- `create`
 
 ### Examples
 #### Get all tasks and projets from buffer

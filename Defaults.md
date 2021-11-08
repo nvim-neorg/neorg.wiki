@@ -21,6 +21,8 @@ modules that any user would want to have a "just works" experience.
 
 ## Developer Usage
 ### Public API
+This segment will detail all of the functions `core.defaults` exposes. All of these functions reside in the `public` table.
+
 
 ### Examples
 None Provided

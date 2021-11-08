@@ -24,6 +24,8 @@ It's here where the keybinds and commands are created in order to interact with 
 
 ## Developer Usage
 ### Public API
+This segment will detail all of the functions `core.gtd.base` exposes. All of these functions reside in the `public` table.
+
 
 ### Examples
 None Provided
