@@ -17,7 +17,7 @@ modules that any user would want to have a "just works" experience.
      }
   }
   ```
-  Consult the [configuration](###Configuration) section to see how you can configure `core.defaults` to your liking.
+  Consult the [configuration](#Configuration) section to see how you can configure `core.defaults` to your liking.
 
 ### Configuration
 - `enable`

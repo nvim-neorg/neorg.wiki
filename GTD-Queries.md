@@ -17,7 +17,7 @@ Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
      }
   }
   ```
-  Consult the [configuration](###Configuration) section to see how you can configure `core.gtd.queries` to your liking.
+  Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.queries` to your liking.
 
 ### Configuration
 No configuration provided
@@ -25,19 +25,19 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `date_converter`
-- `diff_with_today`
-- `sort_by`
-- `get_at_cursor`
-- `add_metadata`
+- `starting_after_today`
 - `create`
 - `delete`
-- `starting_after_today`
-- `modify`
-- `get`
-- `update`
+- `date_converter`
 - `get_end_project`
 - `get_end_document_content`
+- `get`
+- `update`
+- `add_metadata`
+- `get_at_cursor`
+- `sort_by`
+- `modify`
+- `diff_with_today`
 
 ### Examples
 #### Get all tasks and projets from buffer
