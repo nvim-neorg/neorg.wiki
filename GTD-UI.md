@@ -20,6 +20,23 @@ This module is like a sub-module for `norg.gtd.base` , exposing public functions
   Consult the [configuration](###Configuration) section to see how you can configure `core.gtd.ui` to your liking.
 
 ## Developer Usage
+### Public API
+- `display_today_tasks`
+- `display_someday`
+- `edit_task`
+- `show_capture_popup`
+- `show_views_popup`
+- `edit_task_at_cursor`
+- `display_waiting_for`
+- `display_weekly_summary`
+- `goto_node`
+- `get_by_var`
+- `refetch_data_not_extracted`
+- `toggle_details`
+- `display_contexts`
+- `display_projects`
+- `close_buffer`
+
 ### Examples
 None Provided
 

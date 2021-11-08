@@ -20,6 +20,21 @@ Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
   Consult the [configuration](###Configuration) section to see how you can configure `core.gtd.queries` to your liking.
 
 ## Developer Usage
+### Public API
+- `get`
+- `diff_with_today`
+- `get_end_project`
+- `update`
+- `create`
+- `modify`
+- `delete`
+- `get_at_cursor`
+- `sort_by`
+- `date_converter`
+- `starting_after_today`
+- `add_metadata`
+- `get_end_document_content`
+
 ### Examples
 #### Get all tasks and projets from buffer
 ```lua

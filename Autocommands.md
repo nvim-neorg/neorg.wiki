@@ -54,6 +54,9 @@ Upon receiving an event, it will come in this format:
   Consult the [configuration](###Configuration) section to see how you can configure `core.autocommands` to your liking.
 
 ## Developer Usage
+### Public API
+- `enable_autocommand`
+
 ### Examples
 #### Binding to an Autocommand
 ```lua
