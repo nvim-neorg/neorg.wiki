@@ -34,5 +34,5 @@ The current Neorg version is **0.0.8**.
 ### Requires
 - `core.norg.dirman` - undocumented module
 - `core.keybinds` - undocumented module
-- `core.gtd.ui` - undocumented module
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely display GTD related informations
 - `core.neorgcmd` - undocumented module
