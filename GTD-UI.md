@@ -25,21 +25,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `refetch_data_not_extracted`
-- `edit_task_at_cursor`
-- `show_capture_popup`
-- `display_contexts`
-- `show_views_popup`
-- `edit_task`
-- `display_today_tasks`
-- `display_projects`
-- `toggle_details`
-- `display_someday`
 - `display_waiting_for`
+- `edit_task_at_cursor`
 - `display_weekly_summary`
 - `close_buffer`
-- `goto_node`
+- `show_views_popup`
 - `get_by_var`
+- `display_contexts`
+- `toggle_details`
+- `display_today_tasks`
+- `display_projects`
+- `display_someday`
+- `goto_node`
+- `edit_task`
+- `show_capture_popup`
+- `refetch_data_not_extracted`
 
 ### Examples
 None Provided
@@ -48,6 +48,13 @@ None Provided
 ### Version
 This module supports at least version **0.0.8**.
 The current Neorg version is **0.0.8**.
+
+### Imports
+- [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/displayers.lua)
+- [`core.gtd.ui.helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/helpers.lua)
+- [`core.gtd.ui.views_popup_helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/views_popup_helpers.lua)
+- [`core.gtd.ui.edit_popup_helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/edit_popup_helpers.lua)
+- [`core.gtd.ui.selection_popups`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/selection_popups.lua)
 
 ### Requires
 - `core.ui` - undocumented module

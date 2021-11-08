@@ -26,18 +26,18 @@ No configuration provided
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
 - `starting_after_today`
-- `create`
 - `delete`
+- `create`
+- `update`
 - `date_converter`
+- `diff_with_today`
 - `get_end_project`
 - `get_end_document_content`
-- `get`
-- `update`
-- `add_metadata`
 - `get_at_cursor`
 - `sort_by`
 - `modify`
-- `diff_with_today`
+- `get`
+- `add_metadata`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -57,6 +57,12 @@ print(tasks, projects)
 ### Version
 This module supports at least version **0.0.8**.
 The current Neorg version is **0.0.8**.
+
+### Imports
+- [`core.gtd.queries.helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/helpers.lua)
+- [`core.gtd.queries.retrievers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/retrievers.lua)
+- [`core.gtd.queries.creators`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/creators.lua)
+- [`core.gtd.queries.modifiers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/modifiers.lua)
 
 ### Requires
 - `core.norg.dirman` - undocumented module

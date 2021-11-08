@@ -51,6 +51,9 @@ None Provided
 This module supports at least version **0.0.8**.
 The current Neorg version is **0.0.8**.
 
+### Imports
+This module does not import any other files.
+
 ### Requires
 - `core.norg.dirman` - undocumented module
 - `core.keybinds` - undocumented module
