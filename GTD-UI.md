@@ -25,21 +25,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_projects`
-- `display_contexts`
-- `display_waiting_for`
-- `show_views_popup`
-- `edit_task`
-- `display_someday`
-- `toggle_details`
-- `goto_node`
-- `edit_task_at_cursor`
-- `show_capture_popup`
 - `close_buffer`
 - `display_weekly_summary`
 - `get_by_var`
 - `refetch_data_not_extracted`
+- `toggle_details`
+- `display_contexts`
+- `show_capture_popup`
+- `show_views_popup`
 - `display_today_tasks`
+- `display_projects`
+- `edit_task_at_cursor`
+- `goto_node`
+- `edit_task`
+- `display_someday`
+- `display_waiting_for`
 
 ### Examples
 None Provided
