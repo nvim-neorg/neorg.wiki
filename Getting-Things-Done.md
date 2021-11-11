@@ -23,9 +23,9 @@ It's here where the keybinds and commands are created in order to interact with 
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
 
 ### Configuration
-- `exclude`
+- `workspace`
 ```lua
-{}
+"default"
 ```
 - `default_lists`
 ```lua
@@ -33,9 +33,9 @@ It's here where the keybinds and commands are created in order to interact with 
   inbox = "inbox.norg"
 }
 ```
-- `workspace`
+- `exclude`
 ```lua
-"default"
+{}
 ```
 ## Developer Usage
 ### Public API
