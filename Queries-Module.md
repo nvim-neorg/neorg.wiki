@@ -1,0 +1,75 @@
+# Queries Module
+
+## Summary
+TS wrapper in order to fetch nodes using a custom tree table
+
+## Overview
+This module uses tree-like tables in order to fetch useful informations from a TS tree.
+
+## Usage
+### How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.queries.native"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.queries.native` to your liking.
+
+### Configuration
+No configuration provided
+## Developer Usage
+### Public API
+This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
+
+- `query_from_tree`
+- `find_parent_node`
+- `query_nodes_from_buf`
+- `extract_nodes`
+
+### Examples
+#### Get the content of all todo_item1 in a norg file
+```lua
+local buf = 1 -- The buffer to query informations
+
+--- @type core.queries.native.tree_node[]
+local tree = {
+    {
+        query = { "first", "document_content" },
+        subtree = {
+            {
+                query = { "all", "generic_list" },
+                recursive = true,
+                subtree = {
+                    {
+                        query = { "all", "todo_item1" },
+                    },
+                },
+            },
+        },
+    },
+}
+
+-- Get a list of { node, buf }
+local nodes = module.required["core.queries.native"].query_nodes_from_buf(tree, buf)
+local extracted_nodes = module.required["core.queries.native"].extract_nodes(nodes)
+
+print(nodes, extracted_nodes)
+```
+
+
+## Extra Info
+### Version
+This module supports at least version **0.0.8**.
+The current Neorg version is **0.0.8**.
+
+### Imports
+This module does not import any other files.
+
+### Requires
+- `core.integrations.treesitter` - undocumented module
+
+### Required by
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Get tasks, projects and useful informations for GTD
