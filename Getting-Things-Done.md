@@ -33,10 +33,6 @@ It's here where the keybinds and commands are created in order to interact with 
 ```lua
 "default"
 ```
-- `exclude`
-```lua
-{}
-```
 - `syntax`
 ```lua
 {
@@ -45,6 +41,10 @@ It's here where the keybinds and commands are created in order to interact with 
   start = "#time.start",
   waiting = "#waiting.for"
 }
+```
+- `exclude`
+```lua
+{}
 ```
 ## Developer Usage
 ### Public API
