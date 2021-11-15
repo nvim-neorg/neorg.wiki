@@ -126,11 +126,11 @@ It currently provides custom indentation and hop functionality.
 ```lua
 1
 ```
-- `goto_links`
+- `indent`
 ```lua
 true
 ```
-- `indent`
+- `goto_links`
 ```lua
 true
 ```
