@@ -27,12 +27,6 @@ It's here where the keybinds and commands are created in order to interact with 
 ```lua
 {}
 ```
-- `default_lists`
-```lua
-{
-  inbox = "inbox.norg"
-}
-```
 - `workspace`
 ```lua
 "default"
@@ -44,6 +38,12 @@ It's here where the keybinds and commands are created in order to interact with 
   due = "#time.due",
   start = "#time.start",
   waiting = "#waiting.for"
+}
+```
+- `default_lists`
+```lua
+{
+  inbox = "inbox.norg"
 }
 ```
 ## Developer Usage
