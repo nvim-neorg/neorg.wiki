@@ -23,6 +23,19 @@ It's here where the keybinds and commands are created in order to interact with 
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
 
 ### Configuration
+- `syntax`
+```lua
+{
+  context = "#contexts",
+  due = "#time.due",
+  start = "#time.start",
+  waiting = "#waiting.for"
+}
+```
+- `workspace`
+```lua
+"default"
+```
 - `exclude`
 ```lua
 {}
@@ -31,19 +44,6 @@ It's here where the keybinds and commands are created in order to interact with 
 ```lua
 {
   inbox = "inbox.norg"
-}
-```
-- `workspace`
-```lua
-"default"
-```
-- `syntax`
-```lua
-{
-  context = "#contexts",
-  due = "#time.due",
-  start = "#time.start",
-  waiting = "#waiting.for"
 }
 ```
 ## Developer Usage
