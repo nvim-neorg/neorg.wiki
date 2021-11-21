@@ -28,18 +28,6 @@ It currently provides custom indentation and hop functionality.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports` to your liking.
 
 ### Configuration
-- `goto_links`
-```lua
-true
-```
-- `indent`
-```lua
-true
-```
-- `fuzzing_threshold`
-```lua
-1
-```
 - `indent_config`
 ```lua
 {
@@ -134,12 +122,24 @@ true
   }
 }
 ```
+- `fuzzing_threshold`
+```lua
+1
+```
+- `goto_links`
+```lua
+true
+```
+- `indent`
+```lua
+true
+```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
-- `create_indent`
 - `indent_line`
+- `create_indent`
 - `locate_link`
 - `goto_link`
 
