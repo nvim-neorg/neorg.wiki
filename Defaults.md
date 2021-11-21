@@ -22,7 +22,7 @@ modules that any user would want to have a "just works" experience.
 ### Configuration
 - `enable`
 ```lua
-{ "core.autocommands", "core.neorgcmd", "core.keybinds", "core.mode", "core.norg.qol.todo_items", "core.norg.esupports", "core.norg.esupports.metagen", "core.integrations.treesitter", "core.norg.manoeuvre" }
+{ "core.autocommands", "core.neorgcmd", "core.keybinds", "core.mode", "core.norg.qol.todo_items", "core.norg.esupports", "core.norg.esupports.metagen", "core.integrations.treesitter", "core.norg.manoeuvre", "core.norg.news" }
 ```
 ## Developer Usage
 ### Public API
