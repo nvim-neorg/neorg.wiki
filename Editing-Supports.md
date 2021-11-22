@@ -139,9 +139,9 @@ true
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
 - `indent_line`
-- `create_indent`
-- `locate_link`
 - `goto_link`
+- `locate_link`
+- `create_indent`
 
 ### Examples
 None Provided
