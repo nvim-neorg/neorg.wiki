@@ -27,15 +27,14 @@ It's here where the keybinds and commands are created in order to interact with 
 ```lua
 "default"
 ```
-- `default_lists`
+- `displayers`
 ```lua
 {
-  inbox = "inbox.norg"
+  projects = {
+    show_completed_projects = true,
+    show_projects_without_tasks = true
+  }
 }
-```
-- `exclude`
-```lua
-{}
 ```
 - `syntax`
 ```lua
@@ -46,14 +45,15 @@ It's here where the keybinds and commands are created in order to interact with 
   waiting = "#waiting.for"
 }
 ```
-- `displayers`
+- `default_lists`
 ```lua
 {
-  projects = {
-    show_completed_projects = true,
-    show_projects_without_tasks = true
-  }
+  inbox = "inbox.norg"
 }
+```
+- `exclude`
+```lua
+{}
 ```
 ## Developer Usage
 ### Public API
