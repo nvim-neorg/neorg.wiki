@@ -25,16 +25,16 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
+- `display_today_tasks`
+- `edit_task`
 - `display_someday`
 - `show_views_popup`
-- `edit_task_at_cursor`
-- `show_capture_popup`
-- `display_projects`
-- `display_today_tasks`
-- `display_contexts`
-- `display_weekly_summary`
 - `display_waiting_for`
-- `edit_task`
+- `show_capture_popup`
+- `display_weekly_summary`
+- `edit_task_at_cursor`
+- `display_contexts`
+- `display_projects`
 
 ### Examples
 None Provided
@@ -58,6 +58,7 @@ The current Neorg version is **0.0.8**.
 - `core.integrations.treesitter` - undocumented module
 - `core.mode` - undocumented module
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom tree table
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.

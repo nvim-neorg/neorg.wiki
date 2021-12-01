@@ -110,4 +110,5 @@ This module does not import any other files.
 This module does not require any other modules to operate.
 
 ### Required by
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely display GTD related informations
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.

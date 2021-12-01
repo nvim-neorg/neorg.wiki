@@ -32,10 +32,6 @@ It currently provides custom indentation and hop functionality.
 ```lua
 true
 ```
-- `indent`
-```lua
-true
-```
 - `indent_config`
 ```lua
 {
@@ -130,6 +126,10 @@ true
   }
 }
 ```
+- `indent`
+```lua
+true
+```
 - `fuzzing_threshold`
 ```lua
 1
@@ -139,9 +139,9 @@ true
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
 - `create_indent`
-- `locate_link`
 - `indent_line`
 - `goto_link`
+- `locate_link`
 
 ### Examples
 None Provided
