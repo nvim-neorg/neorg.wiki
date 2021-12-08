@@ -23,19 +23,19 @@ It's here where the keybinds and commands are created in order to interact with 
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
 
 ### Configuration
-- `default_lists`
+- `exclude`
 ```lua
-{
-  inbox = "inbox.norg"
-}
+{}
 ```
 - `workspace`
 ```lua
 "default"
 ```
-- `exclude`
+- `default_lists`
 ```lua
-{}
+{
+  inbox = "inbox.norg"
+}
 ```
 - `syntax`
 ```lua
