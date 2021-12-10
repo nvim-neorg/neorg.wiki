@@ -18,45 +18,49 @@
 - [Hotswapping modules](https://github.com/nvim-neorg/neorg/wiki/Hotswapping-Modules)
 - [Difference between module.public and module.config.public](https://github.com/nvim-neorg/neorg/wiki/Public-vs-Public-Config)
 - [Metamodules](https://github.com/nvim-neorg/neorg/wiki/Metamodules)
-- Inbuilt modules:
-	- `core.highlights`
-	- `core.scanner`
-	- `core.norg.manoeuvre`
-	- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News)
-	- [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
-	- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands)
-	- `core.ui`
-	- `core.gtd.ui.views_popup_helpers`
-	- `core.neorgcmd.commands.return`
-	- `core.norg.concealer.preset_basic`
-	- `core.norg.concealer.preset_diamond`
-	- `core.gtd.ui.displayers`
-	- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
-	- `core.mode`
-	- [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults)
-	- `core.gtd.queries.modifiers`
-	- `core.integrations.treesitter`
-	- `core.gtd.queries.helpers`
-	- `core.ui.selection_popup`
-	- `core.norg.dirman`
-	- `core.keybinds`
-	- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI)
-	- `core.neorgcmd`
-	- `core.gtd.queries.retrievers`
-	- `core.ui.text_popup`
-	- `core.gtd.ui.selection_popups`
-	- `core.norg.concealer`
-	- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module)
-	- `core.neorgcmd.commands.module.load`
-	- `core.norg.qol.todo_items`
-	- `core.neorgcmd.commands.module.list`
-	- `core.norg.esupports.metagen`
-	- `core.gtd.queries.creators`
-	- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
-	- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
-	- `core.keybinds.default_keybinds`
-	- `core.gtd.ui.edit_popup_helpers`
-	- `core.norg.completion`
-	- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries)
-	- `core.norg.concealer.preset_varied`
-	- `core.integrations.nvim-compe`
+
+<details>
+<summary>Inbuilt modules:</summary>
+
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands)
+- [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults)
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries)
+- `core.gtd.queries.creators`
+- `core.gtd.queries.helpers`
+- `core.gtd.queries.modifiers`
+- `core.gtd.queries.retrievers`
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI)
+- `core.gtd.ui.displayers`
+- `core.gtd.ui.edit_popup_helpers`
+- `core.gtd.ui.selection_popups`
+- `core.gtd.ui.views_popup_helpers`
+- `core.highlights`
+- [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
+- `core.integrations.nvim-compe`
+- `core.integrations.treesitter`
+- `core.keybinds`
+- `core.keybinds.default_keybinds`
+- `core.mode`
+- `core.neorgcmd`
+- `core.neorgcmd.commands.module.list`
+- `core.neorgcmd.commands.module.load`
+- `core.neorgcmd.commands.return`
+- `core.norg.completion`
+- `core.norg.concealer`
+- `core.norg.concealer.preset_basic`
+- `core.norg.concealer.preset_diamond`
+- `core.norg.concealer.preset_varied`
+- `core.norg.dirman`
+- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
+- `core.norg.esupports.metagen`
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
+- `core.norg.manoeuvre`
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News)
+- `core.norg.qol.todo_items`
+- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module)
+- `core.scanner`
+- `core.ui`
+- `core.ui.selection_popup`
+- `core.ui.text_popup`
+</details>
