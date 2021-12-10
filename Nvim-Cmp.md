@@ -1,7 +1,7 @@
 # Integrating Neorg with `nvim-cmp`
 
 ## Summary
-A module for integrating nvim-cmp with Neorg
+A module for integrating nvim-cmp with Neorg.
 
 ## Overview
 

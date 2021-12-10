@@ -90,7 +90,7 @@ This module does not import any other files.
 ### Requires
 - `core.norg.dirman` - undocumented module
 - `core.keybinds` - undocumented module
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely display GTD related informations
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - `core.neorgcmd` - undocumented module
 
 ### Required by

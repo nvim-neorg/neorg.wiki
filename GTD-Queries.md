@@ -1,7 +1,7 @@
 # GTD Queries module
 
 ## Summary
-Get tasks, projects and useful informations for GTD
+Gets tasks, projects and useful information for the GTD system.
 
 ## Overview
 
@@ -25,19 +25,19 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `get_end_document_content`
-- `get`
+- `modify`
 - `date_converter`
 - `diff_with_today`
-- `update`
 - `delete`
+- `get_end_document_content`
+- `update`
 - `get_at_cursor`
-- `get_end_project`
-- `modify`
-- `sort_by`
+- `get`
 - `add_metadata`
-- `starting_after_today`
 - `create`
+- `sort_by`
+- `starting_after_today`
+- `get_end_project`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -66,8 +66,8 @@ The current Neorg version is **0.0.8**.
 
 ### Requires
 - `core.norg.dirman` - undocumented module
-- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom tree table
+- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - `core.integrations.treesitter` - undocumented module
 
 ### Required by
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely display GTD related informations
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

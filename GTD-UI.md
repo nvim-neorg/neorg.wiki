@@ -1,11 +1,11 @@
 # GTD UI module
 
 ## Summary
-Nicely display GTD related informations
+Nicely displays GTD related information.
 
 ## Overview
 
-This module is like a sub-module for `norg.gtd.base` , exposing public functions to display nicely aggregated stuff, like tasks and projects.
+This module is like a sub-module for `core.gtd.base`, exposing public functions to display nicely aggregated stuff like tasks and projects.
 
 ## Usage
 ### How to Apply
@@ -25,16 +25,16 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `show_views_popup`
-- `edit_task`
-- `display_contexts`
-- `display_someday`
-- `display_today_tasks`
-- `display_projects`
-- `display_weekly_summary`
 - `display_waiting_for`
-- `show_capture_popup`
+- `display_contexts`
+- `display_weekly_summary`
+- `display_today_tasks`
+- `show_views_popup`
+- `display_projects`
 - `edit_task_at_cursor`
+- `display_someday`
+- `show_capture_popup`
+- `edit_task`
 
 ### Examples
 None Provided
@@ -54,10 +54,10 @@ The current Neorg version is **0.0.8**.
 - `core.ui` - undocumented module
 - `core.keybinds` - undocumented module
 - `core.norg.dirman` - undocumented module
-- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Get tasks, projects and useful informations for GTD
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - `core.integrations.treesitter` - undocumented module
 - `core.mode` - undocumented module
-- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom tree table
+- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
