@@ -57,6 +57,6 @@
 	- `core.keybinds.default_keybinds`
 	- `core.gtd.ui.edit_popup_helpers`
 	- `core.norg.completion`
-	- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries)
+	- [`core.gtd.queries`](GTD-Queries.md)
 	- `core.norg.concealer.preset_varied`
 	- `core.integrations.nvim-compe`
