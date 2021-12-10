@@ -35,8 +35,8 @@ This segment will detail all of the functions `core.norg.esupports` exposes. All
 
 - `locate_link`
 - `goto_link`
-- `create_indent`
 - `indent_line`
+- `create_indent`
 
 ### Examples
 None Provided
