@@ -28,11 +28,24 @@ The date should have to format yyyy-mm-dd.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.journal` to your liking.
 
 ### Configuration
+- `workspace`
+
+which workspace to use for the journal files, default is the current
+
+```lua
+nil
+```
 - `journal_folder`
+
+the name for the folder in which the journal files are put
+
 ```lua
 "/journal/"
 ```
 - `use_folders`
+
+wheter to use folders for years and months
+
 ```lua
 true
 ```

@@ -24,35 +24,50 @@ It's here where the keybinds and commands are created in order to interact with 
 
 ### Configuration
 - `workspace`
+
+Workspace name to use for gtd related lists
+
 ```lua
 "default"
 ```
 - `default_lists`
+
+Filenames to use for default lists
+
 ```lua
 {
-  inbox = "inbox.norg"
+  inbox = "inbox.norg",
 }
 ```
 - `exclude`
+
+You can exclude files from gtd parsing by passing them here (relative file path from workspace root)
+
 ```lua
 {}
 ```
 - `syntax`
+
+The syntax to use for gtd.
+
 ```lua
 {
   context = "#contexts",
-  due = "#time.due",
   start = "#time.start",
-  waiting = "#waiting.for"
+  due = "#time.due",
+  waiting = "#waiting.for",
 }
 ```
 - `displayers`
+
+User configurations for GTD views
+
 ```lua
 {
   projects = {
-    show_completed_projects = true,
-    show_projects_without_tasks = true
-  }
+show_completed_projects = true,
+show_projects_without_tasks = true,
+  },
 }
 ```
 ## Developer Usage

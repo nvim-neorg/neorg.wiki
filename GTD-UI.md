@@ -26,15 +26,15 @@ No configuration provided
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
 - `display_projects`
-- `display_waiting_for`
-- `edit_task`
-- `edit_task_at_cursor`
-- `display_contexts`
 - `show_views_popup`
-- `display_today_tasks`
-- `display_someday`
-- `display_weekly_summary`
 - `show_capture_popup`
+- `display_today_tasks`
+- `display_waiting_for`
+- `display_someday`
+- `display_contexts`
+- `edit_task_at_cursor`
+- `edit_task`
+- `display_weekly_summary`
 
 ### Examples
 None Provided

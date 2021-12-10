@@ -24,35 +24,14 @@ Handles the displaying of Neorg news and other forms of media in a popup.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.news` to your liking.
 
 ### Configuration
-- `sources`
-```lua
-{
-  news = {
-    condition = <function 1>,
-    config = {
-      custom = {
-        center_x = true,
-        center_y = true
-      },
-      window = {
-        border = "single",
-        height = 40,
-        relative = "win",
-        style = "minimal",
-        width = 100
-      }
-    },
-    template = { <function 2> }
-  }
-}
-```
+No public configuration
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.news` exposes. All of these functions reside in the `public` table.
 
-- `display_news`
 - `parse_source`
 - `parse_all_sources`
+- `display_news`
 
 ### Examples
 None Provided

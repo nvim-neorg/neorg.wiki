@@ -20,10 +20,7 @@ modules that any user would want to have a "just works" experience.
   Consult the [configuration](#Configuration) section to see how you can configure `core.defaults` to your liking.
 
 ### Configuration
-- `enable`
-```lua
-{ "core.autocommands", "core.neorgcmd", "core.keybinds", "core.mode", "core.norg.qol.todo_items", "core.norg.esupports", "core.norg.esupports.metagen", "core.integrations.treesitter", "core.norg.manoeuvre", "core.norg.news" }
-```
+No configuration provided
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.defaults` exposes. All of these functions reside in the `public` table.
