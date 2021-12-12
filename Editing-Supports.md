@@ -33,10 +33,10 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
-- `goto_link`
-- `locate_link`
-- `indent_line`
 - `create_indent`
+- `indent_line`
+- `locate_link`
+- `goto_link`
 
 ### Examples
 None Provided
