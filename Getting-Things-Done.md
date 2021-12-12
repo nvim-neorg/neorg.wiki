@@ -4,6 +4,9 @@
 Manages your tasks with Neorg using the Getting Things Done methodology.
 
 ## Overview
+GTD ("Getting Things Done") is a system designed to make collecting and executing ideas simple.
+You can read more about the GTD implementation [here](https://www.ionos.com/startupguide/productivity/getting-things-done-gtd)!
+
 It's here where the keybinds and commands are created in order to interact with GTD stuff
 
 - Call the command `:Neorg gtd views` to nicely show your tasks and projects
