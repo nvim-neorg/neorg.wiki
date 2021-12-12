@@ -46,6 +46,8 @@ This module does not import any other files.
 
 ### Requires
 - `core.ui` - undocumented module
+- [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
+- `core.neorgcmd` - undocumented module
 
 ### Required by
 This module isn't required by any other module.

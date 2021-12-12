@@ -60,6 +60,7 @@
 - `core.norg.qol.todo_items`
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module)
 - `core.scanner`
+- [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage)
 - `core.ui`
 - `core.ui.selection_popup`
 - `core.ui.text_popup`
