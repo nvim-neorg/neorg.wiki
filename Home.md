@@ -24,57 +24,57 @@ Neorg come with some default modules that will be automatically loaded if you re
 
 - `core.norg.qol.todo_items` - undocumented module
 - `core.norg.esupports.metagen` - undocumented module
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- `core.neorgcmd` - undocumented module
-- `core.keybinds` - undocumented module
-- `core.integrations.treesitter` - undocumented module
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
-- `core.norg.manoeuvre` - undocumented module
-- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
 - `core.mode` - undocumented module
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- `core.keybinds` - undocumented module
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
+- `core.norg.manoeuvre` - undocumented module
+- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
+- `core.integrations.treesitter` - undocumented module
+- `core.neorgcmd` - undocumented module
 
 # All Neorg Modules
 
 Neorg comes with its own builtin modules to make development easier. Below is a list of all currently implemented builtin modules:
-- `core.norg.concealer` - undocumented module
-- `core.ui.selection_popup` - undocumented module
-- [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) - A module for integrating nvim-cmp with Neorg.
-- `core.neorgcmd.commands.module.load` - undocumented module
-- `core.highlights` - undocumented module
-- `core.gtd.queries.retrievers` - undocumented module
-- `core.norg.concealer.preset_diamond` - undocumented module
-- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
-- `core.gtd.queries.helpers` - undocumented module
-- `core.neorgcmd.commands.return` - undocumented module
-- `core.norg.dirman` - undocumented module
-- `core.ui.text_popup` - undocumented module
-- `core.gtd.ui.displayers` - undocumented module
-- `core.keybinds.default_keybinds` - undocumented module
-- `core.norg.completion` - undocumented module
-- `core.norg.concealer.preset_varied` - undocumented module
-- `core.gtd.queries.modifiers` - undocumented module
-- `core.integrations.nvim-compe` - undocumented module
 - `core.norg.qol.todo_items` - undocumented module
+- [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) - A module for integrating nvim-cmp with Neorg.
 - `core.norg.esupports.metagen` - undocumented module
-- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.
-- `core.gtd.ui.views_popup_helpers` - undocumented module
-- `core.gtd.ui.selection_popups` - undocumented module
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
-- `core.gtd.queries.creators` - undocumented module
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- `core.neorgcmd` - undocumented module
-- `core.keybinds` - undocumented module
-- `core.integrations.treesitter` - undocumented module
-- [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
-- `core.ui` - undocumented module
-- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
-- `core.gtd.ui.edit_popup_helpers` - undocumented module
-- `core.norg.manoeuvre` - undocumented module
-- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
-- `core.scanner` - undocumented module
-- `core.norg.concealer.preset_basic` - undocumented module
-- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - `core.mode` - undocumented module
-- [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- `core.ui` - undocumented module
+- `core.norg.completion` - undocumented module
+- `core.norg.concealer.preset_diamond` - undocumented module
+- `core.highlights` - undocumented module
+- `core.gtd.ui.displayers` - undocumented module
+- `core.gtd.queries.creators` - undocumented module
+- `core.norg.dirman` - undocumented module
+- `core.keybinds` - undocumented module
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.
+- `core.norg.concealer.preset_basic` - undocumented module
+- `core.scanner` - undocumented module
+- `core.norg.concealer.preset_varied` - undocumented module
+- `core.neorgcmd.commands.module.load` - undocumented module
 - `core.neorgcmd.commands.module.list` - undocumented module
+- `core.neorgcmd.commands.return` - undocumented module
+- `core.gtd.ui.views_popup_helpers` - undocumented module
+- `core.ui.text_popup` - undocumented module
+- [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
+- `core.norg.manoeuvre` - undocumented module
+- `core.gtd.ui.selection_popups` - undocumented module
+- `core.norg.concealer` - undocumented module
+- `core.gtd.queries.retrievers` - undocumented module
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
+- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
+- `core.integrations.treesitter` - undocumented module
+- `core.gtd.queries.modifiers` - undocumented module
+- `core.neorgcmd` - undocumented module
+- `core.gtd.queries.helpers` - undocumented module
+- `core.ui.selection_popup` - undocumented module
+- [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
+- `core.gtd.ui.edit_popup_helpers` - undocumented module
+- `core.integrations.nvim-compe` - undocumented module
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
+- `core.keybinds.default_keybinds` - undocumented module
+- [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
