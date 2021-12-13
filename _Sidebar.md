@@ -53,6 +53,7 @@
 - `core.norg.concealer.preset_varied`
 - `core.norg.dirman`
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
+- `core.norg.esupports.hop`
 - `core.norg.esupports.metagen`
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
 - `core.norg.manoeuvre`
