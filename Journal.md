@@ -61,7 +61,7 @@ None Provided
 ## Extra Info
 ### Version
 This module supports at least version **0.1**.
-The current Neorg version is **0.0.8**.
+The current Neorg version is **0.0.9**.
 
 ### Imports
 This module does not import any other files.
