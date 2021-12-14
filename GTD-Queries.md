@@ -25,21 +25,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `get_end_document_content`
+- `sort_by`
+- `get_at_cursor`
+- `update`
+- `delete`
+- `date_converter`
+- `get`
 - `insert`
 - `starting_after_today`
-- `delete`
-- `update`
-- `date_converter`
-- `create`
 - `modify`
-- `get_tag`
 - `add_metadata`
-- `diff_with_today`
-- `get_at_cursor`
-- `get`
+- `get_tag`
+- `create`
 - `get_end_project`
-- `sort_by`
+- `diff_with_today`
+- `get_end_document_content`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -73,3 +73,4 @@ The current Neorg version is **0.0.9**.
 
 ### Required by
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.

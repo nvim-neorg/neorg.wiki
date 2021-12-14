@@ -73,6 +73,17 @@ show_projects_without_tasks = true,
   },
 }
 ```
+- `custom_tag_completion`
+
+Generates custom completion for tags: #contexts,#waiting.for
+
+Generates it only once, when booting Neorg.
+
+It gets all tasks and projects, and retrieve all user-created tag values
+
+```lua
+false
+```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.base` exposes. All of these functions reside in the `public` table.
@@ -95,6 +106,8 @@ This module does not import any other files.
 - `core.keybinds` - undocumented module
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - `core.neorgcmd` - undocumented module
+- `core.norg.completion` - undocumented module
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 
 ### Required by
 This module isn't required by any other module.
