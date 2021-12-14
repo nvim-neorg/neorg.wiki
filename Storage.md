@@ -23,11 +23,11 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `remove`
 - `retrieve`
 - `flush`
-- `store`
 - `sync`
+- `store`
+- `remove`
 
 ### Examples
 None Provided
