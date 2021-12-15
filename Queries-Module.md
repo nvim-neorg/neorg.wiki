@@ -26,8 +26,8 @@ This segment will detail all of the functions `core.queries.native` exposes. All
 
 - `find_parent_node`
 - `query_nodes_from_buf`
-- `query_from_tree`
 - `extract_nodes`
+- `query_from_tree`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
