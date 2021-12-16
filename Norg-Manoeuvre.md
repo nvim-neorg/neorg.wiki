@@ -45,7 +45,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- `core.keybinds` - undocumented module
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by

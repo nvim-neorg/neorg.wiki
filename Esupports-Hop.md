@@ -29,8 +29,8 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `parse_link`
 - `locate_anchor_declaration_target`
+- `parse_link`
 - `extract_link_node`
 - `lookahead_link_node`
 - `locate_link_target`
@@ -47,7 +47,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- `core.keybinds` - undocumented module
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - `core.norg.dirman` - undocumented module

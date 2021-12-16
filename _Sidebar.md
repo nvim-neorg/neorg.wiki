@@ -38,7 +38,7 @@
 - [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
 - `core.integrations.nvim-compe`
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter)
-- `core.keybinds`
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds)
 - `core.keybinds.default_keybinds`
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module)

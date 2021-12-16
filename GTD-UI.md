@@ -25,18 +25,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `edit_task`
-- `percent_string`
-- `show_capture_popup`
 - `display_waiting_for`
-- `display_projects`
-- `edit_task_at_cursor`
-- `show_views_popup`
+- `edit_task`
 - `percent`
-- `display_weekly_summary`
+- `show_capture_popup`
 - `display_contexts`
+- `edit_task_at_cursor`
 - `display_someday`
 - `display_today_tasks`
+- `show_views_popup`
+- `display_projects`
+- `percent_string`
+- `display_weekly_summary`
 
 ### Examples
 None Provided
@@ -54,7 +54,7 @@ The current Neorg version is **0.0.9**.
 
 ### Requires
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
-- `core.keybinds` - undocumented module
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 - `core.norg.dirman` - undocumented module
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.

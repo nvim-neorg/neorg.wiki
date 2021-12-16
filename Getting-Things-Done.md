@@ -103,7 +103,7 @@ This module does not import any other files.
 
 ### Requires
 - `core.norg.dirman` - undocumented module
-- `core.keybinds` - undocumented module
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - `core.norg.completion` - undocumented module

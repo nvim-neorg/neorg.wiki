@@ -437,20 +437,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
+- `goto_next_heading`
 - `parse_tag`
 - `get_node_range`
-- `find_parent`
-- `get_all_nodes`
-- `goto_next_heading`
-- `tree_map_rec`
-- `goto_previous_heading`
-- `get_ts_utils`
-- `get_first_node`
 - `get_document_root`
-- `get_tag_info`
+- `get_ts_utils`
+- `find_parent`
+- `get_first_node`
 - `get_first_node_recursive`
 - `get_node_text`
+- `goto_previous_heading`
+- `tree_map_rec`
 - `tree_map`
+- `get_all_nodes`
+- `get_tag_info`
 
 ### Examples
 None Provided
@@ -466,7 +466,7 @@ This module does not import any other files.
 ### Requires
 - `core.highlights` - undocumented module
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
-- `core.keybinds` - undocumented module
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 
 ### Required by
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.

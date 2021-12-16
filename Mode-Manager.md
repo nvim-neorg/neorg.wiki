@@ -50,9 +50,9 @@ Stores the previous mode
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `get_modes`
 - `get_mode`
 - `set_mode`
+- `get_modes`
 - `get_previous_mode`
 - `add_mode`
 
@@ -73,3 +73,4 @@ This module does not require any other modules to operate.
 ### Required by
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
