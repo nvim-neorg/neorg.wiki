@@ -33,8 +33,8 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
-- `create_indent`
 - `indent_line`
+- `create_indent`
 
 ### Examples
 None Provided
@@ -51,7 +51,7 @@ This module does not import any other files.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - `core.keybinds` - undocumented module
 - `core.norg.dirman` - undocumented module
-- `core.scanner` - undocumented module
+- [`core.scanner`](https://github.com/nvim-neorg/neorg/wiki/Scanner-Module) - This module is an implementation of a scanner that can be used anywhere TS can't be used.
 - `core.integrations.treesitter` - undocumented module
 
 ### Required by

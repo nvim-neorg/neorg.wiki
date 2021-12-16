@@ -25,18 +25,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
+- `display_today_tasks`
+- `display_someday`
 - `percent_string`
-- `display_weekly_summary`
+- `edit_task`
+- `edit_task_at_cursor`
 - `display_waiting_for`
 - `display_projects`
-- `edit_task`
 - `show_views_popup`
 - `show_capture_popup`
-- `edit_task_at_cursor`
 - `display_contexts`
-- `display_today_tasks`
 - `percent`
-- `display_someday`
+- `display_weekly_summary`
 
 ### Examples
 None Provided
@@ -53,12 +53,12 @@ The current Neorg version is **0.0.9**.
 - [`core.gtd.ui.selection_popups`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/selection_popups.lua)
 
 ### Requires
-- `core.ui` - undocumented module
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - `core.keybinds` - undocumented module
 - `core.norg.dirman` - undocumented module
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - `core.integrations.treesitter` - undocumented module
-- `core.mode` - undocumented module
+- [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 

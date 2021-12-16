@@ -50,11 +50,11 @@ Stores the previous mode
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `get_modes`
-- `get_mode`
 - `get_previous_mode`
-- `add_mode`
 - `set_mode`
+- `get_mode`
+- `add_mode`
+- `get_modes`
 
 ### Examples
 None Provided
@@ -71,4 +71,4 @@ This module does not import any other files.
 This module does not require any other modules to operate.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

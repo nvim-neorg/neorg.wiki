@@ -105,7 +105,7 @@ This module does not import any other files.
 - `core.norg.dirman` - undocumented module
 - `core.keybinds` - undocumented module
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
-- `core.neorgcmd` - undocumented module
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - `core.norg.completion` - undocumented module
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 

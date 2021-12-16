@@ -69,7 +69,7 @@ This module does not import any other files.
 ### Requires
 - `core.norg.dirman` - undocumented module
 - `core.keybinds` - undocumented module
-- `core.neorgcmd` - undocumented module
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
 ### Required by
 This module isn't required by any other module.

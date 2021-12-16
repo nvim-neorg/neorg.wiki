@@ -1,4 +1,4 @@
-# Neorgcmd module for Neorg
+# Neorgcmd module for Neorg.
 
 ## Summary
 This module deals with handling everything related to the `:Neorg` command.
@@ -29,12 +29,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
-- `set_completion_callback`
-- `add_commands`
-- `add_commands_from_file`
-- `sync`
-- `function_callback`
 - `add_commands_from_table`
+- `add_commands`
+- `set_completion_callback`
+- `add_commands_from_file`
+- `function_callback`
+- `sync`
 
 ### Examples
 #### Adding a Neorg command
@@ -113,4 +113,5 @@ This module does not import any other files.
 This module does not require any other modules to operate.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.

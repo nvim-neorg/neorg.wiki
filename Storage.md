@@ -18,16 +18,22 @@ Deals with storing persistent data across Neorg sessions.
   Consult the [configuration](#Configuration) section to see how you can configure `core.storage` to your liking.
 
 ### Configuration
-No public configuration
+- `path`
+
+Full path to store data (saved in mpack data format)
+
+```lua
+vim.fn.stdpath("data") .. "/neorg.mpack"
+```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `retrieve`
-- `remove`
-- `flush`
 - `store`
+- `remove`
+- `retrieve`
+- `sync`
+- `flush`
 
 ### Examples
 None Provided

@@ -29,9 +29,9 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.news` exposes. All of these functions reside in the `public` table.
 
-- `parse_source`
 - `parse_all_sources`
 - `display_news`
+- `parse_source`
 
 ### Examples
 None Provided
@@ -45,9 +45,9 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- `core.ui` - undocumented module
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
-- `core.neorgcmd` - undocumented module
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
 ### Required by
 This module isn't required by any other module.
