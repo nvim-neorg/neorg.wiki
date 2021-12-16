@@ -37,7 +37,7 @@
 - `core.highlights`
 - [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
 - `core.integrations.nvim-compe`
-- `core.integrations.treesitter`
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter)
 - `core.keybinds`
 - `core.keybinds.default_keybinds`
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
@@ -52,12 +52,12 @@
 - `core.norg.concealer.preset_varied`
 - `core.norg.dirman`
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
-- `core.norg.esupports.hop`
-- `core.norg.esupports.metagen`
+- [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop)
+- [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen)
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
-- `core.norg.manoeuvre`
+- [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News)
-- `core.norg.qol.todo_items`
+- [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items)
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module)
 - [`core.scanner`](https://github.com/nvim-neorg/neorg/wiki/Scanner-Module)
 - [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage)

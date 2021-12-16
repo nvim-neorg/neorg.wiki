@@ -24,10 +24,10 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
+- `extract_nodes`
 - `query_from_tree`
 - `find_parent_node`
 - `query_nodes_from_buf`
-- `extract_nodes`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -69,7 +69,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- `core.integrations.treesitter` - undocumented module
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.

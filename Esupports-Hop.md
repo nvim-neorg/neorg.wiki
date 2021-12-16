@@ -1,0 +1,59 @@
+# Jump from Neorg links
+
+## Summary
+"Hop" between Neorg links, following them with a single keypress.
+
+## Overview
+    File: Esupports-Hop
+    Title: Jump from Neorg links
+    Summary: "Hop" between Neorg links, following them with a single keypress.
+
+## Usage
+### How to Apply
+- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
+  You can load the module with:
+  ```lua
+  ["core.defaults"] = {},
+  ```
+  In your Neorg setup.
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.norg.esupports.hop"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports.hop` to your liking.
+
+### Configuration
+No public configuration
+## Developer Usage
+### Public API
+This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
+
+- `parse_link`
+- `locate_link_target`
+- `lookahead_link_node`
+- `locate_anchor_declaration_target`
+- `extract_link_node`
+
+### Examples
+None Provided
+
+## Extra Info
+### Version
+This module supports at least version **0.0.9**.
+The current Neorg version is **0.0.9**.
+
+### Imports
+This module does not import any other files.
+
+### Requires
+- `core.keybinds` - undocumented module
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
+- `core.norg.dirman` - undocumented module
+
+### Required by
+This module isn't required by any other module.

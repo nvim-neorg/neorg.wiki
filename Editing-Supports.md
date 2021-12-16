@@ -52,7 +52,7 @@ This module does not import any other files.
 - `core.keybinds` - undocumented module
 - `core.norg.dirman` - undocumented module
 - [`core.scanner`](https://github.com/nvim-neorg/neorg/wiki/Scanner-Module) - This module is an implementation of a scanner that can be used anywhere TS can't be used.
-- `core.integrations.treesitter` - undocumented module
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 This module isn't required by any other module.

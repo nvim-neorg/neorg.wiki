@@ -25,21 +25,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `get_at_cursor`
-- `create`
-- `update`
-- `get`
 - `date_converter`
-- `diff_with_today`
-- `modify`
+- `get_at_cursor`
+- `sort_by`
+- `update`
+- `delete`
 - `insert`
+- `create`
+- `get`
+- `starting_after_today`
+- `modify`
+- `get_end_document_content`
 - `add_metadata`
 - `get_tag`
 - `get_end_project`
-- `delete`
-- `get_end_document_content`
-- `starting_after_today`
-- `sort_by`
+- `diff_with_today`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -69,7 +69,7 @@ The current Neorg version is **0.0.9**.
 ### Requires
 - `core.norg.dirman` - undocumented module
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
-- `core.integrations.treesitter` - undocumented module
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

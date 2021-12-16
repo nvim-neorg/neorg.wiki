@@ -23,18 +23,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `get_window_size`
-- `apply_custom_options`
-- `create_vsplit`
-- `create_prompt`
-- `invoke_key_in_selection`
-- `create_display`
-- `delete_window`
-- `apply_buffer_options`
 - `test_display`
 - `create_split`
-- `create_norg_buffer`
 - `begin_selection`
+- `create_prompt`
+- `get_window_size`
+- `create_norg_buffer`
+- `apply_custom_options`
+- `create_vsplit`
+- `delete_window`
+- `invoke_key_in_selection`
+- `create_display`
+- `apply_buffer_options`
 
 ### Examples
 None Provided
@@ -54,3 +54,4 @@ This module does not require any other modules to operate.
 ### Required by
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
+- [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
