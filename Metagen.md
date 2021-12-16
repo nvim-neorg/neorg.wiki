@@ -4,9 +4,6 @@
 A Neorg module for generating document metadata automatically.
 
 ## Overview
-    File: Metagen
-    Title: Generate Neorg metadata
-    Summary: A Neorg module for generating document metadata automatically.
 
 ## Usage
 ### How to Apply

@@ -4,9 +4,6 @@
 "Hop" between Neorg links, following them with a single keypress.
 
 ## Overview
-    File: Esupports-Hop
-    Title: Jump from Neorg links
-    Summary: "Hop" between Neorg links, following them with a single keypress.
 
 ## Usage
 ### How to Apply
@@ -33,10 +30,10 @@ No public configuration
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
 - `parse_link`
-- `locate_link_target`
-- `lookahead_link_node`
 - `locate_anchor_declaration_target`
 - `extract_link_node`
+- `lookahead_link_node`
+- `locate_link_target`
 
 ### Examples
 None Provided
