@@ -4,9 +4,6 @@
 This module is an implementation of a scanner that can be used anywhere TS can't be used.
 
 ## Overview
-    File: Scanner-Module
-    Title: Scanner module for Neorg.
-	Summary: This module is an implementation of a scanner that can be used anywhere TS can't be used.
 
 ## Usage
 ### How to Apply
@@ -27,15 +24,15 @@ No configuration provided
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
 - `current`
+- `skip`
+- `halt`
 - `initialize_new`
 - `end_session`
 - `lookahead`
 - `lookbehind`
 - `backtrack`
 - `advance`
-- `skip`
 - `mark_end`
-- `halt`
 
 ### Examples
 None Provided
