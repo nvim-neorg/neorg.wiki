@@ -47,8 +47,8 @@ This segment will detail all of the functions `core.keybinds` exposes. All of th
 - `bind_all`
 - `generate_keybinds`
 - `register_keybinds`
-- `sync`
 - `register_keybind`
+- `sync`
 
 ### Examples
 #### Create keybinds in your module
@@ -128,7 +128,7 @@ end)
 
 ## Extra Info
 ### Version
-This module supports at least version **0.2**.
+This module supports at least version **0.0.2**.
 The current Neorg version is **0.0.9**.
 
 ### Imports
