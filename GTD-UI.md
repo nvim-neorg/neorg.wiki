@@ -25,18 +25,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
+- `show_views_popup`
+- `display_contexts`
+- `show_capture_popup`
 - `display_someday`
 - `display_today_tasks`
+- `percent`
 - `display_weekly_summary`
-- `percent_string`
+- `edit_task`
+- `edit_task_at_cursor`
 - `display_waiting_for`
 - `display_projects`
-- `show_views_popup`
-- `edit_task`
-- `show_capture_popup`
-- `percent`
-- `display_contexts`
-- `edit_task_at_cursor`
+- `percent_string`
 
 ### Examples
 None Provided
