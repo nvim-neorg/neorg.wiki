@@ -29,8 +29,8 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.news` exposes. All of these functions reside in the `public` table.
 
-- `parse_all_sources`
 - `parse_source`
+- `parse_all_sources`
 - `display_news`
 
 ### Examples
