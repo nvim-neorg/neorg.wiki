@@ -37,7 +37,7 @@
 - `core.neorgcmd.commands.module.load`
 - `core.neorgcmd.commands.return`
 - `core.norg.completion`
-- `core.norg.concealer`
+- [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer)
 - `core.norg.dirman`
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop)

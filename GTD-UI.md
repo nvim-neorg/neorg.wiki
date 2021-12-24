@@ -28,15 +28,15 @@ This segment will detail all of the functions `core.gtd.ui` exposes. All of thes
 - `display_someday`
 - `display_today_tasks`
 - `percent`
-- `show_views_popup`
-- `edit_task_at_cursor`
-- `display_weekly_summary`
-- `display_waiting_for`
 - `edit_task`
-- `show_capture_popup`
-- `display_projects`
-- `display_contexts`
 - `percent_string`
+- `display_waiting_for`
+- `display_projects`
+- `edit_task_at_cursor`
+- `show_capture_popup`
+- `show_views_popup`
+- `display_contexts`
+- `display_weekly_summary`
 
 ### Examples
 None Provided

@@ -437,20 +437,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `parse_tag`
-- `find_parent`
+- `get_tag_info`
 - `goto_next_heading`
 - `get_all_nodes`
 - `get_ts_utils`
-- `tree_map_rec`
+- `find_parent`
+- `parse_tag`
 - `get_node_text`
-- `get_first_node`
-- `tree_map`
-- `get_tag_info`
 - `get_node_range`
-- `goto_previous_heading`
 - `get_document_root`
+- `tree_map`
+- `goto_previous_heading`
+- `tree_map_rec`
 - `get_first_node_recursive`
+- `get_first_node`
 
 ### Examples
 None Provided
@@ -469,6 +469,7 @@ This module does not import any other files.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 
 ### Required by
+- [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer) - Enhances the basic Neorg experience by using icons instead of text.
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
