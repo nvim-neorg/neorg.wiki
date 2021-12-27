@@ -30,10 +30,10 @@ vim.fn.stdpath("data") .. "/neorg.mpack"
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
 - `store`
-- `remove`
+- `sync`
 - `flush`
 - `retrieve`
-- `sync`
+- `remove`
 
 ### Examples
 None Provided

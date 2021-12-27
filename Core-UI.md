@@ -29,12 +29,12 @@ This segment will detail all of the functions `core.ui` exposes. All of these fu
 - `delete_window`
 - `apply_buffer_options`
 - `create_prompt`
+- `create_vsplit`
 - `test_display`
 - `create_split`
 - `get_window_size`
 - `begin_selection`
 - `apply_custom_options`
-- `create_vsplit`
 
 ### Examples
 None Provided
