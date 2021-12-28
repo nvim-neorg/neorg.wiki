@@ -30,8 +30,8 @@ No public configuration
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
 - `get_element_from_cursor`
-- `move_item_up`
 - `move_item_down`
+- `move_item_up`
 
 ### Examples
 None Provided

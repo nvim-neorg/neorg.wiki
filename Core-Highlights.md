@@ -30,9 +30,9 @@ This segment will detail all of the functions `core.highlights` exposes. All of 
 - `clear_highlights`
 - `add_highlights`
 - `add_dim`
+- `trigger_highlights`
 - `dim_color`
 - `get_attribute`
-- `trigger_highlights`
 
 ### Examples
 None Provided
