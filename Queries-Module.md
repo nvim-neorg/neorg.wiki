@@ -24,13 +24,13 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
+- `apply_temp_changes`
 - `get_temp_buf`
-- `query_nodes_from_buf`
 - `delete_content`
+- `query_nodes_from_buf`
 - `extract_nodes`
 - `find_parent_node`
 - `query_from_tree`
-- `apply_temp_changes`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -78,5 +78,6 @@ This module does not import any other files.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
+- [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

@@ -40,14 +40,14 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_highlight_regex_code_block`
 - `toggle_markup`
+- `trigger_icons`
 - `trigger_completion_levels`
 - `clear_completion_levels`
-- `trigger_icons`
-- `trigger_code_block_highlights`
 - `clear_icons`
+- `trigger_code_block_highlights`
 - `foldtext`
+- `trigger_highlight_regex_code_block`
 - `_set_extmark`
 
 ### Examples

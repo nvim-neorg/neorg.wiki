@@ -444,16 +444,16 @@ true
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
 - `get_ts_utils`
-- `get_node_range`
-- `get_all_nodes`
-- `get_tag_info`
 - `get_first_node`
-- `find_parent`
+- `get_all_nodes`
 - `get_document_root`
-- `goto_next_heading`
-- `parse_tag`
 - `get_first_node_recursive`
+- `goto_next_heading`
 - `get_node_text`
+- `parse_tag`
+- `find_parent`
+- `get_tag_info`
+- `get_node_range`
 - `tree_map`
 - `goto_previous_heading`
 - `tree_map_rec`
@@ -483,5 +483,6 @@ This module does not import any other files.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
+- [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
