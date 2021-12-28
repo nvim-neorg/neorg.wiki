@@ -25,9 +25,12 @@ No configuration provided
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
 - `query_nodes_from_buf`
-- `find_parent_node`
+- `delete_content`
 - `extract_nodes`
+- `find_parent_node`
 - `query_from_tree`
+- `apply_temp_changes`
+- `get_temp_buf`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -55,6 +58,9 @@ local tree = {
 -- Get a list of { node, buf }
 local nodes = module.required["core.queries.native"].query_nodes_from_buf(tree, buf)
 local extracted_nodes = module.required["core.queries.native"].extract_nodes(nodes)
+
+-- Free the text in memory after reading nodes
+module.required["core.queries.native"].reset_data(buf)
 
 print(nodes, extracted_nodes)
 ```
