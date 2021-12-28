@@ -50,8 +50,8 @@ This segment will detail all of the functions `core.norg.qol.todo_items` exposes
 
 - `update_parent`
 - `make_all`
-- `get_list_item_from_cursor`
 - `get_todo_item_type`
+- `get_list_item_from_cursor`
 
 ### Examples
 None Provided

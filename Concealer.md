@@ -42,13 +42,13 @@ This segment will detail all of the functions `core.norg.concealer` exposes. All
 
 - `toggle_markup`
 - `trigger_icons`
+- `clear_icons`
+- `_set_extmark`
+- `trigger_code_block_highlights`
 - `trigger_completion_levels`
 - `clear_completion_levels`
-- `clear_icons`
-- `trigger_code_block_highlights`
 - `foldtext`
 - `trigger_highlight_regex_code_block`
-- `_set_extmark`
 
 ### Examples
 None Provided
