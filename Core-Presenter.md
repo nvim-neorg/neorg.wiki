@@ -4,9 +4,6 @@
 Neorg module to create gorgeous presentation slides.
 
 ## Overview
-    File: Core-Presenter
-    Title: Powerpoint-like for Neorg
-    Summary: Neorg module to create gorgeous presentation slides.
 
 ## Usage
 ### How to Apply
@@ -36,10 +33,10 @@ Zen mode plugin to use. Currenly suppported:
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `previous_page`
-- `close`
 - `present`
 - `next_page`
+- `close`
+- `previous_page`
 
 ### Examples
 None Provided
