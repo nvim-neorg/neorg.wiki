@@ -95,7 +95,13 @@ Title = "+TSNone",
 [""] = "+TSPunctDelimiter",
 End = "+TSPunctDelimiter",
 Title = "+TSStrong",
--- TODO: figure out odd highlighting of ranged tag when using TSNone
+Content = "+TSEmphasis",
+  },
+
+  Footnote = {
+[""] = "+TSPunctDelimiter",
+End = "+TSPunctDelimiter",
+Title = "+TSStrong",
 Content = "+TSEmphasis",
   },
 
@@ -437,20 +443,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `tree_map`
-- `goto_previous_heading`
-- `get_all_nodes`
-- `goto_next_heading`
 - `get_first_node`
-- `get_first_node_recursive`
-- `get_tag_info`
-- `tree_map_rec`
 - `get_node_text`
-- `get_document_root`
-- `get_node_range`
+- `get_tag_info`
+- `get_ts_utils`
+- `get_all_nodes`
+- `get_first_node_recursive`
 - `parse_tag`
 - `find_parent`
-- `get_ts_utils`
+- `get_node_range`
+- `goto_next_heading`
+- `tree_map`
+- `goto_previous_heading`
+- `tree_map_rec`
+- `get_document_root`
 
 ### Examples
 None Provided
