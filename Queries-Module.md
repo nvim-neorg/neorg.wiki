@@ -25,9 +25,9 @@ No configuration provided
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
 - `apply_temp_changes`
-- `get_temp_buf`
 - `delete_content`
 - `query_nodes_from_buf`
+- `get_temp_buf`
 - `extract_nodes`
 - `find_parent_node`
 - `query_from_tree`
