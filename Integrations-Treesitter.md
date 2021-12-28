@@ -443,20 +443,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `parse_tag`
+- `get_ts_utils`
+- `get_node_range`
+- `get_all_nodes`
+- `get_tag_info`
+- `get_first_node`
 - `find_parent`
+- `get_document_root`
+- `goto_next_heading`
+- `parse_tag`
+- `get_first_node_recursive`
 - `get_node_text`
 - `tree_map`
-- `get_all_nodes`
-- `get_node_range`
-- `get_first_node_recursive`
-- `goto_next_heading`
-- `tree_map_rec`
-- `get_tag_info`
-- `get_ts_utils`
 - `goto_previous_heading`
-- `get_document_root`
-- `get_first_node`
+- `tree_map_rec`
 
 ### Examples
 None Provided
@@ -470,11 +470,12 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- `core.highlights` - undocumented module
+- [`core.highlights`](https://github.com/nvim-neorg/neorg/wiki/Core-Highlights) - Manages your highlight groups with this module.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
 
 ### Required by
+- [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
 - [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer) - Enhances the basic Neorg experience by using icons instead of text.
 - [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.

@@ -1,66 +1,121 @@
-# Using `core.dirman`'s API
+# Directory manager for Neorg.
 
-### Functions
-This segment will detail all of the functions `core.dirman` exposes. All of these functions reside in the `public` table.
+## Summary
+This module is be responsible for managing directories full of .norg files.
 
-- `get_workspaces()` - returns a list of all the workspaces.
-- `get_workspaces_names()` - returns an array of all the workspace names (without their paths)
-- ```lua
-  -- @Summary Retrieve a workspace
-  -- @Description If present retrieve a workspace's path by its name, else returns nil
-  -- @Param  name (string) - the name of the workspace
-  get_workspace = function(name)
-  ```
-- ```lua
-  -- @Summary Retrieves the current workspace
-  -- @Description Returns a table in the format { "workspace_name", "path" }
-  get_current_workspace = function()
-  ```
-- ```lua
-  -- @Summary Sets the current workspace
-  -- @Description Sets the workspace to the one specified (if it exists) and broadcasts the workspace_changed event
-  --              Returns true if the workspace is set correctly, else returns false
-  -- @Param  ws_name (name) - the name of a valid namespace we want to switch to
-  set_workspace = function(ws_name)
-  ```
-- ```lua
-  -- @Summary Adds a new workspace
-  -- @Description Dynamically defines a new workspace if the name isn't already occupied and broadcasts the workspace_added event
-  --              Returns true if the workspace is added successfully, else returns false
-  -- @Param  workspace_name (string) - the unique name of the new workspace
-  -- @Param  workspace_path (string) - a full path to the workspace root
-  add_workspace = function(workspace_name, workspace_path)
-  ```
-- ```lua
-  -- @Summary Returns the closes match from the cwd to a valid workspace
-  -- @Description If the file we opened is within a workspace directory, returns the name of the workspace, else returns nil
-  get_workspace_match = function()
-  ```
-- ```lua
-  -- @Summary Updates the current working directory to the workspace root
-  -- @Description Uses the get_workspace_match() function to determine the root of the workspace, then changes into that directory
-  update_cwd = function()
-  ```
-- ```lua
-  -- @Summary Synchronizes the module to the Neorg environment
-  -- @Description Updates completions for the :Neorg command
-  sync = function()
-  ```
-- ```lua
-    -- @Summary Creates a new Neorg file
-    -- @Description Takes in a path (can include directories) and creates a .norg file from that path
-    -- @Param  path (string) - a path to place the .norg file in
-    create_file = function(path)
-  ```
-- ```lua
-    -- @Summary Sets the current workspace to the last cached workspace
-    -- @Description Reads the neorg_last_workspace.txt file and loads the cached workspace from there
-    set_last_workspace = function()
-  ```
+## Overview
+It will provide other modules the ability to see which directories the user is in,
+automatically changing directories, and other API bits and bobs that will allow things like telescope.nvim integration.
 
-### Events
-`core.dirman` exposes two events you can hook into - `workspace_changed` and `workspace_added`.
-- `workspace_changed` - invoked whenever a workspace is changed, its content is a table with the format `{ old = <old_workspace>, new = <new_workspace }`,
-  where `new` is the new workspace we are about to switch to and `old` is the previous one we were in is the previous one we were in.
-- `workspace_added` - triggered whenever a new workspace gets added during runtime, its content is a table with the format `{ workspace_name, workspace_path }`,
-  where `workspace_name` is the name of the new workspace that was just created and `workspace_path` is the location that workspace points to.
+To use core.norg.dirman, simply load up the module in your configuration and specify the directories you want to be managed for you:
+
+```lua
+require('neorg').setup {
+    load = {
+        ["core.defaults"] = {},
+        ["core.norg.dirman"] = {
+            config = {
+                workspaces = {
+                    my_ws = "~/neorg", -- Format: <name_of_workspace> = <path_to_workspace_root>
+                    my_other_notes = "~/work/notes",
+                },
+                autochdir = true, -- Automatically change the directory to the current workspace's root every time
+                index = "index.norg", -- The name of the main (root) .norg file
+                last_workspace = vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt" -- The location to write and read the workspace cache file
+            }
+        }
+    }
+}
+```
+
+To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
+
+## Usage
+### How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.norg.dirman"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.dirman` to your liking.
+
+### Configuration
+- `workspaces`
+
+The list of active workspaces
+
+```lua
+{
+  default = vim.fn.getcwd(),
+}
+```
+- `autochdir`
+
+Automatically change the directory to the root of the workspace every time
+
+```lua
+false
+```
+- `index`
+
+The name for the index file
+
+```lua
+"index.norg"
+```
+- `last_workspace`
+
+The location where to look for the last workspace
+
+```lua
+vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
+```
+## Developer Usage
+### Public API
+This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
+
+- `set_workspace`
+- `get_workspace_match`
+- `expand_path`
+- `update_cwd`
+- `create_file`
+- `sync`
+- `open_workspace`
+- `open_file`
+- `set_last_workspace`
+- `get_workspace`
+- `get_workspaces`
+- `get_workspace_names`
+- `file_exists`
+- `get_file_bufnr`
+- `get_current_workspace`
+- `get_norg_files`
+- `add_workspace`
+
+### Examples
+None Provided
+
+## Extra Info
+### Version
+This module supports at least version **0.0.9**.
+The current Neorg version is **0.0.9**.
+
+### Imports
+This module does not import any other files.
+
+### Requires
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
+
+### Required by
+- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
+- [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
+- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.
+- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
