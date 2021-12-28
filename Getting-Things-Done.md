@@ -44,7 +44,7 @@ Filenames to use for default lists
 ```
 - `exclude`
 
-You can exclude files from gtd parsing by passing them here (relative file path from workspace root)
+You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
 
 ```lua
 {}
