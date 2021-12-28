@@ -24,12 +24,12 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `query_nodes_from_buf`
 - `query_from_tree`
-- `extract_nodes`
-- `find_parent_node`
 - `apply_temp_changes`
+- `find_parent_node`
+- `query_nodes_from_buf`
 - `get_temp_buf`
+- `extract_nodes`
 - `delete_content`
 
 ### Examples
@@ -60,7 +60,7 @@ local nodes = module.required["core.queries.native"].query_nodes_from_buf(tree, 
 local extracted_nodes = module.required["core.queries.native"].extract_nodes(nodes)
 
 -- Free the text in memory after reading nodes
-module.required["core.queries.native"].reset_data(buf)
+module.required["core.queries.native"].delete_content(buf)
 
 print(nodes, extracted_nodes)
 ```
