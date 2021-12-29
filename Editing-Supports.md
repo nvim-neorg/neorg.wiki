@@ -33,8 +33,8 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
-- `indent_line`
 - `create_indent`
+- `indent_line`
 
 ### Examples
 None Provided
