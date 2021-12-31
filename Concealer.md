@@ -41,13 +41,13 @@ No public configuration
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `_set_extmark`
-- `trigger_icons`
-- `toggle_markup`
-- `clear_icons`
-- `foldtext`
 - `trigger_completion_levels`
 - `clear_completion_levels`
 - `trigger_highlight_regex_code_block`
+- `foldtext`
+- `toggle_markup`
+- `trigger_icons`
+- `clear_icons`
 - `trigger_code_block_highlights`
 
 ### Examples
