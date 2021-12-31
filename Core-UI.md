@@ -23,18 +23,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `test_display`
-- `create_split`
-- `get_window_size`
-- `apply_custom_options`
-- `create_vsplit`
-- `create_prompt`
-- `create_norg_buffer`
-- `create_display`
 - `delete_window`
 - `apply_buffer_options`
 - `invoke_key_in_selection`
+- `create_split`
+- `create_prompt`
 - `begin_selection`
+- `get_window_size`
+- `apply_custom_options`
+- `create_vsplit`
+- `test_display`
+- `create_norg_buffer`
+- `create_display`
 
 ### Examples
 None Provided
@@ -56,4 +56,5 @@ This module does not require any other modules to operate.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.

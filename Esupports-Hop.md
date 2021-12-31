@@ -29,11 +29,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `extract_link_node`
 - `locate_anchor_declaration_target`
-- `parse_link`
+- `extract_link_node`
 - `lookahead_link_node`
 - `locate_link_target`
+- `follow_link`
+- `parse_link`
 
 ### Examples
 None Provided
@@ -53,4 +54,4 @@ This module does not import any other files.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.

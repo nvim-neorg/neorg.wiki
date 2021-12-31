@@ -443,20 +443,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_node_text`
-- `tree_map`
-- `get_first_node`
-- `tree_map_rec`
-- `get_tag_info`
-- `get_first_node_recursive`
-- `goto_previous_heading`
-- `get_node_range`
-- `get_all_nodes`
 - `goto_next_heading`
-- `get_document_root`
-- `get_ts_utils`
 - `parse_tag`
 - `find_parent`
+- `goto_previous_heading`
+- `get_ts_utils`
+- `get_node_text`
+- `tree_map_rec`
+- `get_first_node`
+- `get_first_node_recursive`
+- `get_all_nodes`
+- `tree_map`
+- `get_tag_info`
+- `get_node_range`
+- `get_document_root`
 
 ### Examples
 None Provided
@@ -482,6 +482,7 @@ This module does not import any other files.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.

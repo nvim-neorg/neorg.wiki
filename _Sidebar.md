@@ -36,6 +36,7 @@
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News)
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc)
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items)
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter)
 </details>
