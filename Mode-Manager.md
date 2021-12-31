@@ -50,11 +50,11 @@ Stores the previous mode
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `get_modes`
-- `get_mode`
-- `set_mode`
-- `add_mode`
 - `get_previous_mode`
+- `set_mode`
+- `get_modes`
+- `add_mode`
+- `get_mode`
 
 ### Examples
 None Provided
