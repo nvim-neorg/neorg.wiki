@@ -40,15 +40,15 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `clear_completion_levels`
-- `clear_icons`
-- `toggle_markup`
-- `foldtext`
 - `_set_extmark`
 - `trigger_highlight_regex_code_block`
-- `trigger_code_block_highlights`
+- `foldtext`
 - `trigger_icons`
+- `clear_completion_levels`
+- `clear_icons`
 - `trigger_completion_levels`
+- `toggle_markup`
+- `trigger_code_block_highlights`
 
 ### Examples
 None Provided
@@ -68,7 +68,7 @@ The current Neorg version is **0.0.9**.
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 This module isn't required by any other module.

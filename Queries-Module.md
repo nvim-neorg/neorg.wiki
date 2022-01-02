@@ -24,13 +24,13 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `find_parent_node`
-- `apply_temp_changes`
 - `query_from_tree`
-- `extract_nodes`
-- `get_temp_buf`
+- `find_parent_node`
 - `delete_content`
+- `get_temp_buf`
 - `query_nodes_from_buf`
+- `apply_temp_changes`
+- `extract_nodes`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -75,7 +75,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.

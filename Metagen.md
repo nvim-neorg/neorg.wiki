@@ -79,9 +79,9 @@ end,
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `is_metadata_present`
 - `construct_metadata`
 - `inject_metadata`
-- `is_metadata_present`
 
 ### Examples
 None Provided
@@ -97,7 +97,7 @@ This module does not import any other files.
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 This module isn't required by any other module.

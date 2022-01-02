@@ -23,7 +23,7 @@
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands)
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter)
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration)
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds)
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module)

@@ -52,9 +52,9 @@ This segment will detail all of the functions `core.mode` exposes. All of these 
 
 - `add_mode`
 - `get_modes`
+- `set_mode`
 - `get_previous_mode`
 - `get_mode`
-- `set_mode`
 
 ### Examples
 None Provided
@@ -72,6 +72,6 @@ This module does not require any other modules to operate.
 
 ### Required by
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Integrations-Treesitter) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.

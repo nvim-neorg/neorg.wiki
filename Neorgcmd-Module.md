@@ -29,12 +29,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
-- `set_completion_callback`
-- `add_commands_from_table`
 - `add_commands_from_file`
 - `function_callback`
-- `sync`
+- `add_commands_from_table`
 - `add_commands`
+- `set_completion_callback`
+- `sync`
 
 ### Examples
 #### Adding a Neorg command
