@@ -941,15 +941,15 @@ Enable or disable Folds
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_icons`
-- `toggle_markup`
-- `_set_extmark`
-- `clear_icons`
-- `trigger_highlight_regex_code_block`
 - `trigger_completion_levels`
+- `trigger_icons`
+- `clear_icons`
+- `toggle_markup`
 - `clear_completion_levels`
+- `_set_extmark`
 - `trigger_code_block_highlights`
 - `foldtext`
+- `trigger_highlight_regex_code_block`
 
 ### Examples
 None Provided
