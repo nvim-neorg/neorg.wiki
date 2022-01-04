@@ -22,6 +22,31 @@ Where it will display this instead:
 - [ ] Thing B
 ```
 
+--[[
+Once anticonceal (https://github.com/neovim/neovim/pull/9496) is
+a thing, punctuation can be added (without removing the whitespace
+between the icon and actual text) like so:
+
+```lua
+icon = module.private.ordered_concealing.punctuation.dot(
+module.private.ordered_concealing.icon_renderer.numeric
+),
+```
+
+Note: this will produce icons like `1.`, `2.`, etc.
+
+You can even chain multiple punctuation wrappers like so:
+
+```lua
+icon = module.private.ordered_concealing.punctuation.parenthesis(
+module.private.ordered_concealing.punctuation.dot(
+module.private.ordered_concealing.icon_renderer.numeric
+)
+),
+```
+
+Note: this will produce icons like `1.)`, `2.)`, etc.
+
 ## Usage
 ### How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -224,32 +249,6 @@ level_6 = {
 
   ordered = {
 enabled = require("neorg.external.helpers").is_minimum_version(0, 6, 0),
-
---[[
-Once anticonceal (https://github.com/neovim/neovim/pull/9496) is
-a thing, punctuation can be added (without removing the whitespace
-between the icon and actual text) like so:
-
-```lua
-icon = module.private.ordered_concealing.punctuation.dot(
-module.private.ordered_concealing.icon_renderer.numeric
-),
-```
-
-Note: this will produce icons like `1.`, `2.`, etc.
-
-You can even chain multiple punctuation wrappers like so:
-
-```lua
-icon = module.private.ordered_concealing.punctuation.parenthesis(
-module.private.ordered_concealing.punctuation.dot(
-module.private.ordered_concealing.icon_renderer.numeric
-)
-),
-```
-
-Note: this will produce icons like `1.)`, `2.)`, etc.
---]]
 
 level_1 = {
  enabled = true,
@@ -942,15 +941,15 @@ Enable or disable Folds
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `_set_extmark`
 - `trigger_highlight_regex_code_block`
+- `trigger_code_block_highlights`
+- `_set_extmark`
 - `trigger_icons`
 - `clear_icons`
-- `trigger_completion_levels`
-- `clear_completion_levels`
 - `foldtext`
+- `clear_completion_levels`
 - `toggle_markup`
-- `trigger_code_block_highlights`
+- `trigger_completion_levels`
 
 ### Examples
 None Provided
