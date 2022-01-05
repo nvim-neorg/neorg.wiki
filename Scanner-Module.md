@@ -23,16 +23,16 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
+- `current`
+- `halt`
 - `mark_end`
 - `initialize_new`
-- `end_session`
-- `current`
 - `lookahead`
-- `lookbehind`
+- `end_session`
 - `backtrack`
+- `lookbehind`
 - `advance`
 - `skip`
-- `halt`
 
 ### Examples
 None Provided
