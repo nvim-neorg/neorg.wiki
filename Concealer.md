@@ -927,29 +927,17 @@ If you want to dim code blocks
 ```lua
 true
 ```
-- `folds`
-
-Enable or disable Folds
-
-```lua
-{
-  enable = true,
-  foldlevel = 999,
-}
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `trigger_code_block_highlights`
-- `_set_extmark`
 - `trigger_highlight_regex_code_block`
+- `_set_extmark`
 - `toggle_markup`
 - `trigger_icons`
 - `clear_icons`
-- `clear_completion_levels`
 - `foldtext`
-- `trigger_completion_levels`
 
 ### Examples
 None Provided
