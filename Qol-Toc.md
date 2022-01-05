@@ -46,10 +46,10 @@ This segment will detail all of the functions `core.norg.qol.toc` exposes. All o
 
 - `follow_link_toc`
 - `find_toc`
-- `generate_toc`
 - `close`
 - `display_toc`
 - `toqflist`
+- `generate_toc`
 
 ### Examples
 None Provided
