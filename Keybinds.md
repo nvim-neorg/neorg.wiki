@@ -44,11 +44,11 @@ Prefix for some Neorg keybinds
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `bind_all`
-- `register_keybind`
 - `generate_keybinds`
+- `bind_all`
 - `register_keybinds`
+- `register_keybind`
+- `sync`
 
 ### Examples
 #### Create keybinds in your module

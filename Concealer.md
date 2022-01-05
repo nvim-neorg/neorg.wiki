@@ -598,19 +598,19 @@ enabled = true,
 
 single = {
  enabled = true,
- icon = "†",
+ icon = "⁎",
  highlight = "NeorgFootnote",
  query = "(single_footnote_prefix) @icon",
 },
 multi_prefix = {
  enabled = true,
- icon = "‡ ",
+ icon = "⁑ ",
  highlight = "NeorgFootnote",
  query = "(multi_footnote_prefix) @icon",
 },
 multi_suffix = {
  enabled = true,
- icon = "‡ ",
+ icon = "⁑ ",
  highlight = "NeorgFootnote",
  query = "(multi_footnote_suffix) @icon",
 },
@@ -721,6 +721,8 @@ Markup presets to use (currents: `safe`, `brave`)
 
 `brave` will use the word joiner unicode
 
+`dimmed` will dim markup icons instead of concealing them
+
 ```lua
 "safe"
 ```
@@ -783,7 +785,7 @@ query = '(inline_comment (["_open" "_close"]) @icon)',
 
   math = {
 enabled = true,
-highlight = "NeorgMarkupInlineMath",
+highlight = "NeorgMarkupMath",
 query = '(inline_math (["_open" "_close"]) @icon)',
   },
 
@@ -798,7 +800,7 @@ enabled = true,
 icon = "●",
 -- NOTE: as you can see, you can still overwrite the parent-icon
 -- inherited from above.
-highlight = "NeorgSpoiler",
+highlight = "NeorgMarkupSpoiler",
 query = "(spoiler) @icon",
 render = function(self, text)
  return {
@@ -931,13 +933,13 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `toggle_markup`
+- `trigger_highlight_regex_code_block`
+- `trigger_code_block_highlights`
 - `trigger_icons`
 - `clear_icons`
+- `toggle_markup`
 - `_set_extmark`
 - `foldtext`
-- `trigger_code_block_highlights`
-- `trigger_highlight_regex_code_block`
 
 ### Examples
 None Provided
@@ -953,6 +955,7 @@ The current Neorg version is **0.0.9**.
 - [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
 - [`core.norg.concealer.preset_safe`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_safe.lua)
 - [`core.norg.concealer.preset_brave`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_brave.lua)
+- [`core.norg.concealer.preset_dimmed`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_dimmed.lua)
 
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.

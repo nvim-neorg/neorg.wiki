@@ -346,7 +346,17 @@ Location = {
 
  Marker = {
   [""] = "+NeorgMarkerTitle",
-  Prefix = "+NeorgMarkerPrefix",
+  Prefix = "+NeorgMarker",
+ },
+
+ Definition = {
+  [""] = "+NeorgDefinitionTitle",
+  Prefix = "+NeorgDefinition",
+ },
+
+ Footnote = {
+  [""] = "+NeorgFootnoteTitle",
+  Prefix = "+NeorgFootnote",
  },
 
  Heading = {
@@ -384,15 +394,48 @@ Prefix = "+NeorgHeading6Prefix",
   },
 
   Markup = {
-Bold = "+TSStrong",
-Italic = "+TSEmphasis",
-Underline = "+TSUnderline",
-Strikethrough = "+TSStrike",
-Spoiler = "+TSDanger",
-Subscript = "+TSLabel",
-Superscript = "+TSNumber",
-Math = "+TSMath",
-Variable = "+NeorgInsertionVariable",
+Bold = {
+ [""] = "+TSStrong",
+ Delimiter = "+NonText",
+},
+Italic = {
+ [""] = "+TSEmphasis",
+ Delimiter = "+NonText",
+},
+Underline = {
+ [""] = "+TSUnderline",
+ Delimiter = "+NonText",
+},
+Strikethrough = {
+ [""] = "+TSStrike",
+ Delimiter = "+NonText",
+},
+Spoiler = {
+ [""] = "+TSDanger",
+ Delimiter = "+NonText",
+},
+Subscript = {
+ [""] = "+TSLabel",
+ Delimiter = "+NonText",
+},
+Superscript = {
+ [""] = "+TSNumber",
+ Delimiter = "+NonText",
+},
+Math = {
+ [""] = "+TSMath",
+ Delimiter = "+NonText",
+},
+Variable = {
+ [""] = "+NeorgInsertionVariable",
+ Delimiter = "+NonText",
+},
+Verbatim = {
+ Delimiter = "+NonText",
+},
+InlineComment = {
+ Delimiter = "+NonText",
+},
   },
 
   StrongParagraphDelimiter = "+TSPunctDelimiter",
@@ -443,20 +486,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `find_parent`
-- `get_first_node_recursive`
-- `goto_next_heading`
-- `parse_tag`
 - `get_ts_utils`
+- `get_tag_info`
+- `get_first_node_recursive`
 - `get_node_text`
-- `goto_previous_heading`
+- `get_document_root`
+- `parse_tag`
+- `find_parent`
+- `get_node_range`
 - `get_all_nodes`
 - `tree_map`
+- `goto_previous_heading`
 - `tree_map_rec`
 - `get_first_node`
-- `get_node_range`
-- `get_tag_info`
-- `get_document_root`
+- `goto_next_heading`
 
 ### Examples
 None Provided
