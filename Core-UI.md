@@ -23,18 +23,18 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
+- `get_window_size`
+- `apply_custom_options`
+- `create_vsplit`
 - `test_display`
 - `create_split`
-- `begin_selection`
-- `create_norg_buffer`
-- `invoke_key_in_selection`
-- `apply_custom_options`
-- `create_prompt`
-- `create_vsplit`
 - `delete_window`
-- `create_display`
 - `apply_buffer_options`
-- `get_window_size`
+- `invoke_key_in_selection`
+- `create_prompt`
+- `create_display`
+- `create_norg_buffer`
+- `begin_selection`
 
 ### Examples
 None Provided
