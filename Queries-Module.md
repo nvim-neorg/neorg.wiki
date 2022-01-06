@@ -28,9 +28,9 @@ This segment will detail all of the functions `core.queries.native` exposes. All
 - `find_parent_node`
 - `extract_nodes`
 - `delete_content`
-- `get_temp_buf`
-- `apply_temp_changes`
 - `query_from_tree`
+- `apply_temp_changes`
+- `get_temp_buf`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
