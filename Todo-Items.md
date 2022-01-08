@@ -39,18 +39,18 @@ The order of cycling between todo items
 
 ```lua
 {
-  { "undone", " " },
-  { "done", "x" },
-  { "pending", "-" },
-}
+{ "undone", " " },
+{ "done", "x" },
+{ "pending", "-" },
+},
 ```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `update_parent`
 - `make_all`
 - `get_list_item_from_cursor`
+- `update_parent`
 - `get_todo_item_type`
 
 ### Examples

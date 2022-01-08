@@ -39,8 +39,8 @@ Filenames to use for default lists
 
 ```lua
 {
-  inbox = "inbox.norg",
-}
+inbox = "inbox.norg",
+},
 ```
 - `exclude`
 
@@ -55,11 +55,11 @@ The syntax to use for gtd.
 
 ```lua
 {
-  context = "#contexts",
-  start = "#time.start",
-  due = "#time.due",
-  waiting = "#waiting.for",
-}
+context = "#contexts",
+start = "#time.start",
+due = "#time.due",
+waiting = "#waiting.for",
+},
 ```
 - `displayers`
 
@@ -67,11 +67,11 @@ User configurations for GTD views
 
 ```lua
 {
-  projects = {
+projects = {
 show_completed_projects = true,
 show_projects_without_tasks = true,
-  },
-}
+},
+},
 ```
 - `custom_tag_completion`
 

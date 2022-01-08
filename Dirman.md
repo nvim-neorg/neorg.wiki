@@ -49,8 +49,8 @@ The list of active workspaces
 
 ```lua
 {
-  default = vim.fn.getcwd(),
-}
+default = vim.fn.getcwd(),
+},
 ```
 - `autochdir`
 
@@ -77,23 +77,23 @@ vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_workspaces`
-- `get_workspace_names`
-- `get_current_workspace`
-- `set_workspace`
 - `file_exists`
-- `get_file_bufnr`
-- `get_norg_files`
 - `add_workspace`
+- `get_norg_files`
 - `get_workspace_match`
 - `update_cwd`
-- `get_workspace`
 - `expand_path`
-- `open_workspace`
+- `set_workspace`
 - `create_file`
 - `set_last_workspace`
-- `sync`
+- `open_workspace`
+- `get_file_bufnr`
 - `open_file`
+- `get_workspace_names`
+- `get_workspace`
+- `get_current_workspace`
+- `get_workspaces`
+- `sync`
 
 ### Examples
 None Provided

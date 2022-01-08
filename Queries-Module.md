@@ -24,13 +24,13 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `query_from_tree`
-- `apply_temp_changes`
-- `get_temp_buf`
-- `query_nodes_from_buf`
 - `find_parent_node`
 - `extract_nodes`
 - `delete_content`
+- `query_from_tree`
+- `get_temp_buf`
+- `apply_temp_changes`
+- `query_nodes_from_buf`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file

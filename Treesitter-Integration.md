@@ -30,7 +30,7 @@ The TS highlights for each Neorg type
 
 ```lua
 {
-  Tag = {
+Tag = {
 -- The + tells neorg to link to an existing hl
 Begin = "+TSKeyword",
 
@@ -39,428 +39,428 @@ Begin = "+TSKeyword",
 ["End"] = "+TSKeyword",
 
 Name = {
- [""] = "+TSNone",
- Word = "+TSKeyword",
+[""] = "+TSNone",
+Word = "+TSKeyword",
 },
 
 Parameter = "+TSType",
-  },
+},
 
-  CarryoverTag = {
+CarryoverTag = {
 Begin = "+TSLabel",
 
 Name = {
- [""] = "+TSNone",
- Word = "+TSLabel",
+[""] = "+TSNone",
+Word = "+TSLabel",
 },
 
 Parameter = "+TSString",
-  },
+},
 
-  Heading = {
+Heading = {
 ["1"] = {
- Title = "+TSAttribute",
- Prefix = "+TSAttribute",
+Title = "+TSAttribute",
+Prefix = "+TSAttribute",
 },
 ["2"] = {
- Title = "+TSLabel",
- Prefix = "+TSLabel",
+Title = "+TSLabel",
+Prefix = "+TSLabel",
 },
 ["3"] = {
- Title = "+TSMath",
- Prefix = "+TSMath",
+Title = "+TSMath",
+Prefix = "+TSMath",
 },
 ["4"] = {
- Title = "+TSString",
- Prefix = "+TSString",
+Title = "+TSString",
+Prefix = "+TSString",
 },
 ["5"] = {
- Title = "+TSLabel",
- Prefix = "+TSLabel",
+Title = "+TSLabel",
+Prefix = "+TSLabel",
 },
 ["6"] = {
- Title = "+TSMath",
- Prefix = "+TSMath",
+Title = "+TSMath",
+Prefix = "+TSMath",
 },
-  },
+},
 
-  Error = "+TSError",
+Error = "+TSError",
 
-  Marker = {
+Marker = {
 [""] = "+TSLabel",
 Title = "+TSNone",
-  },
+},
 
-  Definition = {
+Definition = {
 [""] = "+TSPunctDelimiter",
 End = "+TSPunctDelimiter",
 Title = "+TSStrong",
 Content = "+TSEmphasis",
-  },
+},
 
-  Footnote = {
+Footnote = {
 [""] = "+TSPunctDelimiter",
 End = "+TSPunctDelimiter",
 Title = "+TSStrong",
 Content = "+TSEmphasis",
-  },
+},
 
-  EscapeSequence = "+TSType",
+EscapeSequence = "+TSType",
 
-  TodoItem = {
+TodoItem = {
 ["1"] = {
- [""] = "+NeorgUnorderedList1",
+[""] = "+NeorgUnorderedList1",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
 ["2"] = {
- [""] = "+NeorgUnorderedList2",
+[""] = "+NeorgUnorderedList2",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
 ["3"] = {
- [""] = "+NeorgUnorderedList3",
+[""] = "+NeorgUnorderedList3",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
 ["4"] = {
- [""] = "+NeorgUnorderedList4",
+[""] = "+NeorgUnorderedList4",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
 ["5"] = {
- [""] = "+NeorgUnorderedList5",
+[""] = "+NeorgUnorderedList5",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
 ["6"] = {
- [""] = "+NeorgUnorderedList6",
+[""] = "+NeorgUnorderedList6",
 
- Undone = "+TSPunctDelimiter",
- Pending = "+TSNamespace",
- Done = "+TSString",
- Cancelled = "+Whitespace",
- Urgent = "+TSDanger",
- OnHold = "+TSNote",
- Recurring = "+TSRepeat",
- Uncertain = "+TSBoolean",
+Undone = "+TSPunctDelimiter",
+Pending = "+TSNamespace",
+Done = "+TSString",
+Cancelled = "+Whitespace",
+Urgent = "+TSDanger",
+OnHold = "+TSNote",
+Recurring = "+TSRepeat",
+Uncertain = "+TSBoolean",
 },
-  },
+},
 
-  Unordered = {
+Unordered = {
 List = {
- ["1"] = {
-  [""] = "+TSPunctDelimiter",
- },
- ["2"] = {
-  [""] = "+TSPunctDelimiter",
- },
- ["3"] = {
-  [""] = "+TSPunctDelimiter",
- },
- ["4"] = {
-  [""] = "+TSPunctDelimiter",
- },
- ["5"] = {
-  [""] = "+TSPunctDelimiter",
- },
- ["6"] = {
-  [""] = "+TSPunctDelimiter",
- },
+["1"] = {
+[""] = "+TSPunctDelimiter",
+},
+["2"] = {
+[""] = "+TSPunctDelimiter",
+},
+["3"] = {
+[""] = "+TSPunctDelimiter",
+},
+["4"] = {
+[""] = "+TSPunctDelimiter",
+},
+["5"] = {
+[""] = "+TSPunctDelimiter",
+},
+["6"] = {
+[""] = "+TSPunctDelimiter",
+},
 },
 
 Link = {
- ["1"] = {
-  [""] = "+NeorgUnorderedList1",
- },
- ["2"] = {
-  [""] = "+NeorgUnorderedList2",
- },
- ["3"] = {
-  [""] = "+NeorgUnorderedList3",
- },
- ["4"] = {
-  [""] = "+NeorgUnorderedList4",
- },
- ["5"] = {
-  [""] = "+NeorgUnorderedList5",
- },
- ["6"] = {
-  [""] = "+NeorgUnorderedList6",
- },
+["1"] = {
+[""] = "+NeorgUnorderedList1",
 },
-  },
+["2"] = {
+[""] = "+NeorgUnorderedList2",
+},
+["3"] = {
+[""] = "+NeorgUnorderedList3",
+},
+["4"] = {
+[""] = "+NeorgUnorderedList4",
+},
+["5"] = {
+[""] = "+NeorgUnorderedList5",
+},
+["6"] = {
+[""] = "+NeorgUnorderedList6",
+},
+},
+},
 
-  Ordered = {
+Ordered = {
 List = {
- ["1"] = {
-  [""] = "+TSRepeat",
- },
- ["2"] = {
-  [""] = "+TSRepeat",
- },
- ["3"] = {
-  [""] = "+TSRepeat",
- },
- ["4"] = {
-  [""] = "+TSRepeat",
- },
- ["5"] = {
-  [""] = "+TSRepeat",
- },
- ["6"] = {
-  [""] = "+TSRepeat",
- },
+["1"] = {
+[""] = "+TSRepeat",
+},
+["2"] = {
+[""] = "+TSRepeat",
+},
+["3"] = {
+[""] = "+TSRepeat",
+},
+["4"] = {
+[""] = "+TSRepeat",
+},
+["5"] = {
+[""] = "+TSRepeat",
+},
+["6"] = {
+[""] = "+TSRepeat",
+},
 },
 
 Link = {
- ["1"] = {
-  [""] = "+NeorgOrderedList1",
- },
- ["2"] = {
-  [""] = "+NeorgOrderedList2",
- },
- ["3"] = {
-  [""] = "+NeorgOrderedList3",
- },
- ["4"] = {
-  [""] = "+NeorgOrderedList4",
- },
- ["5"] = {
-  [""] = "+NeorgOrderedList5",
- },
- ["6"] = {
-  [""] = "+NeorgOrderedList6",
- },
-},
-  },
-
-  Quote = {
 ["1"] = {
- [""] = "+TSPunctDelimiter",
- Content = "+TSPunctDelimiter",
+[""] = "+NeorgOrderedList1",
 },
 ["2"] = {
- [""] = "+Blue",
- Content = "+Blue",
+[""] = "+NeorgOrderedList2",
 },
 ["3"] = {
- [""] = "+Yellow",
- Content = "+Yellow",
+[""] = "+NeorgOrderedList3",
 },
 ["4"] = {
- [""] = "+Red",
- Content = "+Red",
+[""] = "+NeorgOrderedList4",
 },
 ["5"] = {
- [""] = "+Green",
- Content = "+Green",
+[""] = "+NeorgOrderedList5",
 },
 ["6"] = {
- [""] = "+Brown",
- Content = "+Brown",
+[""] = "+NeorgOrderedList6",
 },
-  },
+},
+},
 
-  Anchor = {
+Quote = {
+["1"] = {
+[""] = "+TSPunctDelimiter",
+Content = "+TSPunctDelimiter",
+},
+["2"] = {
+[""] = "+Blue",
+Content = "+Blue",
+},
+["3"] = {
+[""] = "+Yellow",
+Content = "+Yellow",
+},
+["4"] = {
+[""] = "+Red",
+Content = "+Red",
+},
+["5"] = {
+[""] = "+Green",
+Content = "+Green",
+},
+["6"] = {
+[""] = "+Brown",
+Content = "+Brown",
+},
+},
+
+Anchor = {
 Declaration = {
- Delimiter = "+Normal",
- Text = "+TSTextReference",
+Delimiter = "+Normal",
+Text = "+TSTextReference",
 },
 Definition = {
- Delimiter = "+Normal",
+Delimiter = "+Normal",
 },
-  },
+},
 
-  Insertion = {
+Insertion = {
 [""] = "cterm=bold gui=bold",
 Prefix = "+TSPunctDelimiter",
 Variable = {
- [""] = "+TSString",
- Value = "+TSPunctDelimiter",
+[""] = "+TSString",
+Value = "+TSPunctDelimiter",
 },
 Item = "+TSNamespace",
 Parameters = "+TSComment",
-  },
+},
 
-  Link = {
+Link = {
 Text = {
- [""] = "+TSURI",
- Delimiter = "+Normal",
+[""] = "+TSURI",
+Delimiter = "+Normal",
 },
 
 File = {
- [""] = "+TSComment",
- Delimiter = "+Normal",
+[""] = "+TSComment",
+Delimiter = "+Normal",
 },
 
 Location = {
- Delimiter = "+Normal",
+Delimiter = "+Normal",
 
- URL = "+TSURI",
+URL = "+TSURI",
 
- Generic = {
-  [""] = "+TSType",
-  Prefix = "+TSType",
- },
+Generic = {
+[""] = "+TSType",
+Prefix = "+TSType",
+},
 
- ExternalFile = {
-  [""] = "+TSLabel",
-  Prefix = "+TSLabel",
- },
+ExternalFile = {
+[""] = "+TSLabel",
+Prefix = "+TSLabel",
+},
 
- Marker = {
-  [""] = "+NeorgMarkerTitle",
-  Prefix = "+NeorgMarker",
- },
+Marker = {
+[""] = "+NeorgMarkerTitle",
+Prefix = "+NeorgMarker",
+},
 
- Definition = {
-  [""] = "+NeorgDefinitionTitle",
-  Prefix = "+NeorgDefinition",
- },
+Definition = {
+[""] = "+NeorgDefinitionTitle",
+Prefix = "+NeorgDefinition",
+},
 
- Footnote = {
-  [""] = "+NeorgFootnoteTitle",
-  Prefix = "+NeorgFootnote",
- },
+Footnote = {
+[""] = "+NeorgFootnoteTitle",
+Prefix = "+NeorgFootnote",
+},
 
- Heading = {
-  ["1"] = {
+Heading = {
+["1"] = {
 [""] = "+NeorgHeading1Title",
 Prefix = "+NeorgHeading1Prefix",
-  },
+},
 
-  ["2"] = {
+["2"] = {
 [""] = "+NeorgHeading2Title",
 Prefix = "+NeorgHeading2Prefix",
-  },
+},
 
-  ["3"] = {
+["3"] = {
 [""] = "+NeorgHeading3Title",
 Prefix = "+NeorgHeading3Prefix",
-  },
+},
 
-  ["4"] = {
+["4"] = {
 [""] = "+NeorgHeading4Title",
 Prefix = "+NeorgHeading4Prefix",
-  },
+},
 
-  ["5"] = {
+["5"] = {
 [""] = "+NeorgHeading5Title",
 Prefix = "+NeorgHeading5Prefix",
-  },
+},
 
-  ["6"] = {
+["6"] = {
 [""] = "+NeorgHeading6Title",
 Prefix = "+NeorgHeading6Prefix",
-  },
- },
 },
-  },
+},
+},
+},
 
-  Markup = {
+Markup = {
 Bold = {
- [""] = "+TSStrong",
- Delimiter = "+NonText",
+[""] = "+TSStrong",
+Delimiter = "+NonText",
 },
 Italic = {
- [""] = "+TSEmphasis",
- Delimiter = "+NonText",
+[""] = "+TSEmphasis",
+Delimiter = "+NonText",
 },
 Underline = {
- [""] = "+TSUnderline",
- Delimiter = "+NonText",
+[""] = "+TSUnderline",
+Delimiter = "+NonText",
 },
 Strikethrough = {
- [""] = "+TSStrike",
- Delimiter = "+NonText",
+[""] = "+TSStrike",
+Delimiter = "+NonText",
 },
 Spoiler = {
- [""] = "+TSDanger",
- Delimiter = "+NonText",
+[""] = "+TSDanger",
+Delimiter = "+NonText",
 },
 Subscript = {
- [""] = "+TSLabel",
- Delimiter = "+NonText",
+[""] = "+TSLabel",
+Delimiter = "+NonText",
 },
 Superscript = {
- [""] = "+TSNumber",
- Delimiter = "+NonText",
+[""] = "+TSNumber",
+Delimiter = "+NonText",
 },
 Math = {
- [""] = "+TSMath",
- Delimiter = "+NonText",
+[""] = "+TSMath",
+Delimiter = "+NonText",
 },
 Variable = {
- [""] = "+NeorgInsertionVariable",
- Delimiter = "+NonText",
+[""] = "+NeorgInsertionVariable",
+Delimiter = "+NonText",
 },
 Verbatim = {
- Delimiter = "+NonText",
+Delimiter = "+NonText",
 },
 InlineComment = {
- Delimiter = "+NonText",
+Delimiter = "+NonText",
 },
-  },
+},
 
-  StrongParagraphDelimiter = "+TSPunctDelimiter",
-  WeakParagraphDelimiter = "+TSPunctDelimiter",
-  HorizontalLine = "+TSPunctDelimiter",
+StrongParagraphDelimiter = "+TSPunctDelimiter",
+WeakParagraphDelimiter = "+TSPunctDelimiter",
+HorizontalLine = "+TSPunctDelimiter",
 
-  TrailingModifier = "+TSPunctDelimiter",
-  LinkModifier = "+TSPunctDelimiter",
+TrailingModifier = "+TSPunctDelimiter",
+LinkModifier = "+TSPunctDelimiter",
 
-  DocumentMeta = {
+DocumentMeta = {
 Key = "+TSField",
 Value = "+TSString",
 Carryover = "+TSRepeat",
 Title = "+TSTitle",
 
 Object = {
- Bracket = "+TSPunctBracket",
+Bracket = "+TSPunctBracket",
 },
 
 Array = {
- Bracket = "+TSPunctBracket",
- Value = "+Normal",
+Bracket = "+TSPunctBracket",
+Value = "+Normal",
 },
-  },
-}
+},
+},
 ```
 - `dim`
 
@@ -468,12 +468,12 @@ Where and how to dim TS types
 
 ```lua
 {
-  CodeBlock = {
+CodeBlock = {
 reference = "Normal",
 percentage = 15,
 affect = "background",
-  },
-}
+},
+},
 ```
 - `generate_shorthands`
 
@@ -487,19 +487,19 @@ true
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
 - `goto_next_heading`
+- `get_node_range`
 - `tree_map`
 - `goto_previous_heading`
-- `tree_map_rec`
-- `get_document_root`
-- `get_first_node`
-- `get_ts_utils`
-- `get_tag_info`
-- `get_node_range`
 - `get_all_nodes`
-- `get_node_text`
 - `get_first_node_recursive`
+- `get_first_node`
 - `parse_tag`
+- `tree_map_rec`
+- `get_node_text`
+- `get_tag_info`
+- `get_ts_utils`
 - `find_parent`
+- `get_document_root`
 
 ### Examples
 None Provided

@@ -42,7 +42,7 @@ function()
         else
             return string.rep(" ", vim.opt_local.tabstop:get())
         end
-    end
+    end,
 ```
 - `delimiter`
 
@@ -57,23 +57,23 @@ Custom template to use for generating content inside `@document.meta` tag
 
 ```lua
 {
-  {
+{
 "title",
 function()
- return vim.fn.expand("%:p:t:r")
+return vim.fn.expand("%:p:t:r")
 end,
-  },
-  { "description", "" },
-  { "authors", require("neorg.external.helpers").get_username },
-  { "categories", "" },
-  {
+},
+{ "description", "" },
+{ "authors", require("neorg.external.helpers").get_username },
+{ "categories", "" },
+{
 "created",
 function()
- return os.date("%Y-%m-%d")
+return os.date("%Y-%m-%d")
 end,
-  },
-  { "version", require("neorg.config").version },
-}
+},
+{ "version", require("neorg.config").version },
+},
 ```
 ## Developer Usage
 ### Public API
