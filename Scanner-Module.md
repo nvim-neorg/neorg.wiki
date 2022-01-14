@@ -23,16 +23,16 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `lookahead`
-- `backtrack`
-- `advance`
+- `lookbehind`
+- `current`
 - `skip`
 - `mark_end`
 - `halt`
-- `lookbehind`
+- `advance`
+- `backtrack`
 - `end_session`
-- `current`
 - `initialize_new`
+- `lookahead`
 
 ### Examples
 None Provided
@@ -49,4 +49,4 @@ This module does not import any other files.
 This module does not require any other modules to operate.
 
 ### Required by
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
+This module isn't required by any other module.
