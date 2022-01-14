@@ -30,10 +30,10 @@ vim.fn.stdpath("data") .. "/neorg.mpack"
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
 - `store`
-- `flush`
-- `sync`
-- `retrieve`
 - `remove`
+- `flush`
+- `retrieve`
+- `sync`
 
 ### Examples
 None Provided
@@ -50,4 +50,4 @@ This module does not import any other files.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
