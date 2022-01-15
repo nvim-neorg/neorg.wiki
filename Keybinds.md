@@ -46,9 +46,9 @@ This segment will detail all of the functions `core.keybinds` exposes. All of th
 
 - `register_keybind`
 - `bind_all`
+- `sync`
 - `generate_keybinds`
 - `register_keybinds`
-- `sync`
 
 ### Examples
 #### Create keybinds in your module
