@@ -25,19 +25,20 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `edit_task`
-- `display_today_tasks`
-- `display_projects`
-- `display_someday`
-- `show_views_popup`
-- `get_data_for_views`
-- `display_waiting_for`
 - `show_capture_popup`
-- `percent`
-- `display_weekly_summary`
 - `percent_string`
+- `display_today_tasks`
+- `edit_task`
+- `display_waiting_for`
+- `get_data_for_views`
+- `display_projects`
+- `show_views_popup`
+- `display_someday`
 - `display_contexts`
+- `display_weekly_summary`
+- `display_messages`
 - `edit_task_at_cursor`
+- `percent`
 
 ### Examples
 None Provided
@@ -49,9 +50,10 @@ The current Neorg version is **0.0.9**.
 
 ### Imports
 - [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/displayers.lua)
-- [`core.gtd.ui.views_popup_helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/views_popup_helpers.lua)
-- [`core.gtd.ui.edit_popup_helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/edit_popup_helpers.lua)
-- [`core.gtd.ui.selection_popups`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/selection_popups.lua)
+- [`core.gtd.ui.helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/helpers.lua)
+- [`core.gtd.ui.views_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/views_popup.lua)
+- [`core.gtd.ui.edit_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/edit_popup.lua)
+- [`core.gtd.ui.capture_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/capture_popup.lua)
 
 ### Requires
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
