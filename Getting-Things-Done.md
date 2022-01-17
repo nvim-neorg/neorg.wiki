@@ -38,21 +38,21 @@ Workspace name to use for gtd related lists
 ```lua
 "default"
 ```
-- `default_lists`
-
-Filenames to use for default lists
-
-```lua
-{
-inbox = "inbox.norg",
-},
-```
 - `exclude`
 
 You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
 
 ```lua
 {}
+```
+- `default_lists`
+
+Default lists used for GTD
+
+```lua
+{
+inbox = "inbox.norg",
+},
 ```
 - `syntax`
 
