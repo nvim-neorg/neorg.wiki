@@ -27,20 +27,20 @@ This segment will detail all of the functions `core.gtd.ui` exposes. All of thes
 
 - `display_unclarified`
 - `get_callback`
-- `display_waiting_for`
-- `display_contexts`
-- `display_someday`
-- `display_today_tasks`
-- `percent_string`
-- `display_projects`
-- `display_messages`
-- `display_weekly_summary`
 - `get_data_for_views`
-- `edit_task`
+- `edit_task_at_cursor`
 - `show_capture_popup`
 - `show_views_popup`
-- `edit_task_at_cursor`
+- `display_contexts`
+- `display_someday`
 - `percent`
+- `display_weekly_summary`
+- `display_messages`
+- `display_projects`
+- `display_waiting_for`
+- `percent_string`
+- `edit_task`
+- `display_today_tasks`
 
 ### Examples
 None Provided
