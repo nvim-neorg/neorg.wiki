@@ -33,10 +33,10 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 ### Configuration
 - `workspace`
 
-Workspace name to use for gtd related lists
+*Required*: Workspace name to use for gtd related lists
 
 ```lua
-"default"
+nil
 ```
 - `exclude`
 
