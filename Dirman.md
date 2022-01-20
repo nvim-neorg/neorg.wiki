@@ -79,22 +79,22 @@ This segment will detail all of the functions `core.norg.dirman` exposes. All of
 
 - `file_exists`
 - `get_file_bufnr`
+- `add_workspace`
+- `get_norg_files`
 - `get_workspace_match`
-- `set_workspace`
+- `sync`
 - `update_cwd`
 - `expand_path`
 - `open_workspace`
-- `sync`
+- `touch_file`
 - `set_last_workspace`
 - `open_file`
-- `create_file`
 - `get_workspaces`
 - `get_workspace_names`
 - `get_workspace`
 - `get_current_workspace`
-- `get_norg_files`
-- `touch_file`
-- `add_workspace`
+- `create_file`
+- `set_workspace`
 
 ### Examples
 None Provided
