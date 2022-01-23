@@ -25,14 +25,14 @@ This segment will detail all of the functions `core.scanner` exposes. All of the
 
 - `lookbehind`
 - `backtrack`
-- `advance`
+- `skip`
 - `mark_end`
 - `halt`
-- `lookahead`
-- `skip`
+- `advance`
+- `current`
 - `initialize_new`
 - `end_session`
-- `current`
+- `lookahead`
 
 ### Examples
 None Provided
