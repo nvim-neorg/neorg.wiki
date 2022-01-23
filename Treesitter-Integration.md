@@ -299,11 +299,11 @@ Content = "+Brown",
 
 Anchor = {
 Declaration = {
-Delimiter = "+Normal",
+Delimiter = "+NonText",
 Text = "+TSTextReference",
 },
 Definition = {
-Delimiter = "+Normal",
+Delimiter = "+NonText",
 },
 },
 
@@ -321,16 +321,16 @@ Parameters = "+TSComment",
 Link = {
 Text = {
 [""] = "+TSURI",
-Delimiter = "+Normal",
+Delimiter = "+NonText",
 },
 
 File = {
 [""] = "+TSComment",
-Delimiter = "+Normal",
+Delimiter = "+NonText",
 },
 
 Location = {
-Delimiter = "+Normal",
+Delimiter = "+NonText",
 
 URL = "+TSURI",
 
@@ -442,8 +442,8 @@ StrongParagraphDelimiter = "+TSPunctDelimiter",
 WeakParagraphDelimiter = "+TSPunctDelimiter",
 HorizontalLine = "+TSPunctDelimiter",
 
-TrailingModifier = "+TSPunctDelimiter",
-LinkModifier = "+TSPunctDelimiter",
+TrailingModifier = "+NonText",
+LinkModifier = "+NonText",
 
 DocumentMeta = {
 Key = "+TSField",
@@ -486,20 +486,20 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `parse_tag`
-- `get_all_nodes`
 - `get_ts_utils`
-- `goto_next_heading`
-- `tree_map_rec`
 - `get_tag_info`
-- `goto_previous_heading`
-- `tree_map`
-- `get_first_node`
+- `get_all_nodes`
+- `goto_next_heading`
 - `get_first_node_recursive`
-- `find_parent`
+- `get_first_node`
+- `goto_previous_heading`
 - `get_document_root`
 - `get_node_text`
+- `find_parent`
+- `parse_tag`
 - `get_node_range`
+- `tree_map_rec`
+- `tree_map`
 
 ### Examples
 None Provided
