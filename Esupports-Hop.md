@@ -30,11 +30,11 @@ No public configuration
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
 - `locate_anchor_declaration_target`
-- `extract_link_node`
-- `parse_link`
+- `lookahead_link_node`
 - `locate_link_target`
 - `follow_link`
-- `lookahead_link_node`
+- `extract_link_node`
+- `parse_link`
 
 ### Examples
 None Provided
