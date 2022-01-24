@@ -24,12 +24,12 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `query_nodes_from_buf`
-- `delete_content`
-- `extract_nodes`
-- `find_parent_node`
-- `query_from_tree`
 - `apply_temp_changes`
+- `query_nodes_from_buf`
+- `find_parent_node`
+- `extract_nodes`
+- `delete_content`
+- `query_from_tree`
 - `get_temp_buf`
 
 ### Examples
