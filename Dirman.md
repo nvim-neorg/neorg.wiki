@@ -77,23 +77,23 @@ vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `file_exists`
-- `set_workspace`
 - `add_workspace`
-- `get_norg_files`
-- `get_workspace_match`
-- `update_cwd`
 - `expand_path`
+- `get_workspace_match`
+- `touch_file`
+- `update_cwd`
 - `open_workspace`
 - `create_file`
 - `set_last_workspace`
-- `touch_file`
+- `sync`
+- `get_workspace`
 - `get_workspaces`
 - `get_workspace_names`
-- `get_workspace`
 - `get_current_workspace`
-- `sync`
+- `set_workspace`
+- `file_exists`
 - `get_file_bufnr`
+- `get_norg_files`
 - `open_file`
 
 ### Examples
