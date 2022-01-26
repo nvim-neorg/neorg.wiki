@@ -516,42 +516,42 @@ level_1 = {
 enabled = true,
 icon = "◉",
 highlight = "NeorgHeading1",
-query = "(heading1_prefix) @icon",
+query = "[ (heading1_prefix) (link_target_heading1) ] @icon",
 },
 
 level_2 = {
 enabled = true,
 icon = " ◎",
 highlight = "NeorgHeading2",
-query = "(heading2_prefix) @icon",
+query = "[ (heading2_prefix) (link_target_heading2) ] @icon",
 },
 
 level_3 = {
 enabled = true,
 icon = "  ○",
 highlight = "NeorgHeading3",
-query = "(heading3_prefix) @icon",
+query = "[ (heading3_prefix) (link_target_heading3) ] @icon",
 },
 
 level_4 = {
 enabled = true,
 icon = "   ✺",
 highlight = "NeorgHeading4",
-query = "(heading4_prefix) @icon",
+query = "[ (heading4_prefix) (link_target_heading4) ] @icon",
 },
 
 level_5 = {
 enabled = true,
 icon = "▶",
 highlight = "NeorgHeading5",
-query = "(heading5_prefix) @icon",
+query = "[ (heading5_prefix) (link_target_heading5) ] @icon",
 },
 
 level_6 = {
 enabled = true,
 icon = " ⤷",
 highlight = "NeorgHeading6",
-query = "(heading6_prefix) @icon",
+query = "[ (heading6_prefix) (link_target_heading6) ] @icon",
 render = function(self, text)
 return {
 {
@@ -567,7 +567,7 @@ marker = {
 enabled = true,
 icon = "",
 highlight = "NeorgMarker",
-query = "(marker_prefix) @icon",
+query = "[ (marker_prefix) (link_target_marker) ] @icon",
 },
 
 definition = {
@@ -577,7 +577,7 @@ single = {
 enabled = true,
 icon = "≡",
 highlight = "NeorgDefinition",
-query = "(single_definition_prefix) @icon",
+query = "[ (single_definition_prefix) (link_target_definition) ] @icon",
 },
 multi_prefix = {
 enabled = true,
@@ -600,7 +600,7 @@ single = {
 enabled = true,
 icon = "⁎",
 highlight = "NeorgFootnote",
-query = "(single_footnote_prefix) @icon",
+query = "[ (single_footnote_prefix) (link_target_footnote) ] @icon",
 },
 multi_prefix = {
 enabled = true,
@@ -715,7 +715,7 @@ end,
 ```
 - `markup_preset`
 
-Markup presets to use (currents: `safe`, `brave`)
+Markup presets to use (currents: `safe`, `brave`, `dimmed`)
 
 `safe` will use whitespaces to conceal markup
 
@@ -934,12 +934,12 @@ true
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `trigger_highlight_regex_code_block`
-- `_set_extmark`
+- `trigger_code_block_highlights`
 - `trigger_icons`
 - `clear_icons`
 - `toggle_markup`
 - `foldtext`
-- `trigger_code_block_highlights`
+- `_set_extmark`
 
 ### Examples
 None Provided
