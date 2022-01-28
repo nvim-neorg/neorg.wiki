@@ -936,10 +936,10 @@ This segment will detail all of the functions `core.norg.concealer` exposes. All
 - `trigger_highlight_regex_code_block`
 - `trigger_code_block_highlights`
 - `trigger_icons`
-- `clear_icons`
-- `toggle_markup`
-- `foldtext`
 - `_set_extmark`
+- `foldtext`
+- `toggle_markup`
+- `clear_icons`
 
 ### Examples
 None Provided
