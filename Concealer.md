@@ -122,7 +122,7 @@ end,
 
 on_hold = {
 enabled = true,
-icon = "",
+icon = "",
 highlight = "NeorgTodoItemOnHoldMark",
 query = "(todo_item_on_hold) @icon",
 extract = function()
@@ -132,7 +132,7 @@ end,
 
 cancelled = {
 enabled = true,
-icon = "",
+icon = "",
 highlight = "NeorgTodoItemCancelledMark",
 query = "(todo_item_cancelled) @icon",
 extract = function()
@@ -142,7 +142,7 @@ end,
 
 recurring = {
 enabled = true,
-icon = "⟳",
+icon = "↺",
 highlight = "NeorgTodoItemRecurringMark",
 query = "(todo_item_recurring) @icon",
 extract = function()
@@ -933,13 +933,13 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `_set_extmark`
-- `trigger_icons`
-- `clear_icons`
-- `foldtext`
 - `toggle_markup`
+- `foldtext`
 - `trigger_highlight_regex_code_block`
 - `trigger_code_block_highlights`
+- `clear_icons`
+- `trigger_icons`
+- `_set_extmark`
 
 ### Examples
 None Provided

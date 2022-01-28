@@ -31,9 +31,9 @@ This segment will detail all of the functions `core.storage` exposes. All of the
 
 - `flush`
 - `sync`
-- `store`
-- `remove`
 - `retrieve`
+- `remove`
+- `store`
 
 ### Examples
 None Provided
