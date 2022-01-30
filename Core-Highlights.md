@@ -27,12 +27,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `add_dim`
+- `dim_color`
+- `clear_highlights`
 - `get_attribute`
 - `trigger_highlights`
-- `clear_highlights`
 - `add_highlights`
-- `dim_color`
+- `add_dim`
 
 ### Examples
 None Provided
