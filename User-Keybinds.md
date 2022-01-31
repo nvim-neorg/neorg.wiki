@@ -104,11 +104,11 @@ An array of functions, each one corresponding to a separate preset
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `bind_all`
-- `register_keybinds`
-- `request_keys`
 - `register_keybind`
+- `request_keys`
+- `sync`
+- `register_keybinds`
+- `bind_all`
 
 ### Examples
 #### Create keybinds in your module
