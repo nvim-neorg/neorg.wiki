@@ -25,20 +25,20 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
+- `clear_highlights`
+- `trigger_highlights`
+- `dim_color`
+- `get_attribute`
 - `add_highlights`
 - `add_dim`
-- `clear_highlights`
-- `dim_color`
-- `trigger_highlights`
-- `get_attribute`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.9**.
+This module supports at least version **0.0.10**.
+The current Neorg version is **0.0.10**.
 
 ### Imports
 This module does not import any other files.

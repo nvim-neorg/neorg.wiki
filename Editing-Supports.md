@@ -31,16 +31,16 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports` exposes. All of these functions reside in the `public` table.
 
-- `indent_line`
 - `create_indent`
+- `indent_line`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.9**.
+This module supports at least version **0.0.10**.
+The current Neorg version is **0.0.10**.
 
 ### Imports
 This module does not import any other files.

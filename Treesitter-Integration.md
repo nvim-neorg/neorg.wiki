@@ -484,19 +484,19 @@ true
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_first_node`
-- `parse_tag`
-- `get_ts_utils`
-- `get_all_nodes`
-- `get_tag_info`
 - `goto_next_heading`
 - `get_node_text`
-- `get_document_root`
-- `get_node_range`
-- `find_parent`
-- `goto_previous_heading`
 - `tree_map`
+- `goto_previous_heading`
+- `get_all_nodes`
+- `get_document_root`
+- `get_first_node`
+- `get_ts_utils`
+- `find_parent`
 - `tree_map_rec`
+- `get_tag_info`
+- `get_node_range`
+- `parse_tag`
 - `get_first_node_recursive`
 
 ### Examples
@@ -504,8 +504,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.9**.
+This module supports at least version **0.0.10**.
+The current Neorg version is **0.0.10**.
 
 ### Imports
 This module does not import any other files.
