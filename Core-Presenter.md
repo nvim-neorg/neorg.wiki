@@ -1,6 +1,4 @@
 # Powerpoint-like for Neorg
-
-## Summary
 Neorg module to create gorgeous presentation slides.
 
 ## Overview
@@ -33,10 +31,10 @@ Zen mode plugin to use. Currenly suppported:
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `present`
 - `next_page`
 - `previous_page`
 - `close`
+- `present`
 
 ### Examples
 None Provided
@@ -54,7 +52,7 @@ This module does not import any other files.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
 ### Required by

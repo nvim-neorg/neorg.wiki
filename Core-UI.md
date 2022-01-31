@@ -1,6 +1,4 @@
 # Module for managing and displaying UIs to the user.
-
-## Summary
 A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 
 ## Overview
@@ -24,17 +22,17 @@ No configuration provided
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
 - `begin_selection`
-- `apply_custom_options`
-- `create_vsplit`
-- `create_prompt`
-- `delete_window`
-- `create_norg_buffer`
-- `invoke_key_in_selection`
 - `get_window_size`
-- `create_display`
+- `apply_custom_options`
+- `create_prompt`
 - `test_display`
+- `create_vsplit`
 - `create_split`
+- `delete_window`
 - `apply_buffer_options`
+- `invoke_key_in_selection`
+- `create_norg_buffer`
+- `create_display`
 
 ### Examples
 None Provided

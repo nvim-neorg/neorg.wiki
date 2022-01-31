@@ -1,6 +1,4 @@
 # Move around elements easily
-
-## Summary
 A Neorg module for moving around different elements up and down.
 
 ## Overview
@@ -29,9 +27,9 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
+- `move_item_up`
 - `move_item_down`
 - `get_element_from_cursor`
-- `move_item_up`
 
 ### Examples
 None Provided
@@ -45,7 +43,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by

@@ -1,6 +1,4 @@
 # The `core.autocommands` Module
-
-## Summary
 Handles the creation and management of Neovim's autocommands.
 
 ## Overview

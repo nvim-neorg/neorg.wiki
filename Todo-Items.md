@@ -1,6 +1,4 @@
 # Todo Items
-
-## Summary
 Module for implementing todo lists.
 
 ## Overview
@@ -48,10 +46,10 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_list_item_from_cursor`
 - `get_todo_item_type`
 - `update_parent`
 - `make_all`
+- `get_list_item_from_cursor`
 
 ### Examples
 None Provided
@@ -65,7 +63,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by

@@ -1,6 +1,4 @@
 # GTD UI module
-
-## Summary
 Nicely displays GTD related information.
 
 ## Overview
@@ -25,22 +23,22 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `percent_string`
-- `display_projects`
-- `get_data_for_views`
 - `edit_task_at_cursor`
 - `show_capture_popup`
 - `show_views_popup`
-- `display_waiting_for`
-- `display_unclarified`
-- `display_messages`
-- `get_callback`
-- `display_today_tasks`
-- `display_someday`
-- `display_contexts`
 - `display_weekly_summary`
-- `edit_task`
+- `display_waiting_for`
+- `get_callback`
+- `display_contexts`
+- `display_messages`
 - `percent`
+- `display_unclarified`
+- `get_data_for_views`
+- `display_today_tasks`
+- `display_projects`
+- `edit_task`
+- `percent_string`
+- `display_someday`
 
 ### Examples
 None Provided
@@ -59,7 +57,7 @@ The current Neorg version is **0.0.9**.
 
 ### Requires
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.gtd.helpers`](https://github.com/nvim-neorg/neorg/wiki/GTD-helpers) - Nice helpers for GTD modules.

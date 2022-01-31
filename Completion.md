@@ -1,6 +1,4 @@
 # Get completions in Neorg files
-
-## Summary
 A wrapper to interface with several different completion engines.
 
 ## Overview

@@ -1,6 +1,4 @@
 # The `core.defaults` Module
-
-## Summary
 Metamodule for storing the most necessary modules.
 
 ## Overview

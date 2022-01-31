@@ -1,6 +1,4 @@
 # Jump from Neorg links
-
-## Summary
 "Hop" between Neorg links, following them with a single keypress.
 
 ## Overview
@@ -29,12 +27,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `lookahead_link_node`
-- `follow_link`
 - `parse_link`
 - `extract_link_node`
-- `locate_link_target`
 - `locate_anchor_declaration_target`
+- `follow_link`
+- `lookahead_link_node`
+- `locate_link_target`
 
 ### Examples
 None Provided
@@ -48,7 +46,7 @@ The current Neorg version is **0.0.9**.
 This module does not import any other files.
 
 ### Requires
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.

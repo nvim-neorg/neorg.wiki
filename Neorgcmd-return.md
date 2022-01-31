@@ -1,6 +1,4 @@
 # Provides `:Neorg return` command
-
-## Summary
 Return to last location before entering Neorg.
 
 ## Overview

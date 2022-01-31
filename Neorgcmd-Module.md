@@ -1,6 +1,4 @@
 # Neorgcmd module for Neorg.
-
-## Summary
 This module deals with handling everything related to the `:Neorg` command.
 
 ## Overview
@@ -30,11 +28,11 @@ No public configuration
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
 - `sync`
-- `add_commands_from_table`
 - `add_commands_from_file`
-- `set_completion_callback`
 - `function_callback`
+- `add_commands_from_table`
 - `add_commands`
+- `set_completion_callback`
 
 ### Examples
 #### Adding a Neorg command
@@ -120,4 +118,4 @@ This module does not require any other modules to operate.
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.neorgcmd.commands.module.list`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List) - List loaded modules.
 - [`core.neorgcmd.commands.module.load`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List) - Load a new module dynamically.
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.

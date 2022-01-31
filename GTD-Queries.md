@@ -1,6 +1,4 @@
 # GTD Queries module
-
-## Summary
 Gets tasks, projects and useful information for the GTD system.
 
 ## Overview
@@ -25,21 +23,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `insert`
-- `update`
-- `add_metadata`
 - `modify`
-- `delete`
-- `create`
-- `get_tag`
-- `starting_after_today`
-- `date_converter`
-- `get_end_document_content`
-- `get_end_project`
 - `sort_by`
 - `get_at_cursor`
-- `get`
+- `update`
 - `diff_with_today`
+- `get`
+- `delete`
+- `create`
+- `insert`
+- `starting_after_today`
+- `add_metadata`
+- `date_converter`
+- `get_tag`
+- `get_end_project`
+- `get_end_document_content`
 
 ### Examples
 #### Get all tasks and projets from buffer

@@ -1,6 +1,4 @@
 # Provides `:Neorg load ...` command
-
-## Summary
 Load a new module dynamically.
 
 ## Overview

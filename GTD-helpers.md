@@ -1,6 +1,4 @@
 # GTD Helpers module
-
-## Summary
 Nice helpers for GTD modules.
 
 ## Overview

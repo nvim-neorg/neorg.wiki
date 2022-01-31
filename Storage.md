@@ -1,6 +1,4 @@
 # Store persistent data and query it easily with `core.storage`
-
-## Summary
 Deals with storing persistent data across Neorg sessions.
 
 ## Overview
@@ -29,11 +27,11 @@ vim.fn.stdpath("data") .. "/neorg.mpack"
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `retrieve`
 - `store`
-- `flush`
 - `sync`
+- `retrieve`
 - `remove`
+- `flush`
 
 ### Examples
 None Provided
