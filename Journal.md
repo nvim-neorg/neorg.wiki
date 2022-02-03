@@ -40,12 +40,18 @@ the name for the folder in which the journal files are put
 ```lua
 "/journal/"
 ```
-- `use_folders`
+- `strategy`
 
-wheter to use folders for years and months
+The strategy to use to create directories
+
+can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
+
+a lua string with the format given to `os.date()` or a lua function
+
+that returns a lua string with the same format.
 
 ```lua
-true
+"nested"
 ```
 ## Developer Usage
 ### Public API

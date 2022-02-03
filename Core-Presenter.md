@@ -33,8 +33,8 @@ This segment will detail all of the functions `core.presenter` exposes. All of t
 
 - `next_page`
 - `previous_page`
-- `present`
 - `close`
+- `present`
 
 ### Examples
 None Provided
