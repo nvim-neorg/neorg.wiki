@@ -586,7 +586,7 @@ query = "(multi_definition_prefix) @icon",
 multi_suffix = {
 enabled = true,
 icon = "⋘ ",
-highlight = "NeorgDefinition",
+highlight = "NeorgDefinitionEnd",
 query = "(multi_definition_suffix) @icon",
 },
 },
@@ -609,7 +609,7 @@ query = "(multi_footnote_prefix) @icon",
 multi_suffix = {
 enabled = true,
 icon = "⁑ ",
-highlight = "NeorgFootnote",
+highlight = "NeorgFootnoteEnd",
 query = "(multi_footnote_suffix) @icon",
 },
 },
@@ -931,13 +931,13 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_highlight_regex_code_block`
+- `trigger_code_block_highlights`
+- `get_old_extmarks`
 - `_set_extmark`
 - `trigger_icons`
 - `toggle_markup`
 - `foldtext`
-- `trigger_code_block_highlights`
-- `get_old_extmarks`
+- `trigger_highlight_regex_code_block`
 
 ### Examples
 None Provided
