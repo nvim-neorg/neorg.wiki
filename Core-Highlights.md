@@ -495,11 +495,11 @@ percentage = 40,
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
 - `dim_color`
-- `get_attribute`
 - `trigger_highlights`
 - `add_dim`
 - `clear_highlights`
 - `add_highlights`
+- `get_attribute`
 
 ### Examples
 None Provided
