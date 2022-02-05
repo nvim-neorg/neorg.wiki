@@ -44,9 +44,9 @@ This segment will detail all of the functions `core.norg.qol.toc` exposes. All o
 
 - `follow_link_toc`
 - `find_toc`
-- `close`
-- `display_toc`
 - `toqflist`
+- `display_toc`
+- `close`
 - `generate_toc`
 
 ### Examples
@@ -54,8 +54,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

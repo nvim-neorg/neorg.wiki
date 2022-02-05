@@ -5,12 +5,6 @@ A Neorg module for moving around different elements up and down.
 
 ## Usage
 ### How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.norg.manoeuvre"] = {
@@ -27,8 +21,8 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
-- `get_element_from_cursor`
 - `move_item_down`
+- `get_element_from_cursor`
 - `move_item_up`
 
 ### Examples
@@ -36,8 +30,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

@@ -27,20 +27,20 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
+- `locate_link_target`
+- `follow_link`
+- `extract_link_node`
 - `locate_anchor_declaration_target`
 - `lookahead_link_node`
 - `parse_link`
-- `extract_link_node`
-- `locate_link_target`
-- `follow_link`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

@@ -77,17 +77,17 @@ end,
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `construct_metadata`
 - `inject_metadata`
 - `is_metadata_present`
-- `construct_metadata`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

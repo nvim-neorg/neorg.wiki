@@ -29,26 +29,26 @@ This segment will detail all of the functions `core.integrations.treesitter` exp
 
 - `get_document_root`
 - `parse_tag`
-- `get_node_text`
+- `get_tag_info`
 - `goto_next_heading`
-- `tree_map`
+- `get_ts_utils`
 - `get_first_node_recursive`
+- `get_node_text`
 - `goto_previous_heading`
+- `tree_map`
+- `tree_map_rec`
+- `get_first_node`
 - `get_all_nodes`
 - `get_node_range`
-- `get_first_node`
-- `tree_map_rec`
-- `get_ts_utils`
 - `find_parent`
-- `get_tag_info`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

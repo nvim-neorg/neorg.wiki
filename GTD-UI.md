@@ -23,30 +23,30 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_unclarified`
-- `display_waiting_for`
-- `display_today_tasks`
-- `display_messages`
+- `show_views_popup`
 - `display_contexts`
-- `get_data_for_views`
 - `percent`
 - `display_weekly_summary`
+- `get_callback`
+- `display_projects`
+- `display_messages`
+- `display_unclarified`
+- `display_someday`
 - `edit_task`
 - `percent_string`
-- `show_capture_popup`
-- `display_projects`
-- `display_someday`
+- `display_today_tasks`
+- `display_waiting_for`
+- `get_data_for_views`
 - `edit_task_at_cursor`
-- `show_views_popup`
-- `get_callback`
+- `show_capture_popup`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 - [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/displayers.lua)

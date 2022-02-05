@@ -27,12 +27,12 @@ No public configuration
 ### Public API
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
-- `set_completion_callback`
 - `function_callback`
+- `add_commands`
+- `sync`
 - `add_commands_from_table`
 - `add_commands_from_file`
-- `sync`
-- `add_commands`
+- `set_completion_callback`
 
 ### Examples
 #### Adding a Neorg command
@@ -101,8 +101,8 @@ require("neorg").setup({
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.10**.
-The current Neorg version is **0.0.10**.
+This module supports at least version **0.0.11**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

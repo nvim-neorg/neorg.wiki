@@ -23,9 +23,9 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.helpers` exposes. All of these functions reside in the `public` table.
 
-- `get_gtd_excluded_files`
 - `is_processed`
 - `get_gtd_files`
+- `get_gtd_excluded_files`
 
 ### Examples
 None Provided
@@ -33,7 +33,7 @@ None Provided
 ## Extra Info
 ### Version
 This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.10**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 This module does not import any other files.

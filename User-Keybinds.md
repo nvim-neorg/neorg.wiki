@@ -104,11 +104,11 @@ An array of functions, each one corresponding to a separate preset
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `register_keybinds`
-- `bind_all`
-- `request_keys`
 - `sync`
+- `request_keys`
+- `register_keybinds`
 - `register_keybind`
+- `bind_all`
 
 ### Examples
 #### Create keybinds in your module
@@ -189,7 +189,7 @@ end)
 ## Extra Info
 ### Version
 This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.10**.
+The current Neorg version is **0.0.11**.
 
 ### Imports
 - [`core.keybinds.keybinds`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/keybinds/keybinds.lua)
