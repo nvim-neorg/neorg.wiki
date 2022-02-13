@@ -931,13 +931,13 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `foldtext`
-- `trigger_highlight_regex_code_block`
-- `trigger_icons`
-- `toggle_markup`
 - `trigger_code_block_highlights`
-- `get_old_extmarks`
 - `_set_extmark`
+- `foldtext`
+- `trigger_icons`
+- `trigger_highlight_regex_code_block`
+- `toggle_markup`
+- `get_old_extmarks`
 
 ### Examples
 None Provided
