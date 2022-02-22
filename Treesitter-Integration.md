@@ -27,20 +27,20 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_ts_utils`
 - `goto_next_heading`
-- `find_parent`
-- `get_document_root`
-- `get_first_node`
-- `parse_tag`
-- `get_first_node_recursive`
-- `goto_previous_heading`
-- `get_node_text`
 - `tree_map`
-- `tree_map_rec`
 - `get_all_nodes`
-- `get_node_range`
+- `goto_previous_heading`
+- `parse_tag`
+- `get_node_text`
+- `get_first_node`
+- `get_first_node_recursive`
+- `tree_map_rec`
+- `get_ts_utils`
 - `get_tag_info`
+- `get_node_range`
+- `get_document_root`
+- `find_parent`
 
 ### Examples
 None Provided

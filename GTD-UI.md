@@ -23,22 +23,22 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `get_callback`
-- `display_contexts`
-- `display_today_tasks`
-- `get_data_for_views`
 - `show_capture_popup`
 - `show_views_popup`
-- `display_projects`
-- `display_messages`
-- `percent_string`
-- `display_unclarified`
-- `edit_task_at_cursor`
 - `edit_task`
+- `display_messages`
+- `get_callback`
+- `display_unclarified`
+- `display_waiting_for`
+- `edit_task_at_cursor`
+- `display_contexts`
+- `get_data_for_views`
+- `display_someday`
+- `display_projects`
+- `display_today_tasks`
+- `percent_string`
 - `percent`
 - `display_weekly_summary`
-- `display_someday`
-- `display_waiting_for`
 
 ### Examples
 None Provided
