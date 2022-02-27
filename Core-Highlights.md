@@ -494,12 +494,12 @@ percentage = 40,
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `trigger_highlights`
-- `add_dim`
-- `clear_highlights`
 - `add_highlights`
+- `clear_highlights`
+- `add_dim`
 - `dim_color`
 - `get_attribute`
+- `trigger_highlights`
 
 ### Examples
 None Provided
