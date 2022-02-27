@@ -931,12 +931,12 @@ true
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `get_old_extmarks`
-- `toggle_markup`
-- `foldtext`
-- `trigger_icons`
 - `_set_extmark`
 - `trigger_highlight_regex_code_block`
+- `foldtext`
 - `trigger_code_block_highlights`
+- `trigger_icons`
+- `toggle_markup`
 
 ### Examples
 None Provided
@@ -947,12 +947,12 @@ This module supports at least version **0.0.11**.
 The current Neorg version is **0.0.11**.
 
 ### Imports
-- [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_basic.lua)
-- [`core.norg.concealer.preset_varied`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_varied.lua)
-- [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
-- [`core.norg.concealer.preset_safe`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_safe.lua)
-- [`core.norg.concealer.preset_brave`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_brave.lua)
-- [`core.norg.concealer.preset_dimmed`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/norg/concealer/preset_dimmed.lua)
+- [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_basic.lua)
+- [`core.norg.concealer.preset_varied`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_varied.lua)
+- [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
+- [`core.norg.concealer.preset_safe`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_safe.lua)
+- [`core.norg.concealer.preset_brave`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_brave.lua)
+- [`core.norg.concealer.preset_dimmed`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_dimmed.lua)
 
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.

@@ -23,21 +23,21 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `get`
+- `modify`
+- `sort_by`
 - `diff_with_today`
+- `date_converter`
+- `delete`
+- `insert`
+- `update`
+- `get`
 - `get_at_cursor`
 - `get_end_project`
-- `add_metadata`
-- `modify`
-- `insert`
 - `starting_after_today`
-- `update`
-- `delete`
-- `sort_by`
+- `get_end_document_content`
 - `create`
 - `get_tag`
-- `get_end_document_content`
-- `date_converter`
+- `add_metadata`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -59,10 +59,10 @@ This module supports at least version **0.0.8**.
 The current Neorg version is **0.0.11**.
 
 ### Imports
-- [`core.gtd.queries.helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/helpers.lua)
-- [`core.gtd.queries.retrievers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/retrievers.lua)
-- [`core.gtd.queries.creators`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/creators.lua)
-- [`core.gtd.queries.modifiers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/queries/modifiers.lua)
+- [`core.gtd.queries.helpers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/queries/helpers.lua)
+- [`core.gtd.queries.retrievers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/queries/retrievers.lua)
+- [`core.gtd.queries.creators`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/queries/creators.lua)
+- [`core.gtd.queries.modifiers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/queries/modifiers.lua)
 
 ### Requires
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.

@@ -23,22 +23,22 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_weekly_summary`
-- `display_projects`
-- `edit_task`
-- `percent`
-- `get_callback`
 - `display_unclarified`
-- `show_capture_popup`
 - `display_waiting_for`
-- `percent_string`
 - `display_messages`
-- `get_data_for_views`
-- `display_contexts`
 - `display_someday`
-- `show_views_popup`
-- `edit_task_at_cursor`
+- `display_contexts`
 - `display_today_tasks`
+- `show_views_popup`
+- `edit_task`
+- `show_capture_popup`
+- `percent_string`
+- `get_data_for_views`
+- `display_projects`
+- `percent`
+- `display_weekly_summary`
+- `edit_task_at_cursor`
+- `get_callback`
 
 ### Examples
 None Provided
@@ -49,11 +49,11 @@ This module supports at least version **0.0.11**.
 The current Neorg version is **0.0.11**.
 
 ### Imports
-- [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/displayers.lua)
-- [`core.gtd.ui.helpers`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/helpers.lua)
-- [`core.gtd.ui.views_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/views_popup.lua)
-- [`core.gtd.ui.edit_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/edit_popup.lua)
-- [`core.gtd.ui.capture_popup`](https://github.com/nvim-neorg/neorg/tree/unstable/lua/neorg/modules/core/gtd/ui/capture_popup.lua)
+- [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/displayers.lua)
+- [`core.gtd.ui.helpers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/helpers.lua)
+- [`core.gtd.ui.views_popup`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/views_popup.lua)
+- [`core.gtd.ui.edit_popup`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/edit_popup.lua)
+- [`core.gtd.ui.capture_popup`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/capture_popup.lua)
 
 ### Requires
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
