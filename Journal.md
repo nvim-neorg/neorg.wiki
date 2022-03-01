@@ -38,7 +38,7 @@ nil
 the name for the folder in which the journal files are put
 
 ```lua
-"/journal/"
+"journal"
 ```
 - `strategy`
 
