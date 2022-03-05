@@ -48,7 +48,6 @@ This module does not import any other files.
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
-- [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.scanner`](https://github.com/nvim-neorg/neorg/wiki/Scanner-Module) - This module is an implementation of a scanner that can be used anywhere TS can't be used.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 

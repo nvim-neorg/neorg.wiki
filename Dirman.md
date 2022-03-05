@@ -75,24 +75,23 @@ vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `add_workspace`
-- `get_file_bufnr`
 - `get_norg_files`
-- `get_workspace_match`
-- `update_cwd`
-- `open_workspace`
-- `create_file`
 - `set_last_workspace`
+- `sync`
 - `get_workspaces`
 - `get_workspace_names`
-- `get_current_workspace`
-- `expand_path`
-- `set_workspace`
-- `get_workspace`
-- `file_exists`
 - `touch_file`
+- `update_cwd`
+- `add_workspace`
+- `get_workspace_match`
+- `get_current_workspace`
 - `open_file`
+- `get_workspace`
+- `set_workspace`
+- `open_workspace`
+- `create_file`
+- `file_exists`
+- `get_file_bufnr`
 
 ### Examples
 None Provided
@@ -112,9 +111,7 @@ This module does not import any other files.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 
 ### Required by
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
-- [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.
 - [`core.gtd.helpers`](https://github.com/nvim-neorg/neorg/wiki/GTD-helpers) - Nice helpers for GTD modules.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
