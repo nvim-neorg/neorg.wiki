@@ -23,16 +23,16 @@ This segment will detail all of the functions `core.ui` exposes. All of these fu
 
 - `begin_selection`
 - `create_split`
-- `delete_window`
-- `apply_buffer_options`
 - `create_prompt`
-- `create_display`
-- `get_window_size`
-- `test_display`
-- `apply_custom_options`
-- `create_norg_buffer`
 - `create_vsplit`
+- `create_norg_buffer`
+- `create_display`
 - `invoke_key_in_selection`
+- `apply_buffer_options`
+- `delete_window`
+- `apply_custom_options`
+- `test_display`
+- `get_window_size`
 
 ### Examples
 None Provided
