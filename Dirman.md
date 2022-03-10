@@ -63,34 +63,34 @@ The name for the index file
 ```lua
 "index.norg"
 ```
-- `last_workspace`
+- `default_workspace`
 
-The location where to look for the last workspace
+The default workspace to load into when running `:NeorgStart`
 
 ```lua
-vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
+nil
 ```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_file_bufnr`
-- `get_norg_files`
-- `add_workspace`
 - `get_workspace_match`
-- `create_file`
-- `update_cwd`
+- `touch_file`
 - `sync`
-- `set_last_workspace`
 - `open_workspace`
 - `open_file`
-- `set_workspace`
-- `get_current_workspace`
-- `touch_file`
+- `set_last_workspace`
+- `update_cwd`
 - `get_workspace`
+- `set_workspace`
 - `get_workspaces`
-- `get_workspace_names`
+- `get_current_workspace`
 - `file_exists`
+- `get_file_bufnr`
+- `get_norg_files`
+- `create_file`
+- `get_workspace_names`
+- `add_workspace`
 
 ### Examples
 None Provided

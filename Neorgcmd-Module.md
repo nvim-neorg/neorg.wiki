@@ -28,10 +28,10 @@ No public configuration
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
 - `function_callback`
-- `add_commands_from_file`
 - `add_commands`
 - `sync`
 - `add_commands_from_table`
+- `add_commands_from_file`
 - `set_completion_callback`
 
 ### Examples
