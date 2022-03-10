@@ -25,8 +25,8 @@ This segment will detail all of the functions `core.gtd.helpers` exposes. All of
 
 - `get_gtd_files`
 - `get_gtd_excluded_files`
-- `is_processed`
 - `state_to_text`
+- `is_processed`
 
 ### Examples
 None Provided
