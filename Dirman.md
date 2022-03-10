@@ -19,7 +19,6 @@ require('neorg').setup {
                 },
                 autochdir = true, -- Automatically change the directory to the current workspace's root every time
                 index = "index.norg", -- The name of the main (root) .norg file
-                last_workspace = vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt" -- The location to write and read the workspace cache file
             }
         }
     }
@@ -75,23 +74,23 @@ vim.fn.stdpath("cache") .. "/neorg_last_workspace.txt"
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `sync`
 - `open_workspace`
-- `set_last_workspace`
+- `open_file`
 - `get_workspaces`
-- `get_workspace_names`
+- `create_file`
 - `file_exists`
 - `get_file_bufnr`
 - `get_norg_files`
 - `add_workspace`
-- `get_current_workspace`
-- `get_workspace`
-- `touch_file`
-- `update_cwd`
 - `get_workspace_match`
+- `get_current_workspace`
+- `touch_file`
+- `get_workspace`
+- `update_cwd`
 - `set_workspace`
-- `open_file`
-- `create_file`
+- `set_last_workspace`
+- `get_workspace_names`
+- `sync`
 
 ### Examples
 None Provided
@@ -109,6 +108,7 @@ This module does not import any other files.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
+- [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
 
 ### Required by
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
