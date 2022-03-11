@@ -23,8 +23,8 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.gtd.helpers` exposes. All of these functions reside in the `public` table.
 
-- `state_to_text`
 - `get_gtd_excluded_files`
+- `state_to_text`
 - `get_gtd_files`
 - `is_processed`
 
