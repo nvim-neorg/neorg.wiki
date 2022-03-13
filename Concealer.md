@@ -932,11 +932,11 @@ This segment will detail all of the functions `core.norg.concealer` exposes. All
 
 - `trigger_highlight_regex_code_block`
 - `trigger_icons`
+- `foldtext`
 - `toggle_markup`
 - `get_old_extmarks`
-- `_set_extmark`
 - `trigger_code_block_highlights`
-- `foldtext`
+- `_set_extmark`
 
 ### Examples
 None Provided
