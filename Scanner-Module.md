@@ -21,6 +21,7 @@ No configuration provided
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
+- `skip`
 - `mark_end`
 - `halt`
 - `current`
@@ -30,7 +31,6 @@ This segment will detail all of the functions `core.scanner` exposes. All of the
 - `lookbehind`
 - `backtrack`
 - `advance`
-- `skip`
 
 ### Examples
 None Provided
