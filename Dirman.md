@@ -67,30 +67,41 @@ The name for the index file
 
 The default workspace to load into when running `:NeorgStart`
 
+This is only used whenever Neorg does not remember your previous
+
+workspace
+
 ```lua
 nil
+```
+- `open_last_workspace`
+
+Whether to open the last workspace when running `:NeorgStart`
+
+```lua
+true
 ```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_current_workspace`
 - `open_workspace`
+- `get_workspace`
+- `sync`
 - `open_file`
-- `set_last_workspace`
 - `get_workspaces`
 - `get_workspace_names`
+- `get_current_workspace`
+- `set_workspace`
 - `file_exists`
 - `get_file_bufnr`
 - `get_norg_files`
 - `add_workspace`
-- `get_workspace`
 - `get_workspace_match`
-- `touch_file`
-- `sync`
-- `update_cwd`
-- `set_workspace`
+- `set_last_workspace`
 - `create_file`
+- `touch_file`
+- `update_cwd`
 
 ### Examples
 None Provided
