@@ -78,8 +78,8 @@ end,
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
 - `inject_metadata`
-- `construct_metadata`
 - `is_metadata_present`
+- `construct_metadata`
 
 ### Examples
 None Provided
