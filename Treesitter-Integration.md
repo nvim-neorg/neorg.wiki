@@ -22,24 +22,24 @@ A module designed to integrate TreeSitter into Neorg.
   Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.treesitter` to your liking.
 
 ### Configuration
-No configuration provided
+No public configuration
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_node_range`
-- `get_first_node`
-- `get_tag_info`
-- `tree_map_rec`
-- `get_document_root`
-- `get_node_text`
-- `goto_next_heading`
-- `parse_tag`
-- `get_first_node_recursive`
-- `find_parent`
 - `goto_previous_heading`
-- `tree_map`
+- `get_document_root`
+- `parse_tag`
+- `get_first_node`
+- `find_parent`
 - `get_ts_utils`
+- `tree_map`
+- `get_node_text`
+- `tree_map_rec`
+- `get_first_node_recursive`
+- `goto_next_heading`
+- `get_tag_info`
+- `get_node_range`
 - `get_all_nodes`
 
 ### Examples
@@ -57,6 +57,7 @@ This module does not import any other files.
 - [`core.highlights`](https://github.com/nvim-neorg/neorg/wiki/Core-Highlights) - Manages your highlight groups with this module.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
 ### Required by
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.

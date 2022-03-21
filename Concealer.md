@@ -712,16 +712,14 @@ end,
 ```
 - `markup_preset`
 
-Markup presets to use (currents: `safe`, `brave`, `dimmed`)
+Markup presets to use (currents: `conceal`, `dimmed`)
 
-`safe` will use whitespaces to conceal markup
-
-`brave` will use the word joiner unicode
+`conceal` will conceal all markup items
 
 `dimmed` will dim markup icons instead of concealing them
 
 ```lua
-"dimmed"
+"conceal"
 ```
 - `markup`
 
@@ -731,6 +729,7 @@ Markup related config
 {
 enabled = true,
 icon = " ",
+conceal = "",
 
 bold = {
 enabled = true,
@@ -930,13 +929,13 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
+- `toggle_markup`
+- `trigger_highlight_regex_code_block`
+- `trigger_icons`
 - `_set_extmark`
 - `get_old_extmarks`
-- `foldtext`
-- `trigger_icons`
 - `trigger_code_block_highlights`
-- `trigger_highlight_regex_code_block`
-- `toggle_markup`
+- `foldtext`
 
 ### Examples
 None Provided
@@ -950,8 +949,7 @@ The current Neorg version is **0.0.11**.
 - [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_basic.lua)
 - [`core.norg.concealer.preset_varied`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_varied.lua)
 - [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
-- [`core.norg.concealer.preset_safe`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_safe.lua)
-- [`core.norg.concealer.preset_brave`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_brave.lua)
+- [`core.norg.concealer.preset_conceal`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_conceal.lua)
 - [`core.norg.concealer.preset_dimmed`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_dimmed.lua)
 
 ### Requires
