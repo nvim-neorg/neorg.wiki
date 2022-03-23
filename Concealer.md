@@ -708,212 +708,18 @@ self.highlight,
 end,
 },
 },
-},
-```
-- `markup_preset`
 
-Markup presets to use (currents: `conceal`, `dimmed`)
-
-`conceal` will conceal all markup items
-
-`dimmed` will dim markup icons instead of concealing them
-
-```lua
-"conceal"
-```
-- `markup`
-
-Markup related config
-
-```lua
-{
+markup = {
 enabled = true,
-icon = " ",
-conceal = "",
-
-bold = {
-enabled = true,
-highlight = "NeorgMarkupBold",
-query = '(bold (["_open" "_close"]) @icon)',
-},
-
-italic = {
-enabled = true,
-highlight = "NeorgMarkupItalic",
-query = '(italic (["_open" "_close"]) @icon)',
-},
-
-underline = {
-enabled = true,
-highlight = "NeorgMarkupUnderline",
-query = '(underline (["_open" "_close"]) @icon)',
-},
-
-strikethrough = {
-enabled = true,
-highlight = "NeorgMarkupStrikethrough",
-query = '(strikethrough (["_open" "_close"]) @icon)',
-},
-
-subscript = {
-enabled = true,
-highlight = "NeorgMarkupSubscript",
-query = '(subscript (["_open" "_close"]) @icon)',
-},
-
-superscript = {
-enabled = true,
-highlight = "NeorgMarkupSuperscript",
-query = '(superscript (["_open" "_close"]) @icon)',
-},
-
-verbatim = {
-enabled = true,
-highlight = "NeorgMarkupVerbatim",
-query = '(verbatim (["_open" "_close"]) @icon)',
-},
-
-comment = {
-enabled = true,
-highlight = "NeorgMarkupInlineComment",
-query = '(inline_comment (["_open" "_close"]) @icon)',
-},
-
-math = {
-enabled = true,
-highlight = "NeorgMarkupMath",
-query = '(inline_math (["_open" "_close"]) @icon)',
-},
-
-variable = {
-enabled = true,
-highlight = "NeorgMarkupVariable",
-query = '(variable (["_open" "_close"]) @icon)',
-},
 
 spoiler = {
 enabled = true,
-icon = "●",
--- NOTE: as you can see, you can still overwrite the parent-icon
--- inherited from above.
+icon = "•",
 highlight = "NeorgMarkupSpoiler",
-query = "(spoiler) @icon",
+query = '(spoiler ("_open") _ @icon ("_close"))',
 render = function(self, text)
-return {
-{ string.rep(self.icon, #text), self.highlight },
-}
+return { { string.rep(self.icon, text:len()), self.highlight } }
 end,
-},
-
-link_modifier = {
-enabled = true,
-highlight = "NeorgLinkModifier",
-query = "(link_modifier) @icon",
-},
-
-trailing_modifier = {
-enabled = true,
-highlight = "NeorgTrailingModifier",
-query = '("_trailing_modifier") @icon',
-},
-
-url = {
-enabled = true,
-
-link = {
-enabled = true,
-
-unnamed = {
-enabled = true,
-highlight = "NeorgLinkLocationDelimiter",
-query = [[
-(link
-(link_location
-(["_begin" "_end"]) @icon
-)
-.
-)
-]],
-},
-
-named = {
-enabled = true,
-
-location = {
-enabled = true,
-highlight = "NeorgLinkLocationDelimiter",
-query = [[
-(link
-(link_location) @icon
-(link_description)
-)
-]],
-render = function(self, text)
-return {
-{ string.rep(self.icon, #text), self.highlight },
-}
-end,
-},
-
-text = {
-enabled = true,
-highlight = "NeorgLinkTextDelimiter",
-query = [[
-(link
-(link_description (["_begin" "_end"]) @icon)
-)
-]],
-},
-},
-},
-
-anchor = {
-enabled = true,
-
-declaration = {
-enabled = true,
-highlight = "NeorgAnchorDeclarationDelimiter",
-query = [[
-(anchor_declaration
-(link_description
-(["_begin" "_end"]) @icon
-)
-)
-]],
-},
-
-definition = {
-enabled = true,
-
-description = {
-enabled = true,
-highlight = "NeorgAnchorDeclarationDelimiter",
-query = [[(
-(link_description
-(["_begin" "_end"]) @icon
-) @_description
-(#has-parent? @_description "anchor_definition")
-)]],
--- NOTE: right now this is a duplicate of the above but
--- we could envision concealing these two scenarios
--- differently.
-},
-
-location = {
-enabled = true,
-highlight = "NeorgAnchorDefinitionDelimiter",
-query = [[
-(anchor_definition
-(link_location) @icon
-)
-]],
-render = function(self, text)
-return {
-{ string.rep(self.icon, #text), self.highlight },
-}
-end,
-},
-},
 },
 },
 },
@@ -930,11 +736,10 @@ true
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `_set_extmark`
+- `trigger_code_block_highlights`
+- `trigger_icons`
 - `foldtext`
 - `trigger_highlight_regex_code_block`
-- `trigger_icons`
-- `trigger_code_block_highlights`
-- `toggle_markup`
 - `get_old_extmarks`
 
 ### Examples
@@ -949,12 +754,9 @@ The current Neorg version is **0.0.11**.
 - [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_basic.lua)
 - [`core.norg.concealer.preset_varied`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_varied.lua)
 - [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
-- [`core.norg.concealer.preset_conceal`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_conceal.lua)
-- [`core.norg.concealer.preset_dimmed`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_dimmed.lua)
 
 ### Requires
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
