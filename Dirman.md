@@ -85,23 +85,23 @@ true
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `open_workspace`
-- `open_file`
-- `set_last_workspace`
-- `sync`
 - `get_workspaces`
 - `get_workspace_names`
+- `touch_file`
+- `add_workspace`
+- `set_workspace`
+- `sync`
+- `update_cwd`
+- `create_file`
+- `get_current_workspace`
+- `get_workspace`
+- `open_file`
 - `file_exists`
+- `open_workspace`
 - `get_file_bufnr`
 - `get_norg_files`
-- `add_workspace`
 - `get_workspace_match`
-- `get_current_workspace`
-- `touch_file`
-- `update_cwd`
-- `set_workspace`
-- `create_file`
-- `get_workspace`
+- `set_last_workspace`
 
 ### Examples
 None Provided
