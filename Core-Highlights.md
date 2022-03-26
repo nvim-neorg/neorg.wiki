@@ -495,11 +495,11 @@ percentage = 40,
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
 - `dim_color`
-- `get_attribute`
-- `add_highlights`
 - `trigger_highlights`
-- `clear_highlights`
+- `add_highlights`
 - `add_dim`
+- `clear_highlights`
+- `get_attribute`
 
 ### Examples
 None Provided
@@ -516,4 +516,4 @@ This module does not import any other files.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+This module isn't required by any other module.
