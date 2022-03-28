@@ -50,8 +50,8 @@ This segment will detail all of the functions `core.mode` exposes. All of these 
 
 - `get_modes`
 - `add_mode`
-- `set_mode`
 - `get_mode`
+- `set_mode`
 - `get_previous_mode`
 
 ### Examples
