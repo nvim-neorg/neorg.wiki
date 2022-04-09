@@ -32,9 +32,9 @@ Zen mode plugin to use. Currenly suppported:
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
 - `close`
-- `previous_page`
 - `present`
 - `next_page`
+- `previous_page`
 
 ### Examples
 None Provided
