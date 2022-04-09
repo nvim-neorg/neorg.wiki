@@ -454,6 +454,11 @@ Key = "+TSField",
 Value = "+TSString",
 Carryover = "+TSRepeat",
 Title = "+TSTitle",
+Description = "+TSLabel",
+Authors = "+TSAnnotation",
+Categories = "+TSKeyword",
+Created = "+TSFloat",
+Version = "+TSFloat",
 
 Object = {
 Bracket = "+TSPunctBracket",
@@ -494,12 +499,12 @@ percentage = 40,
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `add_dim`
-- `clear_highlights`
 - `dim_color`
 - `get_attribute`
 - `trigger_highlights`
 - `add_highlights`
+- `add_dim`
+- `clear_highlights`
 
 ### Examples
 None Provided
