@@ -16,21 +16,21 @@ This module is an implementation of a scanner that can be used anywhere TS can't
   Consult the [configuration](#Configuration) section to see how you can configure `core.scanner` to your liking.
 
 ### Configuration
-No configuration provided
+This module exposes no customization options.
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `lookbehind`
-- `backtrack`
 - `end_session`
+- `lookahead`
+- `lookbehind`
+- `current`
 - `advance`
 - `skip`
 - `mark_end`
+- `backtrack`
 - `halt`
 - `initialize_new`
-- `current`
-- `lookahead`
 
 ### Examples
 None Provided

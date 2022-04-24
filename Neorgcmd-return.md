@@ -17,7 +17,7 @@ Command module for core.neorgcmd designed to return to the last location the use
   Consult the [configuration](#Configuration) section to see how you can configure `core.neorgcmd.commands.return` to your liking.
 
 ### Configuration
-No configuration provided
+This module exposes no customization options.
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.neorgcmd.commands.return` exposes. All of these functions reside in the `public` table.

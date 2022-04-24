@@ -16,26 +16,34 @@ A set of public functions to help developers create and manage UI (selection pop
   Consult the [configuration](#Configuration) section to see how you can configure `core.ui` to your liking.
 
 ### Configuration
-No configuration provided
+This module exposes no customization options.
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `create_prompt`
-- `create_vsplit`
-- `delete_window`
-- `create_display`
-- `apply_buffer_options`
-- `get_window_size`
-- `create_split`
-- `apply_custom_options`
 - `invoke_key_in_selection`
-- `test_display`
-- `create_norg_buffer`
 - `begin_selection`
+- `delete_window`
+- `apply_buffer_options`
+- `create_display`
+- `create_split`
+- `create_norg_buffer`
+- `get_window_size`
+- `create_prompt`
+- `apply_custom_options`
+- `create_vsplit`
 
 ### Examples
-None Provided
+#### Create a selection popup
+```lua
+-- Creates the buffer
+```
+
+#### title
+```lua
+return self:text(text, "TSTitle")
+```
+
 
 ## Extra Info
 ### Version
@@ -55,4 +63,5 @@ This module does not require any other modules to operate.
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
+- [`core.neorgcmd.commands.module.list`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List) - List loaded modules.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.

@@ -16,14 +16,13 @@ A Neorg module for moving around different elements up and down.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.manoeuvre` to your liking.
 
 ### Configuration
-No public configuration
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
+- `move_item_up`
 - `move_item_down`
 - `get_element_from_cursor`
-- `move_item_up`
 
 ### Examples
 None Provided

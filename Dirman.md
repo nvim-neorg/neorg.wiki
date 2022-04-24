@@ -40,68 +40,59 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.dirman` to your liking.
 
 ### Configuration
-- `workspaces`
+`workspaces`
+: The list of active workspaces
 
-The list of active workspaces
+  Default Value:
+  ```lua
+  {
+      default = vim.fn.getcwd(),
+  }
+  ```
 
-```lua
-{
-default = vim.fn.getcwd(),
-},
-```
-- `autochdir`
+`autochdir`
+: Automatically change the directory to the root of the workspace every time
 
-Automatically change the directory to the root of the workspace every time
+  Default value: `false`
 
-```lua
-false
-```
-- `index`
+`index`
+: The name for the index file
 
-The name for the index file
+  Default value: `"index.norg"`
 
-```lua
-"index.norg"
-```
-- `default_workspace`
+`default_workspace`
+: The default workspace to load into when running `:NeorgStart`
+  This is only used whenever Neorg does not remember your previous
+  workspace
 
-The default workspace to load into when running `:NeorgStart`
+  Default value: `nil`
 
-This is only used whenever Neorg does not remember your previous
+`open_last_workspace`
+: Whether to open the last workspace when running `:NeorgStart`
 
-workspace
+  Default value: `true`
 
-```lua
-nil
-```
-- `open_last_workspace`
-
-Whether to open the last workspace when running `:NeorgStart`
-
-```lua
-true
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_workspace_names`
-- `file_exists`
 - `get_file_bufnr`
 - `get_norg_files`
 - `add_workspace`
-- `set_workspace`
 - `get_workspace_match`
 - `touch_file`
 - `update_cwd`
-- `sync`
 - `open_workspace`
-- `get_current_workspace`
-- `open_file`
 - `set_last_workspace`
-- `create_file`
-- `get_workspace`
+- `sync`
+- `open_file`
 - `get_workspaces`
+- `get_workspace_names`
+- `get_current_workspace`
+- `set_workspace`
+- `get_workspace`
+- `create_file`
+- `file_exists`
 
 ### Examples
 None Provided

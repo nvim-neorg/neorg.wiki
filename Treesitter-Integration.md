@@ -22,26 +22,54 @@ A module designed to integrate TreeSitter into Neorg.
   Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.treesitter` to your liking.
 
 ### Configuration
-No public configuration
+`configure_parsers`
+: If true will auto-configure the parsers to use the recommended setup.
+  Sometimes `nvim-treesitter`'s repositories lag behind and this is the only good fix.
+
+  Default value: `true`
+
+`install_parsers`
+: If true will automatically install parsers if they are not present.
+
+  Default value: `true`
+
+`parser_configs`
+: Configurations for each parser as expected by `nvim-treesitter`.
+  If you want to tweak your parser configs you can do so here.
+
+  Default Value:
+  ```lua
+  {
+      norg = {
+          url = "https://github.com/nvim-neorg/tree-sitter-norg",
+          files = { "src/parser.c", "src/scanner.cc" },
+          branch = "main",
+      },
+      norg_meta = {
+          url = "https://github.com/nvim-neorg/tree-sitter-norg-meta",
+          files = { "src/parser.c" },
+          branch = "main",
+      },
+  }
+  ```
+
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_all_nodes`
-- `get_node_text`
-- `get_tag_info`
-- `get_ts_utils`
-- `get_document_root`
-- `goto_next_heading`
-- `parse_tag`
-- `tree_map_rec`
-- `tree_map`
-- `goto_previous_heading`
-- `get_first_node_recursive`
 - `get_node_range`
-- `find_parent`
+- `get_node_text`
+- `parse_tag`
+- `goto_next_heading`
+- `get_first_node_recursive`
+- `get_document_root`
+- `goto_previous_heading`
+- `get_all_nodes`
 - `get_first_node`
-- `get_first_named_node_on_line`
+- `get_ts_utils`
+- `find_parent`
+- `get_first_node_on_line`
+- `get_tag_info`
 
 ### Examples
 None Provided
@@ -63,13 +91,14 @@ This module does not import any other files.
 ### Required by
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
 - [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer) - Enhances the basic Neorg experience by using icons instead of text.
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports) - Module for supporting the user while editing.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
+- [`core.export`](https://github.com/nvim-neorg/neorg/wiki/Exporting-Files) - Exports Neorg documents into any other supported filetype.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
+- [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax) - Handles interaction for syntax files for code blocks.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

@@ -18,8 +18,7 @@
 <summary>Inbuilt modules:</summary>
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands)
-- `core.export`
-- `core.export.markdown`
+- [`core.export`](https://github.com/nvim-neorg/neorg/wiki/Exporting-Files)
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration)
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
@@ -28,8 +27,8 @@
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion)
 - [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer)
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman)
-- [`core.norg.esupports`](https://github.com/nvim-neorg/neorg/wiki/Editing-Supports)
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop)
+- `core.norg.esupports.indent`
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen)
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
@@ -37,4 +36,5 @@
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc)
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items)
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter)
+- [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
 </details>

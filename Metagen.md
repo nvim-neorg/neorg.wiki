@@ -22,64 +22,53 @@ A Neorg module for generating document metadata automatically.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports.metagen` to your liking.
 
 ### Configuration
-- `type`
+`type`
+: One of "none" or "auto"
 
-One of "none" or "auto"
+  Default value: `"none"`
 
-```lua
-"none"
-```
-- `tab`
+`tab`
+: How to generate a tabulation inside the `@document.meta` tag
 
-How to generate a tabulation inside the `@document.meta` tag
+  Default value: `function()         if not vim.opt_local.expandtab then             return "	"         else             return string.rep(" ", vim.opt_local.tabstop:get())         end     end`
 
-```lua
-function()
-        if not vim.opt_local.expandtab then
-            return "	"
-        else
-            return string.rep(" ", vim.opt_local.tabstop:get())
-        end
-    end,
-```
-- `delimiter`
+`delimiter`
+: Custom delimiter between tag and value
 
-Custom delimiter between tag and value
+  Default value: `": "`
 
-```lua
-": "
-```
-- `template`
+`template`
+: Custom template to use for generating content inside `@document.meta` tag
 
-Custom template to use for generating content inside `@document.meta` tag
+  Default Value:
+  ```lua
+  {
+      {
+          "title",
+          function()
+              return vim.fn.expand("%:p:t:r")
+          end,
+      },
+      { "description", "" },
+      { "authors", require("neorg.external.helpers").get_username },
+      { "categories", "" },
+      {
+          "created",
+          function()
+              return os.date("%Y-%m-%d")
+          end,
+      },
+      { "version", require("neorg.config").version },
+  }
+  ```
 
-```lua
-{
-{
-"title",
-function()
-return vim.fn.expand("%:p:t:r")
-end,
-},
-{ "description", "" },
-{ "authors", require("neorg.external.helpers").get_username },
-{ "categories", "" },
-{
-"created",
-function()
-return os.date("%Y-%m-%d")
-end,
-},
-{ "version", require("neorg.config").version },
-},
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `is_metadata_present`
 - `construct_metadata`
 - `inject_metadata`
-- `is_metadata_present`
 
 ### Examples
 None Provided

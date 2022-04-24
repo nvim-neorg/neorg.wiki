@@ -26,33 +26,24 @@ The date should have to format yyyy-mm-dd.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.journal` to your liking.
 
 ### Configuration
-- `workspace`
+`workspace`
+: which workspace to use for the journal files, default is the current
 
-which workspace to use for the journal files, default is the current
+  Default value: `nil`
 
-```lua
-nil
-```
-- `journal_folder`
+`journal_folder`
+: the name for the folder in which the journal files are put
 
-the name for the folder in which the journal files are put
+  Default value: `"journal"`
 
-```lua
-"journal"
-```
-- `strategy`
+`strategy`
+: The strategy to use to create directories
+  can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
+  a lua string with the format given to `os.date()` or a lua function
+  that returns a lua string with the same format.
 
-The strategy to use to create directories
+  Default value: `"nested"`
 
-can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
-
-a lua string with the format given to `os.date()` or a lua function
-
-that returns a lua string with the same format.
-
-```lua
-"nested"
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.journal` exposes. All of these functions reside in the `public` table.

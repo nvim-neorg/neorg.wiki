@@ -32,64 +32,62 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
 
 ### Configuration
-- `workspace`
+`workspace`
+: *Required*: Workspace name to use for gtd related lists
 
-*Required*: Workspace name to use for gtd related lists
+  Default value: `nil`
 
-```lua
-nil
-```
-- `exclude`
+`exclude`
+: You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
 
-You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
+  Default Value:
+  ```lua
+  {}
+  ```
 
-```lua
-{}
-```
-- `default_lists`
+`default_lists`
+: Default lists used for GTD
 
-Default lists used for GTD
+  Default Value:
+  ```lua
+  {
+      inbox = "inbox.norg",
+  }
+  ```
 
-```lua
-{
-inbox = "inbox.norg",
-},
-```
-- `syntax`
+`syntax`
+: The syntax to use for gtd.
 
-The syntax to use for gtd.
+  Default Value:
+  ```lua
+  {
+      context = "#contexts",
+      start = "#time.start",
+      due = "#time.due",
+      waiting = "#waiting.for",
+  }
+  ```
 
-```lua
-{
-context = "#contexts",
-start = "#time.start",
-due = "#time.due",
-waiting = "#waiting.for",
-},
-```
-- `displayers`
+`displayers`
+: User configurations for GTD views
 
-User configurations for GTD views
+  Default Value:
+  ```lua
+  {
+      projects = {
+          show_completed_projects = true,
+          show_projects_without_tasks = true,
+      },
+  }
+  ```
 
-```lua
-{
-projects = {
-show_completed_projects = true,
-show_projects_without_tasks = true,
-},
-},
-```
-- `custom_tag_completion`
+`custom_tag_completion`
+: Generates custom completion for tags: #contexts,#waiting.for
+  Generates it only once, when booting Neorg.
+  It gets all tasks and projects, and retrieve all user-created tag values
 
-Generates custom completion for tags: #contexts,#waiting.for
+  Default value: `false`
 
-Generates it only once, when booting Neorg.
-
-It gets all tasks and projects, and retrieve all user-created tag values
-
-```lua
-false
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.base` exposes. All of these functions reside in the `public` table.

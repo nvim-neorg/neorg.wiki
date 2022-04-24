@@ -17,7 +17,7 @@ After loading the module run `:Neorg module load <module_path>` to dynamically l
   Consult the [configuration](#Configuration) section to see how you can configure `core.neorgcmd.commands.module.load` to your liking.
 
 ### Configuration
-No configuration provided
+This module exposes no customization options.
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.neorgcmd.commands.module.load` exposes. All of these functions reside in the `public` table.

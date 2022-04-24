@@ -22,22 +22,20 @@ Deals with storing persistent data across Neorg sessions.
   Consult the [configuration](#Configuration) section to see how you can configure `core.storage` to your liking.
 
 ### Configuration
-- `path`
+`path`
+: Full path to store data (saved in mpack data format)
 
-Full path to store data (saved in mpack data format)
+  Default value: `vim.fn.stdpath("data") .. "/neorg.mpack"`
 
-```lua
-vim.fn.stdpath("data") .. "/neorg.mpack"
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `remove`
-- `store`
-- `sync`
 - `retrieve`
+- `sync`
+- `remove`
 - `flush`
+- `store`
 
 ### Examples
 None Provided
@@ -54,4 +52,5 @@ This module does not import any other files.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
+- [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.

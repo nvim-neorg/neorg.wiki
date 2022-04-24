@@ -22,32 +22,27 @@ In order to use this feature, just add a `= TOC` at some place, and call:
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.qol.toc` to your liking.
 
 ### Configuration
-- `close_split_on_jump`
+`close_split_on_jump`
+: If you use `default_toc_mode = "split"`, you can decide if you want the toc to persist until you close it.
+  Else, it'll close automatically when following a link
 
-If you use `default_toc_mode = "split"`, you can decide if you want the toc to persist until you close it.
+  Default value: `false`
 
-Else, it'll close automatically when following a link
+`toc_split_placement`
+: Where to place the TOC (`"left"`/`"right"`)
 
-```lua
-false
-```
-- `toc_split_placement`
+  Default value: `"left"`
 
-Where to place the TOC (`"left"`/`"right"`)
-
-```lua
-"left"
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
 - `find_toc`
-- `display_toc`
-- `follow_link_toc`
+- `toqflist`
 - `close`
 - `generate_toc`
-- `toqflist`
+- `display_toc`
+- `follow_link_toc`
 
 ### Examples
 None Provided

@@ -31,25 +31,26 @@ Some available keybinds
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.qol.todo_items` to your liking.
 
 ### Configuration
-- `order`
+`order`
+: The order of cycling between todo items
 
-The order of cycling between todo items
+  Default Value:
+  ```lua
+  {
+      { "undone", " " },
+      { "done", "x" },
+      { "pending", "-" },
+  }
+  ```
 
-```lua
-{
-{ "undone", " " },
-{ "done", "x" },
-{ "pending", "-" },
-},
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_list_item_from_cursor`
-- `make_all`
 - `update_parent`
 - `get_todo_item_type`
+- `make_all`
+- `get_list_item_from_cursor`
 
 ### Examples
 None Provided

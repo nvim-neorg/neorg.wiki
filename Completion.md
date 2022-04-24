@@ -16,13 +16,11 @@ A wrapper to interface with several different completion engines.
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.completion` to your liking.
 
 ### Configuration
-- `engine`
+`engine`
+: We currently only support compe
 
-We currently only support compe
+  Default value: `nil`
 
-```lua
-nil
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.completion` exposes. All of these functions reside in the `public` table.

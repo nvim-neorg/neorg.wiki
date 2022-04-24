@@ -30,29 +30,25 @@ which can be used by the user to switch modes.
   Consult the [configuration](#Configuration) section to see how you can configure `core.mode` to your liking.
 
 ### Configuration
-- `current_mode`
+`current_mode`
+: Stores the current mode
 
-Stores the current mode
+  Default value: `"norg"`
 
-```lua
-"norg"
-```
-- `previous_mode`
+`previous_mode`
+: Stores the previous mode
 
-Stores the previous mode
+  Default value: `"norg"`
 
-```lua
-"norg"
-```
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `add_mode`
-- `get_modes`
-- `get_mode`
 - `set_mode`
 - `get_previous_mode`
+- `get_mode`
+- `get_modes`
+- `add_mode`
 
 ### Examples
 None Provided
@@ -69,4 +65,7 @@ This module does not import any other files.
 This module does not require any other modules to operate.
 
 ### Required by
-This module isn't required by any other module.
+- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
