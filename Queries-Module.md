@@ -22,12 +22,12 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
+- `query_from_tree`
 - `get_temp_buf`
+- `extract_nodes`
 - `query_nodes_from_buf`
 - `find_parent_node`
-- `extract_nodes`
 - `apply_temp_changes`
-- `query_from_tree`
 - `delete_content`
 
 ### Examples

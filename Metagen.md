@@ -30,7 +30,7 @@ A Neorg module for generating document metadata automatically.
 `tab`
 : How to generate a tabulation inside the `@document.meta` tag
 
-  Default value: `function()         if not vim.opt_local.expandtab then             return "	"         else             return string.rep(" ", vim.opt_local.tabstop:get())         end     end`
+  Default value: `function()`
 
 `delimiter`
 : Custom delimiter between tag and value
@@ -66,9 +66,9 @@ A Neorg module for generating document metadata automatically.
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `inject_metadata`
 - `is_metadata_present`
 - `construct_metadata`
-- `inject_metadata`
 
 ### Examples
 None Provided

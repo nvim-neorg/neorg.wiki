@@ -731,9 +731,9 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `get_old_extmarks`
-- `trigger_code_block_highlights`
-- `foldtext`
 - `_set_extmark`
+- `foldtext`
+- `trigger_code_block_highlights`
 - `trigger_icons`
 
 ### Examples

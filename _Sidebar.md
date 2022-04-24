@@ -28,7 +28,7 @@
 - [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer)
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman)
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop)
-- `core.norg.esupports.indent`
+- [`core.norg.esupports.indent`](https://github.com/nvim-neorg/neorg/wiki/Indent)
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen)
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
