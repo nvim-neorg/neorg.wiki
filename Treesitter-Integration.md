@@ -39,36 +39,27 @@ A module designed to integrate TreeSitter into Neorg.
 
   Default Value:
   ```lua
-  {
-      norg = {
-          url = "https://github.com/nvim-neorg/tree-sitter-norg",
-          files = { "src/parser.c", "src/scanner.cc" },
-          branch = "main",
-      },
-      norg_meta = {
-          url = "https://github.com/nvim-neorg/tree-sitter-norg-meta",
-          files = { "src/parser.c" },
-          branch = "main",
-      },
-  }
+  
   ```
 
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_tag_info`
-- `get_document_root`
+- `tree_map`
 - `find_parent`
-- `goto_next_heading`
-- `parse_tag`
-- `get_node_text`
-- `get_first_node_recursive`
+- `tree_map_rec`
 - `goto_previous_heading`
+- `get_first_node`
 - `get_all_nodes`
 - `get_ts_utils`
+- `goto_next_heading`
+- `get_tag_info`
+- `get_first_node_recursive`
 - `get_node_range`
-- `get_first_node`
+- `get_document_root`
+- `get_node_text`
+- `parse_tag`
 - `get_first_node_on_line`
 
 ### Examples

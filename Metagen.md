@@ -42,24 +42,7 @@ A Neorg module for generating document metadata automatically.
 
   Default Value:
   ```lua
-  {
-      {
-          "title",
-          function()
-              return vim.fn.expand("%:p:t:r")
-          end,
-      },
-      { "description", "" },
-      { "authors", require("neorg.external.helpers").get_username },
-      { "categories", "" },
-      {
-          "created",
-          function()
-              return os.date("%Y-%m-%d")
-          end,
-      },
-      { "version", require("neorg.config").version },
-  }
+  
   ```
 
 ## Developer Usage

@@ -42,7 +42,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
   Default Value:
   ```lua
-  {}
+  
   ```
 
 `default_lists`
@@ -50,9 +50,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
   Default Value:
   ```lua
-  {
-      inbox = "inbox.norg",
-  }
+  
   ```
 
 `syntax`
@@ -60,12 +58,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
   Default Value:
   ```lua
-  {
-      context = "#contexts",
-      start = "#time.start",
-      due = "#time.due",
-      waiting = "#waiting.for",
-  }
+  
   ```
 
 `displayers`
@@ -73,12 +66,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
   Default Value:
   ```lua
-  {
-      projects = {
-          show_completed_projects = true,
-          show_projects_without_tasks = true,
-      },
-  }
+  
   ```
 
 `custom_tag_completion`

@@ -45,9 +45,7 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 
   Default Value:
   ```lua
-  {
-      default = vim.fn.getcwd(),
-  }
+  
   ```
 
 `autochdir`
@@ -76,23 +74,23 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_workspace_match`
-- `touch_file`
+- `get_workspace_names`
+- `file_exists`
 - `create_file`
+- `get_norg_files`
+- `add_workspace`
+- `sync`
+- `touch_file`
 - `update_cwd`
 - `open_file`
-- `sync`
-- `set_last_workspace`
+- `open_workspace`
+- `get_workspace_match`
 - `set_workspace`
-- `get_workspaces`
-- `get_workspace_names`
-- `get_file_bufnr`
-- `get_norg_files`
+- `set_last_workspace`
 - `get_current_workspace`
 - `get_workspace`
-- `add_workspace`
-- `file_exists`
-- `open_workspace`
+- `get_file_bufnr`
+- `get_workspaces`
 
 ### Examples
 None Provided

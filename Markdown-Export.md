@@ -24,11 +24,11 @@ like your markdown to be exported (i.e. do you want to support certain extension
   default no extensions are loaded (the exporter is commonmark compliant).
   You can also set this value to `"all"` to enable all extensions.
   The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-items-extended`,
-  `definition-lists` and `mathematics`.
+  `definition-lists`, `mathematics` and 'metadata'.
 
   Default Value:
   ```lua
-  {}
+  
   ```
 
 `mathematics`
@@ -38,16 +38,17 @@ like your markdown to be exported (i.e. do you want to support certain extension
 
   Default Value:
   ```lua
-  {
-      inline = {
-          start = "$",
-          ["end"] = "$",
-      },
-      block = {
-          start = "$$",
-          ["end"] = "$$",
-      },
-  }
+  
+  ```
+
+`metadata`
+: Data about how to render metadata
+  There are a few ways to render metadata blocks, but this is the most
+  common.
+
+  Default Value:
+  ```lua
+  
   ```
 
 `extension`

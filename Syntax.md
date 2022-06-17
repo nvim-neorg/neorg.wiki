@@ -31,22 +31,17 @@ Handles interaction for syntax files for code blocks.
 
   Default Value:
   ```lua
-  {
-      increment = 1250,
-      timeout = 0,
-      interval = 500,
-      max_debounce = 5,
-  }
+  
   ```
 
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
-- `remove_syntax`
-- `check_code_block_type`
 - `trigger_highlight_regex_code_block`
+- `remove_syntax`
 - `sync_regex_code_blocks`
+- `check_code_block_type`
 
 ### Examples
 None Provided
