@@ -28,9 +28,9 @@ This segment will detail all of the functions `core.neorgcmd` exposes. All of th
 
 - `add_commands_from_file`
 - `add_commands_from_table`
+- `add_commands`
 - `function_callback`
 - `set_completion_callback`
-- `add_commands`
 - `sync`
 
 ### Examples
