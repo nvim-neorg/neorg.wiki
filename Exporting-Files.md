@@ -43,8 +43,8 @@ It takes 3 arguments:
 ### Public API
 This segment will detail all of the functions `core.export` exposes. All of these functions reside in the `public` table.
 
-- `get_filetype`
 - `export`
+- `get_filetype`
 - `get_converter`
 
 ### Examples
