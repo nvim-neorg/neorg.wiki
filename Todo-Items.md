@@ -44,9 +44,9 @@ Some available keybinds
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
 - `get_list_item_from_cursor`
+- `get_todo_item_type`
 - `make_all`
 - `update_parent`
-- `get_todo_item_type`
 
 ### Examples
 None Provided

@@ -30,7 +30,7 @@ A Neorg module for generating document metadata automatically.
 `tab`
 : How to generate a tabulation inside the `@document.meta` tag
 
-  Default value: `function()`
+  Default value: `""`
 
 `delimiter`
 : Custom delimiter between tag and value
