@@ -46,21 +46,21 @@ A module designed to integrate TreeSitter into Neorg.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_node_text`
-- `goto_previous_heading`
 - `get_all_nodes`
 - `get_tag_info`
-- `get_first_node_recursive`
-- `parse_tag`
+- `get_node_text`
 - `tree_map`
-- `get_ts_utils`
 - `get_first_node_on_line`
-- `goto_next_heading`
-- `get_first_node`
-- `get_node_range`
-- `get_document_root`
-- `find_parent`
 - `tree_map_rec`
+- `find_parent`
+- `get_ts_utils`
+- `get_first_node`
+- `get_document_root`
+- `get_first_node_recursive`
+- `goto_next_heading`
+- `get_document_metadata`
+- `get_node_range`
+- `goto_previous_heading`
 
 ### Examples
 None Provided
@@ -91,5 +91,6 @@ This module does not import any other files.
 - [`core.export`](https://github.com/nvim-neorg/neorg/wiki/Exporting-Files) - Exports Neorg documents into any other supported filetype.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax) - Handles interaction for syntax files for code blocks.
+- [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling) - An Advanced Code Block Exporter.
 - [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
 - [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

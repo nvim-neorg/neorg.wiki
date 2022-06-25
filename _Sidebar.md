@@ -38,4 +38,5 @@
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items)
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter)
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
+- [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
 </details>

@@ -37,12 +37,12 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
+- `toqflist`
 - `display_toc`
 - `follow_link_toc`
-- `find_toc`
-- `toqflist`
-- `close`
 - `generate_toc`
+- `close`
+- `find_toc`
 
 ### Examples
 None Provided

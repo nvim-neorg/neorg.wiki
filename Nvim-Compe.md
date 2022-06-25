@@ -26,8 +26,8 @@ This segment will detail all of the functions `core.integrations.nvim-compe` exp
 - `determine`
 - `confirm`
 - `create_source`
-- `create_abstracted_context`
 - `complete`
+- `create_abstracted_context`
 
 ### Examples
 None Provided
