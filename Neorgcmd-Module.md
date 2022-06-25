@@ -26,11 +26,11 @@ This module deals with handling everything related to the `:Neorg` command.
 ### Public API
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
-- `add_commands`
 - `add_commands_from_table`
 - `add_commands_from_file`
-- `sync`
 - `function_callback`
+- `add_commands`
+- `sync`
 - `set_completion_callback`
 
 ### Examples
