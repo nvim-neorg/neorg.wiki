@@ -47,20 +47,20 @@ A module designed to integrate TreeSitter into Neorg.
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
 - `get_ts_utils`
-- `get_tag_info`
-- `goto_previous_heading`
-- `get_all_nodes`
-- `get_first_node_on_line`
-- `find_parent`
 - `tree_map`
-- `get_node_text`
 - `tree_map_rec`
-- `get_document_root`
 - `get_node_range`
+- `get_first_node_recursive`
+- `get_all_nodes`
 - `get_document_metadata`
 - `get_first_node`
+- `goto_previous_heading`
+- `get_node_text`
+- `get_document_root`
+- `get_tag_info`
+- `find_parent`
+- `get_first_node_on_line`
 - `goto_next_heading`
-- `get_first_node_recursive`
 
 ### Examples
 None Provided
