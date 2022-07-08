@@ -5,6 +5,12 @@ Deals with storing persistent data across Neorg sessions.
 
 ## Usage
 ### How to Apply
+- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
+  You can load the module with:
+  ```lua
+  ["core.defaults"] = {},
+  ```
+  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.storage"] = {
@@ -25,10 +31,10 @@ Deals with storing persistent data across Neorg sessions.
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
+- `store`
 - `retrieve`
 - `sync`
 - `remove`
-- `store`
 - `flush`
 
 ### Examples
@@ -43,7 +49,7 @@ The current Neorg version is **0.0.11**.
 This module does not import any other files.
 
 ### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.

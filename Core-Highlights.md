@@ -61,12 +61,12 @@ Manages your highlight groups with this module.
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `trigger_highlights`
+- `add_highlights`
 - `add_dim`
 - `clear_highlights`
-- `dim_color`
+- `trigger_highlights`
 - `get_attribute`
-- `add_highlights`
+- `dim_color`
 
 ### Examples
 None Provided
@@ -80,7 +80,7 @@ The current Neorg version is **0.0.11**.
 This module does not import any other files.
 
 ### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
