@@ -17,7 +17,7 @@ A wrapper to interface with several different completion engines.
 
 ### Configuration
 `engine`
-: We currently only support compe
+: We currently support: (`nvim-compe`, `nvim-cmp`)
 
   Default value: `nil`
 
