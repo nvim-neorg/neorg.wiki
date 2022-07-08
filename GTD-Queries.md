@@ -23,21 +23,21 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `sort_by`
-- `get_at_cursor`
-- `modify`
-- `starting_after_today`
-- `add_metadata`
-- `update`
-- `insert`
-- `get_end_document_content`
-- `date_converter`
-- `get`
-- `diff_with_today`
-- `get_end_project`
-- `create`
 - `delete`
+- `update`
 - `get_tag`
+- `modify`
+- `get_at_cursor`
+- `get_end_project`
+- `add_metadata`
+- `insert`
+- `starting_after_today`
+- `get_end_document_content`
+- `sort_by`
+- `get`
+- `create`
+- `date_converter`
+- `diff_with_today`
 
 ### Examples
 #### Get all tasks and projets from buffer
