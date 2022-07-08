@@ -47,15 +47,25 @@ Manages your highlight groups with this module.
   
   ```
 
+`todo_items_match_color`
+: This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
+  When set to `false` the content of TODO items will not be coloured in any special way.
+  When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
+  When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
+  When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
+  Default value: "cancelled".
+
+  Default value: `"cancelled"`
+
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
+- `clear_highlights`
 - `dim_color`
 - `trigger_highlights`
 - `get_attribute`
 - `add_highlights`
-- `clear_highlights`
 - `add_dim`
 
 ### Examples
