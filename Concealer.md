@@ -81,12 +81,12 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `_set_extmark`
-- `foldtext`
 - `trigger_code_block_highlights`
-- `toggle_concealer`
 - `trigger_icons`
 - `get_old_extmarks`
+- `_set_extmark`
+- `toggle_concealer`
+- `foldtext`
 
 ### Examples
 None Provided
@@ -102,7 +102,7 @@ The current Neorg version is **0.0.11**.
 - [`core.norg.concealer.preset_diamond`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_diamond.lua)
 
 ### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by

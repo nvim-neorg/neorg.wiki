@@ -23,22 +23,22 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_unclarified`
-- `get_callback`
-- `display_waiting_for`
+- `edit_task`
+- `display_someday`
 - `display_contexts`
-- `get_data_for_views`
-- `edit_task_at_cursor`
-- `show_capture_popup`
-- `show_views_popup`
+- `percent`
 - `display_weekly_summary`
 - `percent_string`
+- `get_callback`
 - `display_projects`
-- `edit_task`
+- `get_data_for_views`
 - `display_messages`
-- `percent`
-- `display_someday`
+- `show_capture_popup`
+- `show_views_popup`
+- `display_unclarified`
+- `edit_task_at_cursor`
 - `display_today_tasks`
+- `display_waiting_for`
 
 ### Examples
 None Provided
@@ -64,7 +64,7 @@ The current Neorg version is **0.0.11**.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
 
 ### Required by
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.

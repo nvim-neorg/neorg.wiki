@@ -74,23 +74,23 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `create_file`
-- `open_workspace`
-- `open_file`
-- `set_last_workspace`
 - `get_workspaces`
 - `get_workspace_names`
-- `get_norg_files`
-- `get_file_bufnr`
-- `get_current_workspace`
-- `add_workspace`
-- `get_workspace`
-- `set_workspace`
-- `touch_file`
-- `sync`
+- `create_file`
 - `file_exists`
+- `get_file_bufnr`
+- `add_workspace`
 - `get_workspace_match`
+- `touch_file`
 - `update_cwd`
+- `sync`
+- `open_workspace`
+- `get_norg_files`
+- `get_workspace`
+- `set_last_workspace`
+- `set_workspace`
+- `open_file`
+- `get_current_workspace`
 
 ### Examples
 None Provided
@@ -104,7 +104,7 @@ The current Neorg version is **0.0.11**.
 This module does not import any other files.
 
 ### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.

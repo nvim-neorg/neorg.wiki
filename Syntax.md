@@ -9,12 +9,6 @@ Handles interaction for syntax files for code blocks.
 
 ## Usage
 ### How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.syntax"] = {
@@ -38,10 +32,10 @@ Handles interaction for syntax files for code blocks.
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
+- `remove_syntax`
+- `trigger_highlight_regex_code_block`
 - `check_code_block_type`
 - `sync_regex_code_blocks`
-- `trigger_highlight_regex_code_block`
-- `remove_syntax`
 
 ### Examples
 None Provided
@@ -55,7 +49,7 @@ The current Neorg version is **0.0.11**.
 This module does not import any other files.
 
 ### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Defaults) - Metamodule for storing the most necessary modules.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by

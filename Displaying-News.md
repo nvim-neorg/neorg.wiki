@@ -5,12 +5,6 @@ Handles the displaying of Neorg news and other forms of media in a popup.
 
 ## Usage
 ### How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.norg.news"] = {

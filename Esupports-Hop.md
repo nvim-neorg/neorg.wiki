@@ -5,12 +5,6 @@
 
 ## Usage
 ### How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.norg.esupports.hop"] = {
@@ -34,11 +28,11 @@
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `extract_link_node`
-- `locate_anchor_declaration_target`
 - `lookahead_link_node`
-- `follow_link`
+- `locate_anchor_declaration_target`
 - `locate_link_target`
+- `follow_link`
+- `extract_link_node`
 - `parse_link`
 
 ### Examples
