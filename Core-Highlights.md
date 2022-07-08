@@ -61,11 +61,11 @@ Manages your highlight groups with this module.
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `clear_highlights`
 - `dim_color`
 - `get_attribute`
 - `trigger_highlights`
 - `add_highlights`
+- `clear_highlights`
 - `add_dim`
 
 ### Examples

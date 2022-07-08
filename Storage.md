@@ -32,10 +32,10 @@ Deals with storing persistent data across Neorg sessions.
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
 - `store`
-- `flush`
+- `remove`
 - `retrieve`
 - `sync`
-- `remove`
+- `flush`
 
 ### Examples
 None Provided
