@@ -40,8 +40,8 @@ This segment will detail all of the functions `core.syntax` exposes. All of thes
 
 - `remove_syntax`
 - `check_code_block_type`
-- `sync_regex_code_blocks`
 - `trigger_highlight_regex_code_block`
+- `sync_regex_code_blocks`
 
 ### Examples
 None Provided
