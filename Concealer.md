@@ -81,12 +81,12 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
+- `get_old_extmarks`
 - `toggle_concealer`
-- `foldtext`
+- `_set_extmark`
 - `trigger_icons`
 - `trigger_code_block_highlights`
-- `_set_extmark`
-- `get_old_extmarks`
+- `foldtext`
 
 ### Examples
 None Provided

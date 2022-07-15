@@ -75,22 +75,22 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
 - `update_cwd`
-- `get_current_workspace`
-- `get_workspace`
-- `sync`
+- `set_workspace`
+- `open_workspace`
+- `open_file`
 - `set_last_workspace`
+- `sync`
 - `file_exists`
-- `get_file_bufnr`
+- `get_current_workspace`
 - `get_norg_files`
-- `get_workspaces`
 - `create_file`
+- `add_workspace`
+- `get_workspace`
+- `get_file_bufnr`
 - `get_workspace_match`
 - `get_workspace_names`
-- `add_workspace`
-- `open_file`
-- `open_workspace`
 - `touch_file`
-- `set_workspace`
+- `get_workspaces`
 
 ### Examples
 None Provided
