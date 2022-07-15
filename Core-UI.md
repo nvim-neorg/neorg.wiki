@@ -21,17 +21,17 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `create_display`
-- `get_window_size`
-- `apply_custom_options`
-- `invoke_key_in_selection`
-- `delete_window`
-- `create_vsplit`
 - `create_split`
-- `apply_buffer_options`
+- `create_display`
+- `apply_custom_options`
 - `create_norg_buffer`
-- `begin_selection`
 - `create_prompt`
+- `delete_window`
+- `get_window_size`
+- `create_vsplit`
+- `invoke_key_in_selection`
+- `begin_selection`
+- `apply_buffer_options`
 
 ### Examples
 #### Create a selection popup
