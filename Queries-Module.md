@@ -26,8 +26,8 @@ This segment will detail all of the functions `core.queries.native` exposes. All
 - `extract_nodes`
 - `apply_temp_changes`
 - `query_from_tree`
-- `get_temp_buf`
 - `delete_content`
+- `get_temp_buf`
 - `query_nodes_from_buf`
 
 ### Examples
