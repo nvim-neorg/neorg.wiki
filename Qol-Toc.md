@@ -38,11 +38,11 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
 - `close`
-- `follow_link_toc`
-- `find_toc`
-- `display_toc`
 - `generate_toc`
+- `display_toc`
 - `toqflist`
+- `find_toc`
+- `follow_link_toc`
 
 ### Examples
 None Provided

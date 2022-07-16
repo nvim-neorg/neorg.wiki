@@ -97,11 +97,11 @@ every keybind bit by bit.
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `request_keys`
-- `sync`
 - `register_keybinds`
-- `bind_all`
 - `register_keybind`
+- `request_keys`
+- `bind_all`
+- `sync`
 
 ### Examples
 #### Create keybinds in your module
