@@ -38,10 +38,10 @@ Handles interaction for syntax files for code blocks.
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
-- `check_code_block_type`
 - `trigger_highlight_regex_code_block`
-- `remove_syntax`
 - `sync_regex_code_blocks`
+- `remove_syntax`
+- `check_code_block_type`
 
 ### Examples
 None Provided

@@ -93,15 +93,21 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 
   Default value: `true`
 
+`conceal`
+: If `true` will conceal the `@code` and `@end` portion of the code
+  block.
+
+  Default value: `true`
+
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `toggle_concealer`
+- `trigger_code_block_highlights`
 - `foldtext`
 - `_set_extmark`
 - `get_old_extmarks`
-- `trigger_code_block_highlights`
 - `trigger_icons`
 
 ### Examples
