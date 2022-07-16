@@ -50,8 +50,8 @@ A Neorg module for generating document metadata automatically.
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
 - `construct_metadata`
-- `inject_metadata`
 - `is_metadata_present`
+- `inject_metadata`
 
 ### Examples
 None Provided

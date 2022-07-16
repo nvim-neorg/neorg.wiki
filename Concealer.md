@@ -75,18 +75,34 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 `dim_code_blocks`
 : If you want to dim code blocks
 
+  Default Value:
+  ```lua
+  
+  ```
+
+`content_only`
+: If true will only dim the content of the code block,
+  not the code block itself.
+
+  Default value: `true`
+
+`adaptive`
+: Will adapt based on the `conceallevel` option.
+  If `conceallevel` > 0, then only the content will be dimmed,
+  else the whole code block will be dimmed.
+
   Default value: `true`
 
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
+- `toggle_concealer`
 - `_set_extmark`
 - `trigger_code_block_highlights`
+- `foldtext`
 - `trigger_icons`
 - `get_old_extmarks`
-- `toggle_concealer`
-- `foldtext`
 
 ### Examples
 None Provided
