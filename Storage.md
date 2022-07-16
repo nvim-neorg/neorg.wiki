@@ -31,10 +31,10 @@ Deals with storing persistent data across Neorg sessions.
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
+- `retrieve`
 - `flush`
 - `store`
 - `sync`
-- `retrieve`
 - `remove`
 
 ### Examples

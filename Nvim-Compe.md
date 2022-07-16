@@ -23,11 +23,11 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.integrations.nvim-compe` exposes. All of these functions reside in the `public` table.
 
-- `create_abstracted_context`
-- `complete`
-- `create_source`
 - `determine`
 - `confirm`
+- `create_source`
+- `create_abstracted_context`
+- `complete`
 
 ### Examples
 None Provided
