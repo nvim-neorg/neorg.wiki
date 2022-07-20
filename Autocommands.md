@@ -31,7 +31,7 @@ Upon receiving an event, it will come in this format:
 }
 ```
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.

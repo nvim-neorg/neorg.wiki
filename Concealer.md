@@ -44,7 +44,7 @@ icon = module.private.ordered_concealing.punctuation.parenthesis(
 
 Note: this will produce icons like `1.)`, `2.)`, etc.
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -153,12 +153,12 @@ block.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `get_old_extmarks`
-- `toggle_concealer`
 - `trigger_code_block_highlights`
+- `trigger_icons`
+- `toggle_concealer`
+- `get_old_extmarks`
 - `foldtext`
 - `_set_extmark`
-- `trigger_icons`
 
 ### Examples
 None Provided

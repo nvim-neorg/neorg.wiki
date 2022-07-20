@@ -7,7 +7,7 @@ Manages your highlight groups with this module.
     Summary: Manages your highlight groups with this module.
     Internal: true
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -103,12 +103,12 @@ Default value: "cancelled".
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `add_dim`
-- `clear_highlights`
-- `add_highlights`
-- `dim_color`
 - `trigger_highlights`
+- `dim_color`
 - `get_attribute`
+- `add_dim`
+- `add_highlights`
+- `clear_highlights`
 
 ### Examples
 None Provided

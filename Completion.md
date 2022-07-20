@@ -7,7 +7,7 @@ This module is an intermediary between Neorg and the completion engine of your
 choice. To learn more visit the integration module for your engine of choice
 (e.g. [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)).
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

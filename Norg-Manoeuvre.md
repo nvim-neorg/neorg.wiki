@@ -3,7 +3,7 @@ A Neorg module for moving around different elements up and down.
 
 ## Overview
 
-### Configuration
+## Configuration
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

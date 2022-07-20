@@ -4,7 +4,7 @@ TS wrapper in order to fetch nodes using a custom table.
 ## Overview
 This module uses tree-like tables in order to fetch useful informations from a TS tree.
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -24,12 +24,12 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `query_nodes_from_buf`
-- `find_parent_node`
-- `extract_nodes`
 - `delete_content`
 - `query_from_tree`
 - `get_temp_buf`
+- `extract_nodes`
+- `find_parent_node`
+- `query_nodes_from_buf`
 - `apply_temp_changes`
 
 ### Examples

@@ -16,7 +16,7 @@ sources = {
 },
 ```
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:

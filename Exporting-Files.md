@@ -20,7 +20,7 @@ It takes 3 arguments:
 - `output-dir` (optional) - a custom output directory to use. If not provided will fall back to `config.public.export_dir`
   (see [configuration](#configuration)).
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

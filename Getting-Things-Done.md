@@ -19,7 +19,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 - `:NeorgStart silent=true`
 - `:Neorg gtd views`
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

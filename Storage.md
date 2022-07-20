@@ -3,7 +3,7 @@ Deals with storing persistent data across Neorg sessions.
 
 ## Overview
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -42,10 +42,10 @@ Full path to store data (saved in mpack data format)
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
 - `store`
-- `remove`
 - `sync`
-- `retrieve`
+- `remove`
 - `flush`
+- `retrieve`
 
 ### Examples
 None Provided

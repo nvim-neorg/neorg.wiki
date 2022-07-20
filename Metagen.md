@@ -3,7 +3,7 @@ A Neorg module for generating document metadata automatically.
 
 ## Overview
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

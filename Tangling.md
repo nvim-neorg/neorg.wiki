@@ -142,7 +142,7 @@ https://github.com/nvim-neorg/neorg/wiki/
 ```
 The first code block will be tangled to `./output.lua`, the second code block will also be tangled to `./output.lua` and the third code block will be ignored.
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.

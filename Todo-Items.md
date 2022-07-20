@@ -12,7 +12,7 @@ Some available keybinds
     - `todo.task_important`
     - `todo.task_cycle`
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

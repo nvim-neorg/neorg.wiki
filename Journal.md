@@ -13,7 +13,7 @@ With this commands you can open the config files for the dates.
 This command requires a date as an argument.
 The date should have to format yyyy-mm-dd.
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

@@ -46,7 +46,7 @@ every keybind bit by bit.
 }
 ```
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -139,9 +139,9 @@ An array of functions, each one corresponding to a separate preset
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `register_keybind`
 - `register_keybinds`
 - `sync`
+- `register_keybind`
 - `request_keys`
 - `bind_all`
 

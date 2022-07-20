@@ -3,7 +3,7 @@ A set of instructions for Neovim to indent Neorg documents.
 
 ## Overview
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

@@ -9,7 +9,7 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 - `:Neorg toc toqflist` to send the table of contents to your quickfix list
 
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -55,12 +55,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `close`
-- `follow_link_toc`
 - `find_toc`
+- `close`
+- `toqflist`
 - `display_toc`
 - `generate_toc`
-- `toqflist`
+- `follow_link_toc`
 
 ### Examples
 None Provided

@@ -4,7 +4,7 @@ Load a new module dynamically.
 ## Overview
 After loading the module run `:Neorg module load <module_path>` to dynamically load in a new module.
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:

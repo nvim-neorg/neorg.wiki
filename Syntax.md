@@ -7,7 +7,7 @@ Handles interaction for syntax files for code blocks.
     If one needs to edit this module, it is best to talk to me at katawful on GitHub.
     Any edit is assumed to break this module
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>

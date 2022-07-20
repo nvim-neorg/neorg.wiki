@@ -11,7 +11,7 @@ Modes are a way of isolating different parts of Neorg based on the current mode.
 If `core.neorgcmd` is loaded, `core.mode.public.add_mode()` also updates the autocompletion for the :Neorg mode command,
 which can be used by the user to switch modes.
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
@@ -62,12 +62,12 @@ Stores the previous mode
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `add_mode`
-- `get_mode`
 - `get_modes`
-- `set_previous_mode`
+- `add_mode`
 - `get_previous_mode`
+- `set_previous_mode`
 - `set_mode`
+- `get_mode`
 
 ### Examples
 None Provided

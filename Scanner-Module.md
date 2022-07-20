@@ -3,7 +3,7 @@ This module is an implementation of a scanner that can be used anywhere TS can't
 
 ## Overview
 
-### Configuration
+## Configuration
 This module exposes no customization options.
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -23,7 +23,7 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `halt`
+- `mark_end`
 - `lookahead`
 - `initialize_new`
 - `end_session`
@@ -32,7 +32,7 @@ This segment will detail all of the functions `core.scanner` exposes. All of the
 - `lookbehind`
 - `advance`
 - `skip`
-- `mark_end`
+- `halt`
 
 ### Examples
 None Provided

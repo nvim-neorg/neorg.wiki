@@ -6,7 +6,7 @@ This module exists as an interface for `core.export` to export `.norg` files to 
 As a user the only reason you would ever have to touch this module is to configure *how* you'd
 like your markdown to be exported (i.e. do you want to support certain extensions during the export).
 
-### Configuration
+## Configuration
 
 <dl>
 <dt>
