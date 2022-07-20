@@ -29,10 +29,10 @@ Neorg module to create gorgeous presentation slides.
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `present`
 - `next_page`
-- `close`
 - `previous_page`
+- `close`
+- `present`
 
 ### Examples
 None Provided
