@@ -20,50 +20,74 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 - `:Neorg gtd views`
 
 ### Configuration
+<dl>
+<dt>
 `workspace`
-: *Required*: Workspace name to use for gtd related lists
-
+</dt>
+<dd>
+*Required*: Workspace name to use for gtd related lists
   Default value: `nil`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `exclude`
-: You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
-
+</dt>
+<dd>
+You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `default_lists`
-: Default lists used for GTD
-
+</dt>
+<dd>
+Default lists used for GTD
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `syntax`
-: The syntax to use for gtd.
-
+</dt>
+<dd>
+The syntax to use for gtd.
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `displayers`
-: User configurations for GTD views
-
+</dt>
+<dd>
+User configurations for GTD views
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `custom_tag_completion`
-: Generates custom completion for tags: #contexts,#waiting.for
-  Generates it only once, when booting Neorg.
-  It gets all tasks and projects, and retrieve all user-created tag values
-
+</dt>
+<dd>
+Generates custom completion for tags: #contexts,#waiting.for
+Generates it only once, when booting Neorg.
+It gets all tasks and projects, and retrieve all user-created tag values
   Default value: `false`
-
+</dd>
+</dl>
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

@@ -45,48 +45,72 @@ icon = module.private.ordered_concealing.punctuation.parenthesis(
 Note: this will produce icons like `1.)`, `2.)`, etc.
 
 ### Configuration
+<dl>
+<dt>
 `icon_preset`
-: Which icon preset to use
-  Go to [imports](#imports) to see which ones are currently defined
-  E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
-
+</dt>
+<dd>
+Which icon preset to use
+Go to [imports](#imports) to see which ones are currently defined
+E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
   Default value: `"basic"`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `icons`
-: Configuration for icons: their looks and behaviours are contained here
-
+</dt>
+<dd>
+Configuration for icons: their looks and behaviours are contained here
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `dim_code_blocks`
-: If you want to dim code blocks
-
+</dt>
+<dd>
+If you want to dim code blocks
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `content_only`
-: If true will only dim the content of the code block,
-  not the code block itself.
-
+</dt>
+<dd>
+If true will only dim the content of the code block,
+not the code block itself.
   Default value: `true`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `adaptive`
-: Will adapt based on the `conceallevel` option.
-  If `conceallevel` > 0, then only the content will be dimmed,
-  else the whole code block will be dimmed.
-
+</dt>
+<dd>
+Will adapt based on the `conceallevel` option.
+If `conceallevel` > 0, then only the content will be dimmed,
+else the whole code block will be dimmed.
   Default value: `true`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `conceal`
-: If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
-  block.
-
+</dt>
+<dd>
+If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
+block.
   Default value: `true`
-
+</dd>
+</dl>
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -106,10 +130,10 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `trigger_code_block_highlights`
-- `_set_extmark`
-- `trigger_icons`
 - `foldtext`
 - `toggle_concealer`
+- `_set_extmark`
+- `trigger_icons`
 - `get_old_extmarks`
 
 ### Examples

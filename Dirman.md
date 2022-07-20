@@ -28,36 +28,56 @@ require('neorg').setup {
 To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
 
 ### Configuration
+<dl>
+<dt>
 `workspaces`
-: The list of active workspaces
-
+</dt>
+<dd>
+The list of active workspaces
   Default Value:
   ```lua
   
   ```
-
+</dd>
+</dl>
+<dl>
+<dt>
 `autochdir`
-: Automatically change the directory to the root of the workspace every time
-
+</dt>
+<dd>
+Automatically change the directory to the root of the workspace every time
   Default value: `false`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `index`
-: The name for the index file
-
+</dt>
+<dd>
+The name for the index file
   Default value: `"index.norg"`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `default_workspace`
-: The default workspace to load into when running `:NeorgStart`
-  This is only used whenever Neorg does not remember your previous
-  workspace
-
+</dt>
+<dd>
+The default workspace to load into when running `:NeorgStart`
+This is only used whenever Neorg does not remember your previous
+workspace
   Default value: `nil`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `open_last_workspace`
-: Whether to open the last workspace when running `:NeorgStart`
-
+</dt>
+<dd>
+Whether to open the last workspace when running `:NeorgStart`
   Default value: `true`
-
+</dd>
+</dl>
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -76,23 +96,23 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `set_last_workspace`
-- `set_workspace`
 - `sync`
-- `get_file_bufnr`
-- `create_file`
-- `get_norg_files`
-- `get_current_workspace`
 - `add_workspace`
 - `touch_file`
 - `get_workspace_match`
-- `update_cwd`
 - `open_workspace`
+- `update_cwd`
+- `set_last_workspace`
 - `get_workspaces`
-- `get_workspace`
 - `get_workspace_names`
-- `file_exists`
 - `open_file`
+- `set_workspace`
+- `create_file`
+- `file_exists`
+- `get_file_bufnr`
+- `get_norg_files`
+- `get_workspace`
+- `get_current_workspace`
 
 ### Examples
 None Provided

@@ -12,16 +12,24 @@ If `core.neorgcmd` is loaded, `core.mode.public.add_mode()` also updates the aut
 which can be used by the user to switch modes.
 
 ### Configuration
+<dl>
+<dt>
 `current_mode`
-: Stores the current mode
-
+</dt>
+<dd>
+Stores the current mode
   Default value: `"norg"`
-
+</dd>
+</dl>
+<dl>
+<dt>
 `previous_mode`
-: Stores the previous mode
-
+</dt>
+<dd>
+Stores the previous mode
   Default value: `"norg"`
-
+</dd>
+</dl>
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -46,12 +54,12 @@ which can be used by the user to switch modes.
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `get_modes`
+- `get_mode`
+- `set_mode`
 - `set_previous_mode`
 - `get_previous_mode`
-- `get_mode`
 - `add_mode`
-- `set_mode`
+- `get_modes`
 
 ### Examples
 None Provided
