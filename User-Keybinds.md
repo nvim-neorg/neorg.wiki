@@ -50,7 +50,7 @@ every keybind bit by bit.
 
 <dl>
 <dt>
-`default_keybinds`
+default_keybinds
 </dt>
 
 <dd>
@@ -63,7 +63,7 @@ Use the default keybinds provided in https://github.com/nvim-neorg/neorg/blob/ma
 
 <dl>
 <dt>
-`neorg_leader`
+neorg_leader
 </dt>
 
 <dd>
@@ -76,7 +76,7 @@ Prefix for some Neorg keybinds
 
 <dl>
 <dt>
-`hook`
+hook
 </dt>
 
 <dd>
@@ -89,7 +89,7 @@ Function to be invoked that allows the user to change their keybinds
 
 <dl>
 <dt>
-`keybind_preset`
+keybind_preset
 </dt>
 
 <dd>
@@ -102,7 +102,7 @@ The keybind preset to use
 
 <dl>
 <dt>
-`keybind_presets`
+keybind_presets
 </dt>
 
 <dd>
@@ -139,11 +139,11 @@ An array of functions, each one corresponding to a separate preset
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
+- `register_keybind`
+- `register_keybinds`
 - `sync`
 - `request_keys`
 - `bind_all`
-- `register_keybinds`
-- `register_keybind`
 
 ### Examples
 #### Create keybinds in your module

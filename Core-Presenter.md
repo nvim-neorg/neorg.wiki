@@ -7,7 +7,7 @@ Neorg module to create gorgeous presentation slides.
 
 <dl>
 <dt>
-`zen_mode`
+zen_mode
 </dt>
 
 <dd>
@@ -38,9 +38,9 @@ Zen mode plugin to use. Currenly suppported:
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
 - `close`
-- `present`
 - `next_page`
 - `previous_page`
+- `present`
 
 ### Examples
 None Provided

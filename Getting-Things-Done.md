@@ -23,7 +23,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
 <dl>
 <dt>
-`workspace`
+workspace
 </dt>
 
 <dd>
@@ -36,7 +36,7 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
 <dl>
 <dt>
-`exclude`
+exclude
 </dt>
 
 <dd>
@@ -52,7 +52,7 @@ You can exclude files or directories from gtd parsing by passing them here (rela
 
 <dl>
 <dt>
-`default_lists`
+default_lists
 </dt>
 
 <dd>
@@ -68,7 +68,7 @@ Default lists used for GTD
 
 <dl>
 <dt>
-`syntax`
+syntax
 </dt>
 
 <dd>
@@ -84,7 +84,7 @@ The syntax to use for gtd.
 
 <dl>
 <dt>
-`displayers`
+displayers
 </dt>
 
 <dd>
@@ -100,7 +100,7 @@ User configurations for GTD views
 
 <dl>
 <dt>
-`custom_tag_completion`
+custom_tag_completion
 </dt>
 
 <dd>

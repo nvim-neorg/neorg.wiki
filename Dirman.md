@@ -31,7 +31,7 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 
 <dl>
 <dt>
-`workspaces`
+workspaces
 </dt>
 
 <dd>
@@ -47,7 +47,7 @@ The list of active workspaces
 
 <dl>
 <dt>
-`autochdir`
+autochdir
 </dt>
 
 <dd>
@@ -60,7 +60,7 @@ Automatically change the directory to the root of the workspace every time
 
 <dl>
 <dt>
-`index`
+index
 </dt>
 
 <dd>
@@ -73,7 +73,7 @@ The name for the index file
 
 <dl>
 <dt>
-`default_workspace`
+default_workspace
 </dt>
 
 <dd>
@@ -88,7 +88,7 @@ workspace
 
 <dl>
 <dt>
-`open_last_workspace`
+open_last_workspace
 </dt>
 
 <dd>
@@ -116,23 +116,23 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `create_file`
-- `open_workspace`
-- `get_current_workspace`
-- `get_workspace`
-- `file_exists`
 - `get_workspaces`
 - `get_workspace_names`
 - `get_norg_files`
-- `set_workspace`
 - `add_workspace`
-- `sync`
 - `touch_file`
 - `get_workspace_match`
-- `open_file`
-- `set_last_workspace`
-- `get_file_bufnr`
+- `sync`
 - `update_cwd`
+- `create_file`
+- `open_file`
+- `file_exists`
+- `get_file_bufnr`
+- `set_last_workspace`
+- `set_workspace`
+- `open_workspace`
+- `get_workspace`
+- `get_current_workspace`
 
 ### Examples
 None Provided

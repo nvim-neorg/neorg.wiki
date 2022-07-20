@@ -7,7 +7,7 @@ A set of instructions for Neovim to indent Neorg documents.
 
 <dl>
 <dt>
-`under-headings`
+under-headings
 </dt>
 
 <dd>
@@ -20,7 +20,7 @@ For any object that can exist under headings
 
 <dl>
 <dt>
-`under-nestable-detached-modifiers`
+under-nestable-detached-modifiers
 </dt>
 
 <dd>

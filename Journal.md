@@ -17,7 +17,7 @@ The date should have to format yyyy-mm-dd.
 
 <dl>
 <dt>
-`workspace`
+workspace
 </dt>
 
 <dd>
@@ -30,7 +30,7 @@ which workspace to use for the journal files, default is the current
 
 <dl>
 <dt>
-`journal_folder`
+journal_folder
 </dt>
 
 <dd>
@@ -43,7 +43,7 @@ the name for the folder in which the journal files are put
 
 <dl>
 <dt>
-`strategy`
+strategy
 </dt>
 
 <dd>

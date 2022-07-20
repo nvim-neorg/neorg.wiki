@@ -10,7 +10,7 @@ like your markdown to be exported (i.e. do you want to support certain extension
 
 <dl>
 <dt>
-`extensions`
+extensions
 </dt>
 
 <dd>
@@ -30,7 +30,7 @@ The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-item
 
 <dl>
 <dt>
-`mathematics`
+mathematics
 </dt>
 
 <dd>
@@ -48,7 +48,7 @@ of markdown use different syntax.
 
 <dl>
 <dt>
-`metadata`
+metadata
 </dt>
 
 <dd>
@@ -66,7 +66,7 @@ common.
 
 <dl>
 <dt>
-`extension`
+extension
 </dt>
 
 <dd>

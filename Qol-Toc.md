@@ -13,7 +13,7 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 
 <dl>
 <dt>
-`close_split_on_jump`
+close_split_on_jump
 </dt>
 
 <dd>
@@ -27,7 +27,7 @@ Else, it'll close automatically when following a link
 
 <dl>
 <dt>
-`toc_split_placement`
+toc_split_placement
 </dt>
 
 <dd>
@@ -55,12 +55,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `toqflist`
 - `close`
-- `display_toc`
 - `follow_link_toc`
-- `generate_toc`
 - `find_toc`
+- `display_toc`
+- `generate_toc`
+- `toqflist`
 
 ### Examples
 None Provided

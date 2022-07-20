@@ -7,7 +7,7 @@ A module designed to integrate TreeSitter into Neorg.
 
 <dl>
 <dt>
-`configure_parsers`
+configure_parsers
 </dt>
 
 <dd>
@@ -21,7 +21,7 @@ Sometimes `nvim-treesitter`'s repositories lag behind and this is the only good 
 
 <dl>
 <dt>
-`install_parsers`
+install_parsers
 </dt>
 
 <dd>
@@ -34,7 +34,7 @@ If true will automatically install parsers if they are not present.
 
 <dl>
 <dt>
-`parser_configs`
+parser_configs
 </dt>
 
 <dd>
@@ -72,21 +72,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_document_root`
-- `get_tag_info`
-- `get_node_range`
-- `find_parent`
-- `get_ts_utils`
-- `get_first_node`
-- `goto_previous_heading`
-- `goto_next_heading`
 - `get_all_nodes`
-- `get_document_metadata`
+- `find_parent`
+- `get_node_range`
 - `get_node_text`
-- `get_first_node_recursive`
 - `get_first_node_on_line`
+- `goto_next_heading`
 - `tree_map`
 - `tree_map_rec`
+- `get_document_root`
+- `get_first_node_recursive`
+- `get_document_metadata`
+- `get_ts_utils`
+- `get_tag_info`
+- `get_first_node`
+- `goto_previous_heading`
 
 ### Examples
 None Provided

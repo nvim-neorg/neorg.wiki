@@ -11,7 +11,7 @@ Handles interaction for syntax files for code blocks.
 
 <dl>
 <dt>
-`performance`
+performance
 </dt>
 
 <dd>
@@ -48,10 +48,10 @@ note that these come from core.norg.concealer as well
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
-- `sync_regex_code_blocks`
-- `remove_syntax`
 - `check_code_block_type`
 - `trigger_highlight_regex_code_block`
+- `sync_regex_code_blocks`
+- `remove_syntax`
 
 ### Examples
 None Provided

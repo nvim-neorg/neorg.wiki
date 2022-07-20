@@ -11,7 +11,7 @@ Manages your highlight groups with this module.
 
 <dl>
 <dt>
-`highlights`
+highlights
 </dt>
 
 <dd>
@@ -27,7 +27,7 @@ The TS highlights for each Neorg type
 
 <dl>
 <dt>
-`Begin`
+Begin
 </dt>
 
 <dd>
@@ -40,7 +40,7 @@ The + tells neorg to link to an existing hl
 
 <dl>
 <dt>
-`End`
+End
 </dt>
 
 <dd>
@@ -54,7 +54,7 @@ Example: ["end"] = "guifg=#93042b",
 
 <dl>
 <dt>
-`dim`
+dim
 </dt>
 
 <dd>
@@ -70,7 +70,7 @@ Where and how to dim TS types
 
 <dl>
 <dt>
-`todo_items_match_color`
+todo_items_match_color
 </dt>
 
 <dd>
@@ -103,12 +103,12 @@ Default value: "cancelled".
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `add_highlights`
 - `add_dim`
 - `clear_highlights`
-- `get_attribute`
+- `add_highlights`
 - `dim_color`
 - `trigger_highlights`
+- `get_attribute`
 
 ### Examples
 None Provided

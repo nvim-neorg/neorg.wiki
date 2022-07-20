@@ -48,7 +48,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 
 <dl>
 <dt>
-`icon_preset`
+icon_preset
 </dt>
 
 <dd>
@@ -63,7 +63,7 @@ E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
 
 <dl>
 <dt>
-`icons`
+icons
 </dt>
 
 <dd>
@@ -79,7 +79,7 @@ Configuration for icons: their looks and behaviours are contained here
 
 <dl>
 <dt>
-`dim_code_blocks`
+dim_code_blocks
 </dt>
 
 <dd>
@@ -95,7 +95,7 @@ If you want to dim code blocks
 
 <dl>
 <dt>
-`content_only`
+content_only
 </dt>
 
 <dd>
@@ -109,7 +109,7 @@ not the code block itself.
 
 <dl>
 <dt>
-`adaptive`
+adaptive
 </dt>
 
 <dd>
@@ -124,7 +124,7 @@ else the whole code block will be dimmed.
 
 <dl>
 <dt>
-`conceal`
+conceal
 </dt>
 
 <dd>
@@ -153,12 +153,12 @@ block.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_code_block_highlights`
-- `toggle_concealer`
-- `trigger_icons`
-- `_set_extmark`
 - `get_old_extmarks`
+- `toggle_concealer`
+- `trigger_code_block_highlights`
 - `foldtext`
+- `_set_extmark`
+- `trigger_icons`
 
 ### Examples
 None Provided

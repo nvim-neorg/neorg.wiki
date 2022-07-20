@@ -7,7 +7,7 @@ A Neorg module for generating document metadata automatically.
 
 <dl>
 <dt>
-`type`
+type
 </dt>
 
 <dd>
@@ -20,7 +20,7 @@ One of "none" or "auto"
 
 <dl>
 <dt>
-`tab`
+tab
 </dt>
 
 <dd>
@@ -33,7 +33,7 @@ How to generate a tabulation inside the `https://github.com/nvim-neorg/neorg/wik
 
 <dl>
 <dt>
-`delimiter`
+delimiter
 </dt>
 
 <dd>
@@ -46,7 +46,7 @@ Custom delimiter between tag and value
 
 <dl>
 <dt>
-`template`
+template
 </dt>
 
 <dd>
@@ -83,9 +83,9 @@ Custom template to use for generating content inside `https://github.com/nvim-ne
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `construct_metadata`
 - `inject_metadata`
 - `is_metadata_present`
-- `construct_metadata`
 
 ### Examples
 None Provided

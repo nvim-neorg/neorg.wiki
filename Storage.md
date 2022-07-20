@@ -7,7 +7,7 @@ Deals with storing persistent data across Neorg sessions.
 
 <dl>
 <dt>
-`path`
+path
 </dt>
 
 <dd>
@@ -41,11 +41,11 @@ Full path to store data (saved in mpack data format)
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `remove`
 - `store`
-- `flush`
+- `remove`
+- `sync`
 - `retrieve`
+- `flush`
 
 ### Examples
 None Provided
