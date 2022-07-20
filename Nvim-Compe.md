@@ -7,6 +7,9 @@ Works with core.norg.completion to provide intelligent completions.
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -25,11 +28,11 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.integrations.nvim-compe` exposes. All of these functions reside in the `public` table.
 
-- `create_source`
-- `complete`
 - `create_abstracted_context`
+- `create_source`
 - `determine`
 - `confirm`
+- `complete`
 
 ### Examples
 None Provided

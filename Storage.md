@@ -17,6 +17,9 @@ Full path to store data (saved in mpack data format)
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -41,11 +44,11 @@ Full path to store data (saved in mpack data format)
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `store`
-- `sync`
 - `remove`
-- `flush`
+- `sync`
 - `retrieve`
+- `flush`
+- `store`
 
 ### Examples
 None Provided

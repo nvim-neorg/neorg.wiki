@@ -38,6 +38,9 @@ Stores the previous mode
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -64,10 +67,10 @@ This segment will detail all of the functions `core.mode` exposes. All of these 
 
 - `get_modes`
 - `add_mode`
-- `get_previous_mode`
+- `get_mode`
 - `set_previous_mode`
 - `set_mode`
-- `get_mode`
+- `get_previous_mode`
 
 ### Examples
 None Provided

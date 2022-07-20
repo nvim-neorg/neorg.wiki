@@ -6,6 +6,9 @@ This module uses tree-like tables in order to fetch useful informations from a T
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -24,13 +27,13 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
+- `find_parent_node`
 - `delete_content`
 - `query_from_tree`
 - `get_temp_buf`
 - `extract_nodes`
-- `find_parent_node`
-- `query_nodes_from_buf`
 - `apply_temp_changes`
+- `query_nodes_from_buf`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file

@@ -5,6 +5,9 @@ A set of public functions to help developers create and manage UI (selection pop
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -23,17 +26,17 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
+- `create_norg_buffer`
+- `create_vsplit`
+- `begin_selection`
+- `apply_buffer_options`
+- `create_display`
+- `invoke_key_in_selection`
 - `create_split`
 - `get_window_size`
-- `invoke_key_in_selection`
-- `create_vsplit`
-- `create_norg_buffer`
-- `create_display`
 - `create_prompt`
 - `delete_window`
 - `apply_custom_options`
-- `apply_buffer_options`
-- `begin_selection`
 
 ### Examples
 #### Create a selection popup

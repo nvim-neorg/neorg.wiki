@@ -35,6 +35,9 @@ The string can be formatted with the special keys: `<export-dir>` and `<language
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -53,8 +56,8 @@ The string can be formatted with the special keys: `<export-dir>` and `<language
 ### Public API
 This segment will detail all of the functions `core.export` exposes. All of these functions reside in the `public` table.
 
-- `get_converter`
 - `export`
+- `get_converter`
 
 ### Examples
 None Provided

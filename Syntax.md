@@ -24,6 +24,9 @@ note that these come from core.norg.concealer as well
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -48,10 +51,10 @@ note that these come from core.norg.concealer as well
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
-- `check_code_block_type`
-- `trigger_highlight_regex_code_block`
-- `sync_regex_code_blocks`
 - `remove_syntax`
+- `check_code_block_type`
+- `sync_regex_code_blocks`
+- `trigger_highlight_regex_code_block`
 
 ### Examples
 None Provided

@@ -7,6 +7,9 @@ modules that any user would want to have a "just works" experience.
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

@@ -29,6 +29,16 @@ The order of cycling between todo items
 </dd>
 </dl>
 
+## Keybinds
+- `core.norg.qol.todo_items.todo.task_done`
+- `core.norg.qol.todo_items.todo.task_on_hold`
+- `core.norg.qol.todo_items.todo.task_cancelled`
+- `core.norg.qol.todo_items.todo.task_undone`
+- `core.norg.qol.todo_items.todo.task_recurring`
+- `core.norg.qol.todo_items.todo.task_important`
+- `core.norg.qol.todo_items.todo.task_cycle`
+- `core.norg.qol.todo_items.todo.task_pending`
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -53,9 +63,9 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_todo_item_type`
-- `get_list_item_from_cursor`
 - `make_all`
+- `get_list_item_from_cursor`
+- `get_todo_item_type`
 - `update_parent`
 
 ### Examples

@@ -6,6 +6,9 @@ Command module for core.neorgcmd designed to return to the last location the use
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

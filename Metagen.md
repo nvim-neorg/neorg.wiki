@@ -59,6 +59,9 @@ Custom template to use for generating content inside `https://github.com/nvim-ne
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -84,8 +87,8 @@ Custom template to use for generating content inside `https://github.com/nvim-ne
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
 - `construct_metadata`
-- `inject_metadata`
 - `is_metadata_present`
+- `inject_metadata`
 
 ### Examples
 None Provided

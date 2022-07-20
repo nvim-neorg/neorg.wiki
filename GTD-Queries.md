@@ -7,6 +7,9 @@ Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -25,21 +28,21 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `create`
-- `starting_after_today`
-- `get_end_project`
-- `get`
-- `date_converter`
-- `get_tag`
-- `modify`
-- `diff_with_today`
-- `sort_by`
-- `insert`
-- `get_at_cursor`
-- `get_end_document_content`
-- `update`
-- `add_metadata`
 - `delete`
+- `add_metadata`
+- `modify`
+- `update`
+- `get_tag`
+- `get_end_project`
+- `starting_after_today`
+- `insert`
+- `date_converter`
+- `get`
+- `get_at_cursor`
+- `sort_by`
+- `create`
+- `get_end_document_content`
+- `diff_with_today`
 
 ### Examples
 #### Get all tasks and projets from buffer

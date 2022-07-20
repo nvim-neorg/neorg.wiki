@@ -37,6 +37,10 @@ Where to place the TOC (`"left"`/`"right"`)
 </dd>
 </dl>
 
+## Keybinds
+- `core.norg.qol.toc.hop-toc-link`
+- `core.norg.qol.toc.close`
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -55,12 +59,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `find_toc`
-- `close`
 - `toqflist`
+- `follow_link_toc`
+- `find_toc`
 - `display_toc`
 - `generate_toc`
-- `follow_link_toc`
+- `close`
 
 ### Examples
 None Provided

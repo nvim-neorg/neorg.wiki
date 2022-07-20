@@ -4,6 +4,15 @@ A Neorg module for moving around different elements up and down.
 ## Overview
 
 ## Configuration
+## Keybinds
+- `core.norg.manoeuvre.item_down`
+- `core.norg.manoeuvre.textobject.inner-tag`
+- `core.norg.manoeuvre.textobject.around-heading`
+- `core.norg.manoeuvre.textobject.inner-heading`
+- `core.norg.manoeuvre.textobject.around-tag`
+- `core.norg.manoeuvre.textobject.around-whole-list`
+- `core.norg.manoeuvre.item_up`
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -22,8 +31,8 @@ A Neorg module for moving around different elements up and down.
 ### Public API
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
-- `get_element_from_cursor`
 - `move_item_down`
+- `get_element_from_cursor`
 - `move_item_up`
 
 ### Examples

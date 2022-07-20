@@ -20,6 +20,9 @@ List of strings specifying which filetypes to open in an external application
 </dd>
 </dl>
 
+## Keybinds
+- `core.norg.esupports.hop.hop-link`
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -44,12 +47,12 @@ List of strings specifying which filetypes to open in an external application
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `locate_anchor_declaration_target`
-- `lookahead_link_node`
 - `parse_link`
+- `locate_anchor_declaration_target`
 - `follow_link`
-- `locate_link_target`
 - `extract_link_node`
+- `locate_link_target`
+- `lookahead_link_node`
 
 ### Examples
 None Provided

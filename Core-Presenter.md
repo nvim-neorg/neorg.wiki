@@ -19,6 +19,9 @@ Zen mode plugin to use. Currenly suppported:
 </dd>
 </dl>
 
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -37,10 +40,10 @@ Zen mode plugin to use. Currenly suppported:
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `previous_page`
-- `close`
 - `present`
 - `next_page`
+- `previous_page`
+- `close`
 
 ### Examples
 None Provided

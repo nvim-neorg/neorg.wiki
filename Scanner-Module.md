@@ -5,6 +5,9 @@ This module is an implementation of a scanner that can be used anywhere TS can't
 
 ## Configuration
 This module exposes no customization options.
+## Keybinds
+This module defines no keybinds.
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -23,16 +26,16 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `mark_end`
 - `lookahead`
+- `skip`
+- `mark_end`
+- `halt`
+- `current`
+- `advance`
 - `initialize_new`
 - `end_session`
-- `current`
-- `backtrack`
 - `lookbehind`
-- `advance`
-- `skip`
-- `halt`
+- `backtrack`
 
 ### Examples
 None Provided
