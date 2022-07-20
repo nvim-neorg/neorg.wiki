@@ -10,7 +10,7 @@ choice. To learn more visit the integration module for your engine of choice
 ### Configuration
 `engine`
 : The engine to use for completion.
-  --
+  
   Possible values:
   - [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
   - [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
