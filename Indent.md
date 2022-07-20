@@ -4,24 +4,32 @@ A set of instructions for Neovim to indent Neorg documents.
 ## Overview
 
 ### Configuration
+
 <dl>
 <dt>
 `under-headings`
 </dt>
+
 <dd>
 For any object that can exist under headings
+
   Default value: `function(_, node)`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `under-nestable-detached-modifiers`
 </dt>
+
 <dd>
 For any object that should be indented under a list
+
   Default value: `function(_, node)`
 </dd>
 </dl>
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:

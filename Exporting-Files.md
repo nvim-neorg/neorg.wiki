@@ -21,16 +21,20 @@ It takes 3 arguments:
   (see [configuration](#configuration)).
 
 ### Configuration
+
 <dl>
 <dt>
 `export_dir`
 </dt>
+
 <dd>
 The directory to export to when running `:Neorg export directory`.
 The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+
   Default value: `"<export-dir>/<language>-export"`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -49,8 +53,8 @@ The string can be formatted with the special keys: `<export-dir>` and `<language
 ### Public API
 This segment will detail all of the functions `core.export` exposes. All of these functions reside in the `public` table.
 
-- `get_converter`
 - `export`
+- `get_converter`
 
 ### Examples
 None Provided

@@ -14,36 +14,48 @@ This command requires a date as an argument.
 The date should have to format yyyy-mm-dd.
 
 ### Configuration
+
 <dl>
 <dt>
 `workspace`
 </dt>
+
 <dd>
 which workspace to use for the journal files, default is the current
+
   Default value: `nil`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `journal_folder`
 </dt>
+
 <dd>
 the name for the folder in which the journal files are put
+
   Default value: `"journal"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `strategy`
 </dt>
+
 <dd>
 The strategy to use to create directories
 can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
 a lua string with the format given to `os.date()` or a lua function
 that returns a lua string with the same format.
+
   Default value: `"nested"`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

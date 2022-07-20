@@ -10,25 +10,33 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 
 
 ### Configuration
+
 <dl>
 <dt>
 `close_split_on_jump`
 </dt>
+
 <dd>
 If you use `default_toc_mode = "split"`, you can decide if you want the toc to persist until you close it.
 Else, it'll close automatically when following a link
+
   Default value: `false`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `toc_split_placement`
 </dt>
+
 <dd>
 Where to place the TOC (`"left"`/`"right"`)
+
   Default value: `"left"`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -48,11 +56,11 @@ Where to place the TOC (`"left"`/`"right"`)
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
 - `toqflist`
-- `generate_toc`
-- `follow_link_toc`
-- `find_toc`
 - `close`
 - `display_toc`
+- `follow_link_toc`
+- `generate_toc`
+- `find_toc`
 
 ### Examples
 None Provided

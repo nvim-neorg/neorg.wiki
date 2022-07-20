@@ -20,74 +20,98 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 - `:Neorg gtd views`
 
 ### Configuration
+
 <dl>
 <dt>
 `workspace`
 </dt>
+
 <dd>
 *Required*: Workspace name to use for gtd related lists
+
   Default value: `nil`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `exclude`
 </dt>
+
 <dd>
 You can exclude files or directories from gtd parsing by passing them here (relative file path from workspace root)
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `default_lists`
 </dt>
+
 <dd>
 Default lists used for GTD
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `syntax`
 </dt>
+
 <dd>
 The syntax to use for gtd.
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `displayers`
 </dt>
+
 <dd>
 User configurations for GTD views
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `custom_tag_completion`
 </dt>
+
 <dd>
 Generates custom completion for tags: #contexts,#waiting.for
 Generates it only once, when booting Neorg.
 It gets all tasks and projects, and retrieve all user-created tag values
+
   Default value: `false`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

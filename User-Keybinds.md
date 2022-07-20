@@ -47,54 +47,74 @@ every keybind bit by bit.
 ```
 
 ### Configuration
+
 <dl>
 <dt>
 `default_keybinds`
 </dt>
+
 <dd>
 Use the default keybinds provided in https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua
+
   Default value: `true`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `neorg_leader`
 </dt>
+
 <dd>
 Prefix for some Neorg keybinds
+
   Default value: `"<LocalLeader>"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `hook`
 </dt>
+
 <dd>
 Function to be invoked that allows the user to change their keybinds
+
   Default value: `nil`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `keybind_preset`
 </dt>
+
 <dd>
 The keybind preset to use
+
   Default value: `"neorg"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `keybind_presets`
 </dt>
+
 <dd>
 An array of functions, each one corresponding to a separate preset
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
@@ -119,11 +139,11 @@ An array of functions, each one corresponding to a separate preset
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `bind_all`
-- `request_keys`
-- `register_keybind`
 - `sync`
+- `request_keys`
+- `bind_all`
 - `register_keybinds`
+- `register_keybind`
 
 ### Examples
 #### Create keybinds in your module

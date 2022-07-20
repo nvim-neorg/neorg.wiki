@@ -8,19 +8,23 @@ choice. To learn more visit the integration module for your engine of choice
 (e.g. [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)).
 
 ### Configuration
+
 <dl>
 <dt>
 `engine`
 </dt>
+
 <dd>
 The engine to use for completion.
 
 Possible values:
 - [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
 - [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
+
   Default value: `nil`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua

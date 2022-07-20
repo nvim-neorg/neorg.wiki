@@ -28,56 +28,76 @@ require('neorg').setup {
 To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
 
 ### Configuration
+
 <dl>
 <dt>
 `workspaces`
 </dt>
+
 <dd>
 The list of active workspaces
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `autochdir`
 </dt>
+
 <dd>
 Automatically change the directory to the root of the workspace every time
+
   Default value: `false`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `index`
 </dt>
+
 <dd>
 The name for the index file
+
   Default value: `"index.norg"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `default_workspace`
 </dt>
+
 <dd>
 The default workspace to load into when running `:NeorgStart`
 This is only used whenever Neorg does not remember your previous
 workspace
+
   Default value: `nil`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `open_last_workspace`
 </dt>
+
 <dd>
 Whether to open the last workspace when running `:NeorgStart`
+
   Default value: `true`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -96,23 +116,23 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `sync`
-- `add_workspace`
-- `touch_file`
-- `get_workspace_match`
+- `create_file`
 - `open_workspace`
-- `update_cwd`
-- `set_last_workspace`
+- `get_current_workspace`
+- `get_workspace`
+- `file_exists`
 - `get_workspaces`
 - `get_workspace_names`
-- `open_file`
-- `set_workspace`
-- `create_file`
-- `file_exists`
-- `get_file_bufnr`
 - `get_norg_files`
-- `get_workspace`
-- `get_current_workspace`
+- `set_workspace`
+- `add_workspace`
+- `sync`
+- `touch_file`
+- `get_workspace_match`
+- `open_file`
+- `set_last_workspace`
+- `get_file_bufnr`
+- `update_cwd`
 
 ### Examples
 None Provided

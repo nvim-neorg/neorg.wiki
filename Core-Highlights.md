@@ -8,53 +8,71 @@ Manages your highlight groups with this module.
     Internal: true
 
 ### Configuration
+
 <dl>
 <dt>
 `highlights`
 </dt>
+
 <dd>
 The TS highlights for each Neorg type
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `Begin`
 </dt>
+
 <dd>
 The + tells neorg to link to an existing hl
+
   Default value: `"+TSKeyword"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `End`
 </dt>
+
 <dd>
 Supply any arguments you would to :highlight here
 Example: ["end"] = "guifg=#93042b",
+
   Default value: `"+TSKeyword"`
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `dim`
 </dt>
+
 <dd>
 Where and how to dim TS types
+
   Default Value:
   ```lua
   
   ```
 </dd>
 </dl>
+
+
 <dl>
 <dt>
 `todo_items_match_color`
 </dt>
+
 <dd>
 This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
 When set to `false` the content of TODO items will not be coloured in any special way.
@@ -62,9 +80,11 @@ When set to `"all"` the content of TODO items will directly reflect the colour o
 When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
 When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
 Default value: "cancelled".
+
   Default value: `"cancelled"`
 </dd>
 </dl>
+
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
@@ -83,12 +103,12 @@ Default value: "cancelled".
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
+- `add_highlights`
 - `add_dim`
 - `clear_highlights`
+- `get_attribute`
 - `dim_color`
 - `trigger_highlights`
-- `get_attribute`
-- `add_highlights`
 
 ### Examples
 None Provided
