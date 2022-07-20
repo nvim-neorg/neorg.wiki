@@ -3,8 +3,18 @@ A set of instructions for Neovim to indent Neorg documents.
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+`under-headings`
+: For any object that can exist under headings
+
+  Default value: `function(_, node)`
+
+`under-nestable-detached-modifiers`
+: For any object that should be indented under a list
+
+  Default value: `function(_, node)`
+
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -21,17 +31,9 @@ A set of instructions for Neovim to indent Neorg documents.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports.indent` to your liking.
 
-### Configuration
-`under-headings`
-: For any object that can exist under headings
+---
 
-  Default value: `function(_, node)`
-
-`under-nestable-detached-modifiers`
-: For any object that should be indented under a list
-
-  Default value: `function(_, node)`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.indent` exposes. All of these functions reside in the `public` table.

@@ -5,8 +5,9 @@ Nice helpers for GTD modules.
 
 This module is a set of public functions designed to ease GTD development.
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.gtd.helpers"] = {
@@ -17,16 +18,17 @@ This module is a set of public functions designed to ease GTD development.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.helpers` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.helpers` exposes. All of these functions reside in the `public` table.
 
-- `get_gtd_excluded_files`
-- `is_processed`
-- `get_gtd_files`
 - `state_to_text`
+- `get_gtd_files`
+- `is_processed`
+- `get_gtd_excluded_files`
 
 ### Examples
 None Provided

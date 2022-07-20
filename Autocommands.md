@@ -31,8 +31,9 @@ Upon receiving an event, it will come in this format:
 }
 ```
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -49,8 +50,9 @@ Upon receiving an event, it will come in this format:
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.autocommands` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.autocommands` exposes. All of these functions reside in the `public` table.

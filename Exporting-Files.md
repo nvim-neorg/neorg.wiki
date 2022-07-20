@@ -20,8 +20,14 @@ It takes 3 arguments:
 - `output-dir` (optional) - a custom output directory to use. If not provided will fall back to `config.public.export_dir`
   (see [configuration](#configuration)).
 
-## Usage
-### How to Apply
+### Configuration
+`export_dir`
+: The directory to export to when running `:Neorg export directory`.
+  The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+
+  Default value: `"<export-dir>/<language>-export"`
+
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.export"] = {
@@ -32,13 +38,9 @@ It takes 3 arguments:
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.export` to your liking.
 
-### Configuration
-`export_dir`
-: The directory to export to when running `:Neorg export directory`.
-  The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+---
 
-  Default value: `"<export-dir>/<language>-export"`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.export` exposes. All of these functions reside in the `public` table.

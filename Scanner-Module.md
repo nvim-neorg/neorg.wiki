@@ -3,8 +3,9 @@ This module is an implementation of a scanner that can be used anywhere TS can't
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.scanner"] = {
@@ -15,22 +16,23 @@ This module is an implementation of a scanner that can be used anywhere TS can't
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.scanner` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `initialize_new`
-- `lookbehind`
 - `end_session`
+- `lookahead`
 - `current`
 - `backtrack`
+- `halt`
 - `advance`
 - `skip`
 - `mark_end`
-- `halt`
-- `lookahead`
+- `lookbehind`
+- `initialize_new`
 
 ### Examples
 None Provided

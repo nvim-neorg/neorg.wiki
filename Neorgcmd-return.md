@@ -4,8 +4,9 @@ Return to last location before entering Neorg.
 ## Overview
 Command module for core.neorgcmd designed to return to the last location the user was in before they entered Neorg
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.neorgcmd.commands.return"] = {
@@ -16,8 +17,9 @@ Command module for core.neorgcmd designed to return to the last location the use
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.neorgcmd.commands.return` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.neorgcmd.commands.return` exposes. All of these functions reside in the `public` table.

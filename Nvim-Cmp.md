@@ -16,8 +16,9 @@ sources = {
 },
 ```
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.integrations.nvim-cmp"] = {
@@ -28,8 +29,9 @@ sources = {
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.nvim-cmp` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.integrations.nvim-cmp` exposes. All of these functions reside in the `public` table.

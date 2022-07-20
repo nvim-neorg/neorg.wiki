@@ -7,8 +7,16 @@ Handles interaction for syntax files for code blocks.
     If one needs to edit this module, it is best to talk to me at katawful on GitHub.
     Any edit is assumed to break this module
 
-## Usage
-### How to Apply
+### Configuration
+`performance`
+: note that these come from core.norg.concealer as well
+
+  Default Value:
+  ```lua
+  
+  ```
+
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -25,23 +33,17 @@ Handles interaction for syntax files for code blocks.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.syntax` to your liking.
 
-### Configuration
-`performance`
-: note that these come from core.norg.concealer as well
+---
 
-  Default Value:
-  ```lua
-  
-  ```
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
+- `sync_regex_code_blocks`
 - `check_code_block_type`
 - `trigger_highlight_regex_code_block`
 - `remove_syntax`
-- `sync_regex_code_blocks`
 
 ### Examples
 None Provided

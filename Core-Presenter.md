@@ -3,8 +3,15 @@ Neorg module to create gorgeous presentation slides.
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+`zen_mode`
+: Zen mode plugin to use. Currenly suppported:
+  `zen-mode` (https://github.com/folke/zen-mode.nvim)
+  `truezen` (https://github.com/Pocco81/TrueZen.nvim)
+
+  Default value: `""`
+
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.presenter"] = {
@@ -15,22 +22,17 @@ Neorg module to create gorgeous presentation slides.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.presenter` to your liking.
 
-### Configuration
-`zen_mode`
-: Zen mode plugin to use. Currenly suppported:
-  `zen-mode` (https://github.com/folke/zen-mode.nvim)
-  `truezen` (https://github.com/Pocco81/TrueZen.nvim)
+---
 
-  Default value: `""`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `close`
-- `next_page`
-- `previous_page`
 - `present`
+- `next_page`
+- `close`
+- `previous_page`
 
 ### Examples
 None Provided

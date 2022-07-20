@@ -5,10 +5,18 @@ A wrapper to interface with several different completion engines.
 
 This module is an intermediary between Neorg and the completion engine of your
 choice. To learn more visit the integration module for your engine of choice
-(e.g. `nvim-cmp` or `nvim-compe`).
+(e.g. [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)).
 
-## Usage
-### How to Apply
+### Configuration
+`engine`
+: The engine to use for completion
+  Possible values:
+  - [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
+  - [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
+
+  Default value: `nil`
+
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.norg.completion"] = {
@@ -19,12 +27,9 @@ choice. To learn more visit the integration module for your engine of choice
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.completion` to your liking.
 
-### Configuration
-`engine`
-: We currently support: (`nvim-compe`, `nvim-cmp`)
+---
 
-  Default value: `nil`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.completion` exposes. All of these functions reside in the `public` table.

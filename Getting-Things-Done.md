@@ -19,18 +19,6 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 - `:NeorgStart silent=true`
 - `:Neorg gtd views`
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.gtd.base"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
-
 ### Configuration
 `workspace`
 : *Required*: Workspace name to use for gtd related lists
@@ -76,6 +64,20 @@ Note: If you want to open your GTD views without changing your `pwd`, you can op
 
   Default value: `false`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.gtd.base"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.base` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.base` exposes. All of these functions reside in the `public` table.

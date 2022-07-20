@@ -5,8 +5,9 @@ Gets tasks, projects and useful information for the GTD system.
 
 Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.gtd.queries"] = {
@@ -17,27 +18,28 @@ Custom gtd queries, that respect the neorg GTD specs (`:h neorg-gtd-format`)
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.queries` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
+- `get_end_project`
+- `diff_with_today`
+- `add_metadata`
+- `get_tag`
+- `starting_after_today`
+- `insert`
+- `sort_by`
 - `update`
-- `get_end_document_content`
+- `get_at_cursor`
+- `get`
+- `create`
+- `date_converter`
 - `delete`
 - `modify`
-- `get`
-- `add_metadata`
-- `starting_after_today`
-- `get_tag`
-- `insert`
-- `get_end_project`
-- `sort_by`
-- `date_converter`
-- `diff_with_today`
-- `create`
-- `get_at_cursor`
+- `get_end_document_content`
 
 ### Examples
 #### Get all tasks and projets from buffer

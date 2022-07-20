@@ -9,18 +9,6 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 - `:Neorg toc toqflist` to send the table of contents to your quickfix list
 
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.norg.qol.toc"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.qol.toc` to your liking.
-
 ### Configuration
 `close_split_on_jump`
 : If you use `default_toc_mode = "split"`, you can decide if you want the toc to persist until you close it.
@@ -33,16 +21,30 @@ In order to use this feature, just add a `= TOC` at some place, and call:
 
   Default value: `"left"`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.norg.qol.toc"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.qol.toc` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `close`
-- `follow_link_toc`
-- `find_toc`
 - `toqflist`
 - `display_toc`
+- `follow_link_toc`
+- `find_toc`
 - `generate_toc`
+- `close`
 
 ### Examples
 None Provided

@@ -3,8 +3,9 @@ A set of public functions to help developers create and manage UI (selection pop
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.ui"] = {
@@ -15,23 +16,24 @@ A set of public functions to help developers create and manage UI (selection pop
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.ui` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `create_split`
-- `get_window_size`
 - `create_display`
 - `apply_custom_options`
-- `create_norg_buffer`
 - `create_prompt`
-- `delete_window`
 - `begin_selection`
+- `create_norg_buffer`
+- `delete_window`
 - `apply_buffer_options`
 - `create_vsplit`
 - `invoke_key_in_selection`
+- `create_split`
+- `get_window_size`
 
 ### Examples
 #### Create a selection popup

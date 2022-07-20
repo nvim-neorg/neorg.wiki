@@ -44,18 +44,6 @@ icon = module.private.ordered_concealing.punctuation.parenthesis(
 
 Note: this will produce icons like `1.)`, `2.)`, etc.
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.norg.concealer"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.concealer` to your liking.
-
 ### Configuration
 `icon_preset`
 : Which icon preset to use
@@ -94,21 +82,35 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   Default value: `true`
 
 `conceal`
-: If `true` will conceal the `@code` and `@end` portion of the code
+: If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
   block.
 
   Default value: `true`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.norg.concealer"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.concealer` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `get_old_extmarks`
-- `foldtext`
-- `toggle_concealer`
 - `trigger_code_block_highlights`
 - `trigger_icons`
 - `_set_extmark`
+- `toggle_concealer`
+- `foldtext`
+- `get_old_extmarks`
 
 ### Examples
 None Provided

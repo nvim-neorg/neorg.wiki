@@ -4,8 +4,9 @@ Load a new module dynamically.
 ## Overview
 After loading the module run `:Neorg module load <module_path>` to dynamically load in a new module.
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.neorgcmd.commands.module.load"] = {
@@ -16,8 +17,9 @@ After loading the module run `:Neorg module load <module_path>` to dynamically l
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.neorgcmd.commands.module.load` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.neorgcmd.commands.module.load` exposes. All of these functions reside in the `public` table.

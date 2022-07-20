@@ -7,18 +7,6 @@ Manages your highlight groups with this module.
     Summary: Manages your highlight groups with this module.
     Internal: true
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.highlights"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.highlights` to your liking.
-
 ### Configuration
 `highlights`
 : The TS highlights for each Neorg type
@@ -57,15 +45,29 @@ Manages your highlight groups with this module.
 
   Default value: `"cancelled"`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.highlights"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.highlights` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
+- `add_dim`
+- `clear_highlights`
 - `dim_color`
 - `trigger_highlights`
 - `get_attribute`
-- `add_dim`
-- `clear_highlights`
 - `add_highlights`
 
 ### Examples

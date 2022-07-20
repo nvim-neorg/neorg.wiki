@@ -11,8 +11,18 @@ Modes are a way of isolating different parts of Neorg based on the current mode.
 If `core.neorgcmd` is loaded, `core.mode.public.add_mode()` also updates the autocompletion for the :Neorg mode command,
 which can be used by the user to switch modes.
 
-## Usage
-### How to Apply
+### Configuration
+`current_mode`
+: Stores the current mode
+
+  Default value: `"norg"`
+
+`previous_mode`
+: Stores the previous mode
+
+  Default value: `"norg"`
+
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -29,27 +39,19 @@ which can be used by the user to switch modes.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.mode` to your liking.
 
-### Configuration
-`current_mode`
-: Stores the current mode
+---
 
-  Default value: `"norg"`
-
-`previous_mode`
-: Stores the previous mode
-
-  Default value: `"norg"`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
 - `set_mode`
 - `set_previous_mode`
-- `add_mode`
 - `get_previous_mode`
 - `get_mode`
 - `get_modes`
+- `add_mode`
 
 ### Examples
 None Provided

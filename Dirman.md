@@ -27,18 +27,6 @@ require('neorg').setup {
 
 To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.norg.dirman"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.dirman` to your liking.
-
 ### Configuration
 `workspaces`
 : The list of active workspaces
@@ -70,27 +58,41 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 
   Default value: `true`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.norg.dirman"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.dirman` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `create_file`
 - `add_workspace`
-- `file_exists`
-- `get_file_bufnr`
-- `get_norg_files`
-- `update_cwd`
-- `touch_file`
-- `open_workspace`
-- `set_workspace`
-- `get_current_workspace`
 - `get_workspace`
 - `get_workspace_match`
-- `get_workspaces`
-- `get_workspace_names`
-- `sync`
+- `update_cwd`
+- `set_workspace`
+- `open_workspace`
 - `set_last_workspace`
+- `get_workspaces`
+- `sync`
+- `file_exists`
+- `get_file_bufnr`
+- `get_workspace_names`
 - `open_file`
+- `get_norg_files`
+- `create_file`
+- `touch_file`
+- `get_current_workspace`
 
 ### Examples
 None Provided

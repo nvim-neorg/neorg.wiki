@@ -3,8 +3,13 @@ Deals with storing persistent data across Neorg sessions.
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+`path`
+: Full path to store data (saved in mpack data format)
+
+  Default value: `vim.fn.stdpath("data") .. "/neorg.mpack"`
+
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -21,20 +26,17 @@ Deals with storing persistent data across Neorg sessions.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.storage` to your liking.
 
-### Configuration
-`path`
-: Full path to store data (saved in mpack data format)
+---
 
-  Default value: `vim.fn.stdpath("data") .. "/neorg.mpack"`
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `sync`
 - `flush`
-- `retrieve`
 - `remove`
+- `retrieve`
+- `sync`
 - `store`
 
 ### Examples

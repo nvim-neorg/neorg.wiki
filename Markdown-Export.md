@@ -6,18 +6,6 @@ This module exists as an interface for `core.export` to export `.norg` files to 
 As a user the only reason you would ever have to touch this module is to configure *how* you'd
 like your markdown to be exported (i.e. do you want to support certain extensions during the export).
 
-## Usage
-### How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.export.markdown"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.export.markdown` to your liking.
-
 ### Configuration
 `extensions`
 : Any extensions you may want to use when exporting to markdown. By
@@ -58,6 +46,20 @@ like your markdown to be exported (i.e. do you want to support certain extension
 
   Default value: `"md"`
 
+## How to Apply
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.export.markdown"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.export.markdown` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.export.markdown` exposes. All of these functions reside in the `public` table.

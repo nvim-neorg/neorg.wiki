@@ -3,8 +3,8 @@ Handles the displaying of Neorg news and other forms of media in a popup.
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -21,13 +21,15 @@ Handles the displaying of Neorg news and other forms of media in a popup.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.news` to your liking.
 
-### Configuration
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.news` exposes. All of these functions reside in the `public` table.
 
-- `get_content`
 - `create_display`
+- `get_content`
 
 ### Examples
 None Provided

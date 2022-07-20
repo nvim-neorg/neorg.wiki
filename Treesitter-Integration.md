@@ -3,24 +3,6 @@ A module designed to integrate TreeSitter into Neorg.
 
 ## Overview
 
-## Usage
-### How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.integrations.treesitter"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.treesitter` to your liking.
-
 ### Configuration
 `configure_parsers`
 : If true will auto-configure the parsers to use the recommended setup.
@@ -42,25 +24,45 @@ A module designed to integrate TreeSitter into Neorg.
   
   ```
 
+## How to Apply
+- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
+  You can load the module with:
+  ```lua
+  ["core.defaults"] = {},
+  ```
+  In your Neorg setup.
+- To manually load the module, place this code in your Neorg setup:
+  ```lua
+  ["core.integrations.treesitter"] = {
+     config = { -- Note that this table is optional and doesn't need to be provided
+         -- Configuration here
+     }
+  }
+  ```
+  Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.treesitter` to your liking.
+
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `tree_map_rec`
-- `find_parent`
-- `get_first_node_recursive`
-- `get_tag_info`
-- `get_document_metadata`
-- `get_ts_utils`
-- `get_node_text`
-- `get_first_node`
 - `goto_next_heading`
 - `get_node_range`
-- `get_all_nodes`
+- `tree_map_rec`
 - `get_document_root`
 - `goto_previous_heading`
-- `get_first_node_on_line`
 - `tree_map`
+- `get_document_metadata`
+- `get_tag_info`
+- `get_first_node_recursive`
+- `get_first_node`
+- `get_ts_utils`
+- `get_all_nodes`
+- `find_parent`
+- `get_node_text`
+- `get_first_node_on_line`
 
 ### Examples
 None Provided

@@ -5,8 +5,9 @@ Nicely displays GTD related information.
 
 This module is like a sub-module for `core.gtd.base`, exposing public functions to display nicely aggregated stuff like tasks and projects.
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.gtd.ui"] = {
@@ -17,29 +18,30 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.gtd.ui` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
 - `display_unclarified`
+- `edit_task`
 - `display_waiting_for`
 - `get_data_for_views`
 - `edit_task_at_cursor`
-- `show_views_popup`
-- `display_today_tasks`
-- `edit_task`
+- `show_capture_popup`
+- `display_contexts`
+- `display_someday`
+- `get_callback`
+- `percent`
 - `display_weekly_summary`
 - `percent_string`
 - `display_all_tasks`
 - `display_projects`
 - `display_messages`
-- `show_capture_popup`
-- `get_callback`
-- `display_contexts`
-- `percent`
-- `display_someday`
+- `show_views_popup`
+- `display_today_tasks`
 
 ### Examples
 None Provided

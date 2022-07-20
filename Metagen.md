@@ -3,8 +3,31 @@ A Neorg module for generating document metadata automatically.
 
 ## Overview
 
-## Usage
-### How to Apply
+### Configuration
+`type`
+: One of "none" or "auto"
+
+  Default value: `"none"`
+
+`tab`
+: How to generate a tabulation inside the `https://github.com/nvim-neorg/neorg/wiki/` tag
+
+  Default value: `""`
+
+`delimiter`
+: Custom delimiter between tag and value
+
+  Default value: `": "`
+
+`template`
+: Custom template to use for generating content inside `https://github.com/nvim-neorg/neorg/wiki/` tag
+
+  Default Value:
+  ```lua
+  
+  ```
+
+## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
   You can load the module with:
   ```lua
@@ -21,37 +44,16 @@ A Neorg module for generating document metadata automatically.
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports.metagen` to your liking.
 
-### Configuration
-`type`
-: One of "none" or "auto"
+---
 
-  Default value: `"none"`
-
-`tab`
-: How to generate a tabulation inside the `@document.meta` tag
-
-  Default value: `""`
-
-`delimiter`
-: Custom delimiter between tag and value
-
-  Default value: `": "`
-
-`template`
-: Custom template to use for generating content inside `@document.meta` tag
-
-  Default Value:
-  ```lua
-  
-  ```
-
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
+- `inject_metadata`
 - `is_metadata_present`
 - `construct_metadata`
-- `inject_metadata`
 
 ### Examples
 None Provided

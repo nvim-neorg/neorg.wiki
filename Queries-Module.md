@@ -4,8 +4,9 @@ TS wrapper in order to fetch nodes using a custom table.
 ## Overview
 This module uses tree-like tables in order to fetch useful informations from a TS tree.
 
-## Usage
-### How to Apply
+### Configuration
+This module exposes no customization options.
+## How to Apply
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.queries.native"] = {
@@ -16,26 +17,27 @@ This module uses tree-like tables in order to fetch useful informations from a T
   ```
   Consult the [configuration](#Configuration) section to see how you can configure `core.queries.native` to your liking.
 
-### Configuration
-This module exposes no customization options.
+---
+
+# Technical Information
 ## Developer Usage
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
 - `apply_temp_changes`
-- `query_from_tree`
 - `extract_nodes`
-- `query_nodes_from_buf`
-- `get_temp_buf`
-- `delete_content`
+- `query_from_tree`
 - `find_parent_node`
+- `delete_content`
+- `get_temp_buf`
+- `query_nodes_from_buf`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
 ```lua
 local buf = 1 -- The buffer to query informations
 
---- @type core.queries.native.tree_node[]
+--- https://github.com/nvim-neorg/neorg/wiki/ core.queries.native.tree_node[]
 local tree = {
     {
         query = { "first", "document_content" },
