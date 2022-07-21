@@ -114,8 +114,8 @@ It gets all tasks and projects, and retrieve all user-created tag values
 
 ## Keybinds
 - `core.gtd.base.views`
-- `core.gtd.base.edit`
 - `core.gtd.base.capture`
+- `core.gtd.base.edit`
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:

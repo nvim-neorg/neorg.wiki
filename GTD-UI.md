@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
+- `core.gtd.ui.close`
 - `core.gtd.ui.edit_task`
 - `core.gtd.ui.details`
 - `core.gtd.ui.goto_task`
-- `core.gtd.ui.close`
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,23 +31,23 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_unclarified`
-- `get_data_for_views`
-- `edit_task_at_cursor`
 - `show_capture_popup`
 - `show_views_popup`
+- `edit_task`
+- `display_unclarified`
+- `display_today_tasks`
 - `display_waiting_for`
 - `percent`
+- `get_callback`
 - `display_someday`
 - `display_contexts`
 - `display_weekly_summary`
 - `percent_string`
 - `display_all_tasks`
+- `get_data_for_views`
 - `display_projects`
-- `edit_task`
-- `display_today_tasks`
-- `get_callback`
 - `display_messages`
+- `edit_task_at_cursor`
 
 ### Examples
 None Provided
