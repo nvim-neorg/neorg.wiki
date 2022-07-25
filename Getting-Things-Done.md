@@ -113,8 +113,8 @@ It gets all tasks and projects, and retrieve all user-created tag values
 </dl>
 
 ## Keybinds
-- `core.gtd.base.views`
 - `core.gtd.base.capture`
+- `core.gtd.base.views`
 - `core.gtd.base.edit`
 
 ## How to Apply
