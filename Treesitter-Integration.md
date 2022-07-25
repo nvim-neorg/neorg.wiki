@@ -49,8 +49,8 @@ If you want to tweak your parser configs you can do so here.
 </dl>
 
 ## Keybinds
-- [`k`](#TODO) - Move to the previous heading in the document
-- [`j`](#TODO) - Move to the next heading in the document
+- [`j`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L74) - Move to the next heading in the document
+- [`k`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L77) - Move to the previous heading in the document
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -77,20 +77,20 @@ If you want to tweak your parser configs you can do so here.
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
 - `get_first_node`
-- `goto_next_heading`
 - `get_ts_utils`
-- `get_tag_info`
+- `get_first_node_recursive`
+- `goto_previous_heading`
 - `find_parent`
-- `get_first_node_on_line`
+- `get_node_text`
+- `get_all_nodes`
+- `get_tag_info`
 - `tree_map`
 - `get_document_root`
 - `tree_map_rec`
-- `get_all_nodes`
-- `get_node_text`
-- `get_document_metadata`
+- `goto_next_heading`
 - `get_node_range`
-- `get_first_node_recursive`
-- `goto_previous_heading`
+- `get_document_metadata`
+- `get_first_node_on_line`
 
 ### Examples
 None Provided

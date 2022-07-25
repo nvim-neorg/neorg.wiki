@@ -26,15 +26,15 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
-- `lookbehind`
+- `current`
 - `backtrack`
-- `lookahead`
 - `skip`
+- `lookahead`
 - `halt`
 - `mark_end`
-- `current`
-- `initialize_new`
+- `lookbehind`
 - `advance`
+- `initialize_new`
 - `end_session`
 
 ### Examples

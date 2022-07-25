@@ -21,8 +21,8 @@ List of strings specifying which filetypes to open in an external application
 </dl>
 
 ## Keybinds
-- [`<CR>`](#TODO) | _escape_ - Hop to the destination of the link under the cursor
-- [`<M-CR>`](#TODO) (with "vsplit") - Same as `<CR>`, except opens the destination in a vertical split
+- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L60) | _escape_ - Hop to the destination of the link under the cursor
+- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L63) (with "vsplit") - Same as `<CR>`, except opens the destination in a vertical split
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -48,12 +48,12 @@ List of strings specifying which filetypes to open in an external application
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `extract_link_node`
 - `follow_link`
+- `locate_link_target`
+- `extract_link_node`
 - `locate_anchor_declaration_target`
 - `lookahead_link_node`
 - `parse_link`
-- `locate_link_target`
 
 ### Examples
 None Provided
