@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`e`](#TODO) - Keys for closing the current display
+- [`e`](#TODO) - *No description*
 - [`<Tab>`](#TODO) - *No description*
-- [`<CR>`](#TODO) - Hop to the target of the TOC link
-- [`<Esc>`](#TODO) - Closes the TOC split
+- [`<CR>`](#TODO) - Keys for closing the current display
+- [`<Esc>`](#TODO) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,23 +31,23 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_unclarified`
-- `edit_task`
-- `display_waiting_for`
-- `display_someday`
-- `display_messages`
 - `get_data_for_views`
-- `display_all_tasks`
-- `show_capture_popup`
+- `display_messages`
+- `display_contexts`
+- `display_someday`
+- `percent`
 - `display_weekly_summary`
 - `percent_string`
-- `get_callback`
+- `display_all_tasks`
 - `display_projects`
-- `display_today_tasks`
-- `display_contexts`
+- `show_capture_popup`
 - `show_views_popup`
+- `display_unclarified`
 - `edit_task_at_cursor`
-- `percent`
+- `display_today_tasks`
+- `get_callback`
+- `display_waiting_for`
+- `edit_task`
 
 ### Examples
 None Provided

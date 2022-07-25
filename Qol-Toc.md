@@ -38,8 +38,8 @@ Where to place the TOC (`"left"`/`"right"`)
 </dl>
 
 ## Keybinds
-- [`<Esc>`](#TODO) - Move to the previous heading in the document
-- [`<CR>`](#TODO) - Same as `<CR>`, except opens the destination in a vertical split
+- [`<Esc>`](#TODO) - Closes the TOC split
+- [`<CR>`](#TODO) - Hop to the target of the TOC link
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -59,12 +59,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `display_toc`
-- `follow_link_toc`
-- `find_toc`
-- `close`
 - `toqflist`
+- `display_toc`
 - `generate_toc`
+- `follow_link_toc`
+- `close`
+- `find_toc`
 
 ### Examples
 None Provided

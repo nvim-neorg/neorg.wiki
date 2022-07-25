@@ -30,14 +30,14 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
-- [`<C-Space>`](#TODO) | _**T**ask **C**apture_ - Marks the task under the cursor as "recurring"
-- [`gtd`](#TODO) | _mark **T**ask as **D**one_ - Marks the task under the cursor as "undone"
-- [`gti`](#TODO) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "cancelled"
-- [`gth`](#TODO) | _mark **T**ask as on **H**old_ - Marks the task under the cursor as "pending"
-- [`gtr`](#TODO) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "on_hold"
-- [`gtu`](#TODO) | _mark **T**ask as **U**ndone_ - Bind keys in normal mode
-- [`gtc`](#TODO) | _mark **T**ask as **C**ancelled_ - Marks the task under the cursor as "done"
-- [`gtp`](#TODO) | _mark **T**ask as **P**ending_ - > Keys for managing TODO items
+- [`gti`](#TODO) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "important"
+- [`gtr`](#TODO) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "recurring"
+- [`<C-Space>`](#TODO) | _**T**ask **C**apture_ - Switches the task under the cursor between a select few states
+- [`gtc`](#TODO) | _mark **T**ask as **C**ancelled_ - Marks the task under the cursor as "cancelled"
+- [`gtu`](#TODO) | _mark **T**ask as **U**ndone_ - Marks the task under the cursor as "undone"
+- [`gth`](#TODO) | _mark **T**ask as on **H**old_ - Marks the task under the cursor as "on_hold"
+- [`gtp`](#TODO) | _mark **T**ask as **P**ending_ - Marks the task under the cursor as "pending"
+- [`gtd`](#TODO) | _mark **T**ask as **D**one_ - Marks the task under the cursor as "done"
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -63,10 +63,10 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_todo_item_type`
-- `update_parent`
-- `make_all`
 - `get_list_item_from_cursor`
+- `make_all`
+- `update_parent`
+- `get_todo_item_type`
 
 ### Examples
 None Provided

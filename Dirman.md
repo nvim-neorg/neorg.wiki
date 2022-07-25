@@ -99,7 +99,7 @@ Whether to open the last workspace when running `:NeorgStart`
 </dl>
 
 ## Keybinds
-- [`<NeorgLeader> + nn`](#TODO) | _**Q**uit_ - Captures a task
+- [`<NeorgLeader> + nn`](#TODO) | _**Q**uit_ - Creates a new .norg file to take notes in
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -119,23 +119,23 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_norg_files`
-- `add_workspace`
-- `create_file`
-- `sync`
-- `update_cwd`
-- `set_workspace`
-- `get_workspace`
-- `open_workspace`
-- `open_file`
-- `get_file_bufnr`
-- `set_last_workspace`
-- `get_current_workspace`
 - `touch_file`
+- `update_cwd`
+- `get_current_workspace`
+- `get_workspace`
+- `set_workspace`
+- `open_workspace`
+- `set_last_workspace`
 - `file_exists`
-- `get_workspaces`
+- `get_file_bufnr`
 - `get_workspace_names`
+- `create_file`
+- `add_workspace`
+- `sync`
+- `open_file`
 - `get_workspace_match`
+- `get_workspaces`
+- `get_norg_files`
 
 ### Examples
 None Provided

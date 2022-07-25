@@ -49,8 +49,8 @@ If you want to tweak your parser configs you can do so here.
 </dl>
 
 ## Keybinds
-- [`j`](#TODO) - Creates a new .norg file to take notes in
-- [`k`](#TODO) - Hop to the destination of the link under the cursor
+- [`k`](#TODO) - Move to the previous heading in the document
+- [`j`](#TODO) - Move to the next heading in the document
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -76,21 +76,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `tree_map_rec`
-- `get_document_root`
 - `get_first_node`
-- `tree_map`
-- `get_tag_info`
-- `get_first_node_on_line`
-- `goto_previous_heading`
-- `get_node_range`
-- `get_all_nodes`
-- `get_first_node_recursive`
+- `goto_next_heading`
 - `get_ts_utils`
+- `get_tag_info`
+- `find_parent`
+- `get_first_node_on_line`
+- `tree_map`
+- `get_document_root`
+- `tree_map_rec`
+- `get_all_nodes`
 - `get_node_text`
 - `get_document_metadata`
-- `goto_next_heading`
-- `find_parent`
+- `get_node_range`
+- `get_first_node_recursive`
+- `goto_previous_heading`
 
 ### Examples
 None Provided
