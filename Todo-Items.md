@@ -30,14 +30,14 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
-- `core.norg.qol.todo_items.todo.task_undone`
-- `core.norg.qol.todo_items.todo.task_pending`
-- `core.norg.qol.todo_items.todo.task_done`
-- `core.norg.qol.todo_items.todo.task_on_hold`
-- `core.norg.qol.todo_items.todo.task_cancelled`
-- `core.norg.qol.todo_items.todo.task_recurring`
-- `core.norg.qol.todo_items.todo.task_important`
-- `core.norg.qol.todo_items.todo.task_cycle`
+- [`gtu`](#TODO)/`mark Task as Undone` - Bind keys in normal mode
+- [`gtr`](#TODO)/`mark Task as Recurring` - Marks the task under the cursor as "on_hold"
+- [`gth`](#TODO)/`mark Task as on Hold` - Marks the task under the cursor as "pending"
+- [`gtd`](#TODO)/`mark Task as Done` - Marks the task under the cursor as "undone"
+- [`gti`](#TODO)/`mark Task as Important` - Marks the task under the cursor as "cancelled"
+- [`<C-Space>`](#TODO)/`Task Capture` - Marks the task under the cursor as "recurring"
+- [`gtp`](#TODO)/`mark Task as Pending` - > Keys for managing TODO items
+- [`gtc`](#TODO)/`mark Task as Cancelled` - Marks the task under the cursor as "done"
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -64,9 +64,9 @@ The order of cycling between todo items
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
 - `get_list_item_from_cursor`
-- `get_todo_item_type`
 - `make_all`
 - `update_parent`
+- `get_todo_item_type`
 
 ### Examples
 None Provided

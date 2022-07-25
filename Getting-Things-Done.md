@@ -113,9 +113,9 @@ It gets all tasks and projects, and retrieve all user-created tag values
 </dl>
 
 ## Keybinds
-- `core.gtd.base.capture`
-- `core.gtd.base.views`
-- `core.gtd.base.edit`
+- [`<NeorgLeader> + tv`](#TODO)/`Task Edit` - Switches the task under the cursor between a select few states
+- [`<NeorgLeader> + tc`](#TODO)/`Task View` - Marks the task under the cursor as "important"
+- [`<NeorgLeader> + te`](#TODO)/`New Note` - > Keys for managing GTD
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:

@@ -20,7 +20,9 @@ Zen mode plugin to use. Currenly suppported:
 </dl>
 
 ## Keybinds
-This module defines no keybinds.
+- [`l`](#TODO) - *No description*
+- [`h`](#TODO) - *No description*
+- [`q`](#TODO) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -40,10 +42,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `previous_page`
 - `next_page`
-- `present`
 - `close`
+- `present`
+- `previous_page`
 
 ### Examples
 None Provided
