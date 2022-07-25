@@ -20,9 +20,9 @@ Zen mode plugin to use. Currenly suppported:
 </dl>
 
 ## Keybinds
-- [`l`](#TODO) - *No description*
 - [`h`](#TODO) - *No description*
 - [`q`](#TODO) - *No description*
+- [`l`](#TODO) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -43,9 +43,9 @@ Zen mode plugin to use. Currenly suppported:
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
 - `next_page`
+- `previous_page`
 - `close`
 - `present`
-- `previous_page`
 
 ### Examples
 None Provided

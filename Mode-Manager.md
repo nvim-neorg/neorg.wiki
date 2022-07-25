@@ -65,12 +65,12 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `get_modes`
 - `add_mode`
 - `set_mode`
+- `get_mode`
 - `set_previous_mode`
 - `get_previous_mode`
-- `get_mode`
+- `get_modes`
 
 ### Examples
 None Provided

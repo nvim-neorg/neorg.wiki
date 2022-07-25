@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`<CR>`](#TODO) - Hop to the target of the TOC link
-- [`<Esc>`](#TODO) - Closes the TOC split
 - [`e`](#TODO) - Keys for closing the current display
 - [`<Tab>`](#TODO) - *No description*
+- [`<CR>`](#TODO) - Hop to the target of the TOC link
+- [`<Esc>`](#TODO) - Closes the TOC split
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -33,21 +33,21 @@ This segment will detail all of the functions `core.gtd.ui` exposes. All of thes
 
 - `display_unclarified`
 - `edit_task`
-- `get_data_for_views`
-- `edit_task_at_cursor`
-- `get_callback`
 - `display_waiting_for`
-- `display_contexts`
-- `display_all_tasks`
-- `percent`
-- `show_capture_popup`
-- `display_today_tasks`
-- `percent_string`
-- `display_messages`
-- `show_views_popup`
-- `display_projects`
-- `display_weekly_summary`
 - `display_someday`
+- `display_messages`
+- `get_data_for_views`
+- `display_all_tasks`
+- `show_capture_popup`
+- `display_weekly_summary`
+- `percent_string`
+- `get_callback`
+- `display_projects`
+- `display_today_tasks`
+- `display_contexts`
+- `show_views_popup`
+- `edit_task_at_cursor`
+- `percent`
 
 ### Examples
 None Provided

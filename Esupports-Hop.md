@@ -21,7 +21,7 @@ List of strings specifying which filetypes to open in an external application
 </dl>
 
 ## Keybinds
-- [`<CR>`](#TODO)/`Escape` - Short for "task views", show a view selection menu
+- [`<CR>`](#TODO) | _**E**scape_ - Short for "task views", show a view selection menu
 - [`<M-CR>`](#TODO) (with "vsplit") - Short for "task edit", lets you edit a task
 
 ## How to Apply
@@ -48,12 +48,12 @@ List of strings specifying which filetypes to open in an external application
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `locate_anchor_declaration_target`
 - `lookahead_link_node`
 - `parse_link`
-- `extract_link_node`
 - `follow_link`
 - `locate_link_target`
+- `extract_link_node`
+- `locate_anchor_declaration_target`
 
 ### Examples
 None Provided
