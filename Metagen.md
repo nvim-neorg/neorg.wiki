@@ -11,7 +11,10 @@ type
 </dt>
 
 <dd>
-One of "none" or "auto"
+One of "none", "auto" or "empty"
+- None generates no metadata
+- Auto generates metadata if it is not present
+- Empty generates metadata only for new files/buffers.
 
   Default value: `"none"`
 </dd>
