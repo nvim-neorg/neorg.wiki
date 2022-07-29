@@ -159,9 +159,9 @@ This segment will detail all of the functions `core.norg.concealer` exposes. All
 - `trigger_code_block_highlights`
 - `trigger_icons`
 - `toggle_concealer`
-- `_set_extmark`
 - `get_old_extmarks`
 - `foldtext`
+- `_set_extmark`
 
 ### Examples
 None Provided
