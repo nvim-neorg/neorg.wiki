@@ -143,11 +143,28 @@ within the code block.
 
 <dl>
 <dt>
+padding
+</dt>
+
+<dd>
+Additional padding to apply to either the left or the right.
+Making these values negative is undefined behaviour (it may work, but
+it's not officially supported).
+
+  Default Value:
+  ```lua
+  
+  ```
+</dd>
+</dl>
+
+
+<dl>
+<dt>
 conceal
 </dt>
 
 <dd>
-TODO: Add left-padding
 If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
 block.
 
@@ -176,10 +193,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `foldtext`
-- `_set_extmark`
-- `trigger_icons`
 - `trigger_code_block_highlights`
+- `_set_extmark`
+- `foldtext`
+- `trigger_icons`
 - `get_old_extmarks`
 - `toggle_concealer`
 

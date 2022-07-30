@@ -30,19 +30,19 @@ This segment will detail all of the functions `core.gtd.queries` exposes. All of
 
 - `modify`
 - `update`
-- `delete`
 - `starting_after_today`
-- `create`
+- `get_end_document_content`
+- `sort_by`
+- `diff_with_today`
+- `delete`
 - `insert`
+- `date_converter`
 - `get_tag`
 - `add_metadata`
 - `get`
-- `sort_by`
-- `diff_with_today`
-- `get_end_document_content`
-- `get_end_project`
+- `create`
 - `get_at_cursor`
-- `date_converter`
+- `get_end_project`
 
 ### Examples
 #### Get all tasks and projets from buffer
