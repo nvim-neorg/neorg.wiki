@@ -113,9 +113,9 @@ It gets all tasks and projects, and retrieve all user-created tag values
 </dl>
 
 ## Keybinds
-- [`<NeorgLeader> + tv`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L49) | _**T**ask **E**dit_ - Short for "task views", show a view selection menu
 - [`<NeorgLeader> + tc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L45) | _**T**ask **V**iew_ - Captures a task
 - [`<NeorgLeader> + te`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L53) | _**N**ew **N**ote_ - Short for "task edit", lets you edit a task
+- [`<NeorgLeader> + tv`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L49) | _**T**ask **E**dit_ - Short for "task views", show a view selection menu
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:

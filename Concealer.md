@@ -124,10 +124,30 @@ else the whole code block will be dimmed.
 
 <dl>
 <dt>
+width
+</dt>
+
+<dd>
+The width to use for code block backgrounds.
+
+When set to `fullwidth` (the default), will create a background
+that spans the width of the buffer.
+
+When set to `content`, will only span as far as the longest line
+within the code block.
+
+  Default value: `"fullwidth"`
+</dd>
+</dl>
+
+
+<dl>
+<dt>
 conceal
 </dt>
 
 <dd>
+TODO: Add left-padding
 If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
 block.
 
@@ -156,12 +176,12 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_code_block_highlights`
-- `trigger_icons`
-- `toggle_concealer`
-- `get_old_extmarks`
 - `foldtext`
 - `_set_extmark`
+- `trigger_icons`
+- `trigger_code_block_highlights`
+- `get_old_extmarks`
+- `toggle_concealer`
 
 ### Examples
 None Provided
