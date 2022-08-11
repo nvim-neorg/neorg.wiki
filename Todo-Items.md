@@ -30,13 +30,13 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
-- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "recurring"
-- [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) | _mark **T**ask as **P**ending_ - Marks the task under the cursor as "pending"
-- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) | _mark **T**ask as **D**one_ - Marks the task under the cursor as "done"
-- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) | _**T**ask **C**apture_ - Switches the task under the cursor between a select few states
 - [`gth`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L26) | _mark **T**ask as on **H**old_ - Marks the task under the cursor as "on_hold"
-- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "important"
+- [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) | _mark **T**ask as **P**ending_ - Marks the task under the cursor as "pending"
 - [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) | _mark **T**ask as **C**ancelled_ - Marks the task under the cursor as "cancelled"
+- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) | _**T**ask **C**apture_ - Switches the task under the cursor between a select few states
+- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "recurring"
+- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "important"
+- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) | _mark **T**ask as **D**one_ - Marks the task under the cursor as "done"
 - [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) | _mark **T**ask as **U**ndone_ - Marks the task under the cursor as "undone"
 
 ## How to Apply
