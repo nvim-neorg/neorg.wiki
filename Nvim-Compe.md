@@ -28,11 +28,11 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.integrations.nvim-compe` exposes. All of these functions reside in the `public` table.
 
+- `complete`
 - `create_source`
+- `confirm`
 - `create_abstracted_context`
 - `determine`
-- `complete`
-- `confirm`
 
 ### Examples
 None Provided
