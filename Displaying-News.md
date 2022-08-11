@@ -31,16 +31,16 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.news` exposes. All of these functions reside in the `public` table.
 
-- `get_content`
 - `create_display`
+- `get_content`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.11**.
-The current Neorg version is **0.0.11**.
+This module supports at least version **0.0.12**.
+The current Neorg version is **0.0.12**.
 
 ### Imports
 This module does not import any other files.

@@ -65,12 +65,12 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.mode` exposes. All of these functions reside in the `public` table.
 
-- `set_mode`
 - `set_previous_mode`
-- `get_previous_mode`
-- `get_modes`
 - `add_mode`
 - `get_mode`
+- `get_modes`
+- `get_previous_mode`
+- `set_mode`
 
 ### Examples
 None Provided
@@ -78,7 +78,7 @@ None Provided
 ## Extra Info
 ### Version
 This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.11**.
+The current Neorg version is **0.0.12**.
 
 ### Imports
 This module does not import any other files.

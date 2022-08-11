@@ -49,19 +49,19 @@ List of strings specifying which filetypes to open in an external application
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
 - `extract_link_node`
-- `follow_link`
 - `parse_link`
-- `locate_anchor_declaration_target`
-- `locate_link_target`
 - `lookahead_link_node`
+- `locate_link_target`
+- `follow_link`
+- `locate_anchor_declaration_target`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.11**.
-The current Neorg version is **0.0.11**.
+This module supports at least version **0.0.12**.
+The current Neorg version is **0.0.12**.
 
 ### Imports
 This module does not import any other files.

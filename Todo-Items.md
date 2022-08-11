@@ -31,13 +31,13 @@ The order of cycling between todo items
 
 ## Keybinds
 - [`gth`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L26) | _mark **T**ask as on **H**old_ - Marks the task under the cursor as "on_hold"
-- [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) | _mark **T**ask as **P**ending_ - Marks the task under the cursor as "pending"
-- [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) | _mark **T**ask as **C**ancelled_ - Marks the task under the cursor as "cancelled"
-- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) | _**T**ask **C**apture_ - Switches the task under the cursor between a select few states
-- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "recurring"
-- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "important"
 - [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) | _mark **T**ask as **D**one_ - Marks the task under the cursor as "done"
+- [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) | _mark **T**ask as **C**ancelled_ - Marks the task under the cursor as "cancelled"
+- [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) | _mark **T**ask as **P**ending_ - Marks the task under the cursor as "pending"
+- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) | _mark **T**ask as **R**ecurring_ - Marks the task under the cursor as "recurring"
 - [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) | _mark **T**ask as **U**ndone_ - Marks the task under the cursor as "undone"
+- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) | _mark **T**ask as **I**mportant_ - Marks the task under the cursor as "important"
+- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) | _**T**ask **C**apture_ - Switches the task under the cursor between a select few states
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -63,18 +63,18 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_list_item_from_cursor`
-- `make_all`
 - `update_parent`
 - `get_todo_item_type`
+- `get_list_item_from_cursor`
+- `make_all`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.11**.
-The current Neorg version is **0.0.11**.
+This module supports at least version **0.0.12**.
+The current Neorg version is **0.0.12**.
 
 ### Imports
 This module does not import any other files.
