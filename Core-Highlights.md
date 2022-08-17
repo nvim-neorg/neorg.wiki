@@ -106,8 +106,8 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `add_dim`
 - `clear_highlights`
+- `add_dim`
 - `dim_color`
 - `trigger_highlights`
 - `get_attribute`
