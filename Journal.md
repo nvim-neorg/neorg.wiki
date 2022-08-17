@@ -3,7 +3,7 @@ Easily create files for a journal.
 
 ## Overview
 How to use this module:
-This module creates four commands.
+This module creates five commands.
 - `:Neorg journal today`
 - `:Neorg journal yesterday`
 - `:Neorg journal tomorrow`
@@ -12,6 +12,9 @@ With this commands you can open the config files for the dates.
 - `Neorg journal custom`
 This command requires a date as an argument.
 The date should have to format yyyy-mm-dd.
+
+- `:Neorg journal template`
+This command creates a template file which will be used whenever a new journal entry is created.
 
 ## Configuration
 
@@ -53,6 +56,32 @@ a lua string with the format given to `os.date()` or a lua function
 that returns a lua string with the same format.
 
   Default value: `"nested"`
+</dd>
+</dl>
+
+
+<dl>
+<dt>
+template_name
+</dt>
+
+<dd>
+the name of the template file
+
+  Default value: `"template.norg"`
+</dd>
+</dl>
+
+
+<dl>
+<dt>
+use_template
+</dt>
+
+<dd>
+use your journal_folder template
+
+  Default value: `true`
 </dd>
 </dl>
 
