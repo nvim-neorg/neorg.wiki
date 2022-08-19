@@ -12,8 +12,8 @@ zen_mode
 
 <dd>
 Zen mode plugin to use. Currenly suppported:
-`zen-mode` (https://github.com/folke/zen-mode.nvim)
-`truezen` (https://github.com/Pocco81/TrueZen.nvim)
+`zen-mode` - https://github.com/folke/zen-mode.nvim
+`truezen`  - https://github.com/Pocco81/TrueZen.nvim
 
   Default value: `""`
 </dd>
@@ -42,10 +42,10 @@ Zen mode plugin to use. Currenly suppported:
 ### Public API
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
-- `next_page`
 - `present`
-- `close`
+- `next_page`
 - `previous_page`
+- `close`
 
 ### Examples
 None Provided
