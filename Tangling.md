@@ -14,18 +14,18 @@ To do so, add a `#tangle <output-file>` tag above the code block you'd wish to e
 
 ```norg
 #tangle init.lua
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Hello World!")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 The above snippet will *only* tangle that single code block to the desired output file: `init.lua`.
 
 ### Global Tangling for Single Files
 Apart from tangling a single or a set of code blocks, you can declare a global output file in the document's metadata:
 ```norg
-https://github.com/nvim-neorg/neorg/wiki/
+@document.meta
 tangle: ./init.lua
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 
 This will tangle all `lua` code blocks to `init.lua`, *unless* the code block has an explicit `#tangle` tag associated with it, in which case
@@ -34,12 +34,12 @@ the `#tangle` tag takes precedence.
 ### Global Tangling for Multiple Files
 Apart from a single filepath, you can provide many in an array:
 ```norg
-https://github.com/nvim-neorg/neorg/wiki/
+@document.meta
 tangle: [
     ./init.lua
     ./output.hs
 ]
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 
 The above snippet tells the Neorg tangling engine to tangle all `lua` code blocks to `./init.lua` and all `haskell` code blocks to `./output.hs`.
@@ -49,16 +49,16 @@ As always if any of the code blocks have a `#tangle` tag then that takes precede
 Sometimes when tangling you may want to omit some code blocks. For this you may use the `#tangle.none` tag:
 ```norg
 #tangle.none
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("I won't be tangled!")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 
 ### Global Tangling with Extra Options
 But wait, it doesn't stop there! You can supply a string to `tangle`, an array to `tangle`, but also an object!
 It looks like this:
 ```norg
-https://github.com/nvim-neorg/neorg/wiki/
+@document.meta
 tangle: {
     languages: {
         lua: ./output.lua
@@ -66,7 +66,7 @@ tangle: {
     }
     scope: all
 }
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 
 The `scope` option is discussed in a [later section](#tangling-scopes), what we want to focus on is the `languages` object.
@@ -83,33 +83,33 @@ When in this mode, the tangler will only tangle code blocks that have been `tagg
 Note that you don't have to always provide a filetype, and that:
 ```norg
 #tangle
-https://github.com/nvim-neorg/neorg/wiki/ lua
-https://github.com/nvim-neorg/neorg/wiki/
+@code lua
+@end
 ```
 Will use the global output file for that language as defined in the metadata. I.e., if I do:
 ```norg
-https://github.com/nvim-neorg/neorg/wiki/
+@document.meta
 tangle: {
     languages: {
         lua: ./output.lua
     }
     scope: tagged
 }
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Hello")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
 #tangle
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Sup")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
 #tangle other-file.lua
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Ayo")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 The first code block will not be touched, the second code block will be tangled to `./output.lua` and the third code block will be tangled to `other-file.lua`. You
 can probably see that this system can get expressive pretty quick.
@@ -117,28 +117,28 @@ can probably see that this system can get expressive pretty quick.
 #### The `main` scope
 This mode is the opposite of the `tagged` one in that it will only tangle code blocks to files that are defined in the document metadata. I.e. in this case:
 ```norg
-https://github.com/nvim-neorg/neorg/wiki/
+@document.meta
 tangle: {
     languages: {
         lua: ./output.lua
     }
     scope: main
 }
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Hello")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
 #tangle
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Sup")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 
 #tangle other-file.lua
-https://github.com/nvim-neorg/neorg/wiki/ lua
+@code lua
 print("Ayo")
-https://github.com/nvim-neorg/neorg/wiki/
+@end
 ```
 The first code block will be tangled to `./output.lua`, the second code block will also be tangled to `./output.lua` and the third code block will be ignored.
 

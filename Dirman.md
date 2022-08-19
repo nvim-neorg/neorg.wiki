@@ -99,7 +99,7 @@ Whether to open the last workspace when running `:NeorgStart`
 </dl>
 
 ## Keybinds
-- [`<NeorgLeader> + nn`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L57) | _**Q**uit_ - Creates a new .norg file to take notes in
+- [`<NeorgLeader> + nn`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L57) - Creates a new .norg file to take notes in
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -119,23 +119,23 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `update_cwd`
-- `get_current_workspace`
-- `get_workspace`
-- `open_workspace`
+- `open_file`
 - `set_last_workspace`
-- `file_exists`
+- `set_workspace`
 - `get_workspaces`
 - `get_workspace_names`
-- `get_norg_files`
-- `create_file`
-- `add_workspace`
-- `open_file`
-- `touch_file`
-- `get_workspace_match`
+- `get_current_workspace`
+- `get_workspace`
 - `sync`
+- `add_workspace`
+- `get_workspace_match`
+- `touch_file`
+- `update_cwd`
+- `create_file`
+- `file_exists`
+- `get_norg_files`
 - `get_file_bufnr`
-- `set_workspace`
+- `open_workspace`
 
 ### Examples
 None Provided

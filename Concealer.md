@@ -165,7 +165,7 @@ conceal
 </dt>
 
 <dd>
-If `true` will conceal the `https://github.com/nvim-neorg/neorg/wiki/` and `https://github.com/nvim-neorg/neorg/wiki/` portion of the code
+If `true` will conceal the `@code` and `@end` portion of the code
 block.
 
   Default value: `true`
@@ -193,12 +193,12 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_code_block_highlights`
-- `trigger_icons`
-- `foldtext`
-- `toggle_concealer`
-- `_set_extmark`
 - `get_old_extmarks`
+- `toggle_concealer`
+- `foldtext`
+- `trigger_code_block_highlights`
+- `_set_extmark`
+- `trigger_icons`
 
 ### Examples
 None Provided

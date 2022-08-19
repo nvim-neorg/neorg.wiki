@@ -142,10 +142,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `register_keybind`
+- `request_keys`
 - `sync`
 - `bind_all`
-- `request_keys`
+- `register_keybind`
 - `register_keybinds`
 
 ### Examples

@@ -27,7 +27,7 @@ tab
 </dt>
 
 <dd>
-How to generate a tabulation inside the `https://github.com/nvim-neorg/neorg/wiki/` tag
+How to generate a tabulation inside the `@document.meta` tag
 
   Default value: `""`
 </dd>
@@ -53,7 +53,7 @@ template
 </dt>
 
 <dd>
-Custom template to use for generating content inside `https://github.com/nvim-neorg/neorg/wiki/` tag
+Custom template to use for generating content inside `@document.meta` tag
 
   Default Value:
   ```lua
