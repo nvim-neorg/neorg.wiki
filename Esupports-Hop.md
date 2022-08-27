@@ -21,8 +21,8 @@ List of strings specifying which filetypes to open in an external application
 </dl>
 
 ## Keybinds
-- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L60) - Hop to the destination of the link under the cursor
-- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L63) (with "vsplit") - Same as `<CR>`, except opens the destination in a vertical split
+- [`gF`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L63) - Move to the previous heading in the document
+- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L66) (with "vsplit") - Hop to the target of the TOC link
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
