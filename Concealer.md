@@ -193,20 +193,20 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
-- `trigger_icons`
-- `_set_extmark`
 - `get_old_extmarks`
-- `trigger_code_block_highlights`
-- `toggle_concealer`
 - `foldtext`
+- `toggle_concealer`
+- `_set_extmark`
+- `trigger_code_block_highlights`
+- `trigger_icons`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.12**.
-The current Neorg version is **0.0.12**.
+This module supports at least version **0.0.13**.
+The current Neorg version is **0.0.13**.
 
 ### Imports
 - [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_basic.lua)

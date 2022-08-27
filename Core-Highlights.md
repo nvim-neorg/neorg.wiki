@@ -27,27 +27,15 @@ The TS highlights for each Neorg type
 
 <dl>
 <dt>
-Begin
+heading
 </dt>
 
 <dd>
 The + tells neorg to link to an existing hl
+You may also supply any arguments you would to :highlight here
+Example: ["heading"] = "gui=underline",
 
-  Default value: `"+TSKeyword"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-End
-</dt>
-
-<dd>
-Supply any arguments you would to :highlight here
-Example: ["end"] = "guifg=#93042b",
-
-  Default value: `"+TSKeyword"`
+  Default value: `"+@annotation"`
 </dd>
 </dl>
 
@@ -75,10 +63,11 @@ todo_items_match_color
 
 <dd>
 This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
-When set to `false` the content of TODO items will not be coloured in any special way.
-When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
-When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
-When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
+- When set to `false` the content of TODO items will not be coloured in any special way.
+- When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
+- When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
+- When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
+
 Default value: "cancelled".
 
   Default value: `"cancelled"`
@@ -106,20 +95,20 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
-- `dim_color`
-- `trigger_highlights`
-- `get_attribute`
 - `add_highlights`
 - `add_dim`
 - `clear_highlights`
+- `trigger_highlights`
+- `dim_color`
+- `get_attribute`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.12**.
-The current Neorg version is **0.0.12**.
+This module supports at least version **0.0.13**.
+The current Neorg version is **0.0.13**.
 
 ### Imports
 This module does not import any other files.

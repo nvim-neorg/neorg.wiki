@@ -33,10 +33,10 @@ This segment will detail all of the functions `core.neorgcmd` exposes. All of th
 
 - `add_commands`
 - `add_commands_from_table`
-- `add_commands_from_file`
+- `set_completion_callback`
 - `sync`
 - `function_callback`
-- `set_completion_callback`
+- `add_commands_from_file`
 
 ### Examples
 #### Adding a Neorg command
@@ -47,8 +47,8 @@ This segment will detail all of the functions `core.neorgcmd` exposes. All of th
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.12**.
-The current Neorg version is **0.0.12**.
+This module supports at least version **0.0.13**.
+The current Neorg version is **0.0.13**.
 
 ### Imports
 This module does not import any other files.

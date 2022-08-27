@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L110) - *No description*
-- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L112) - *No description*
 - [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L113) - *No description*
 - [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L106) - Keys for closing the current display
+- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L110) - *No description*
+- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L112) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,31 +31,31 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `display_weekly_summary`
-- `display_all_tasks`
-- `display_waiting_for`
-- `display_messages`
-- `display_contexts`
+- `display_someday`
 - `edit_task_at_cursor`
-- `edit_task`
-- `display_unclarified`
-- `percent`
+- `display_messages`
+- `show_views_popup`
 - `display_today_tasks`
 - `percent_string`
-- `get_data_for_views`
+- `percent`
 - `display_projects`
+- `display_unclarified`
 - `show_capture_popup`
+- `display_contexts`
+- `edit_task`
+- `display_waiting_for`
+- `display_weekly_summary`
 - `get_callback`
-- `show_views_popup`
-- `display_someday`
+- `get_data_for_views`
+- `display_all_tasks`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.12**.
-The current Neorg version is **0.0.12**.
+This module supports at least version **0.0.13**.
+The current Neorg version is **0.0.13**.
 
 ### Imports
 - [`core.gtd.ui.displayers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/ui/displayers.lua)
