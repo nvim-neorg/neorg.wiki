@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L110) - *No description*
-- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L112) - *No description*
 - [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L113) - *No description*
 - [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L106) - Keys for closing the current display
+- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L110) - *No description*
+- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L112) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,23 +31,23 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `percent`
-- `get_callback`
-- `get_data_for_views`
 - `edit_task_at_cursor`
-- `display_unclarified`
+- `display_projects`
 - `show_views_popup`
+- `edit_task`
+- `display_all_tasks`
+- `get_callback`
 - `display_waiting_for`
+- `display_messages`
 - `display_contexts`
 - `show_capture_popup`
-- `display_weekly_summary`
-- `display_today_tasks`
-- `edit_task`
-- `percent_string`
 - `display_someday`
-- `display_all_tasks`
-- `display_messages`
-- `display_projects`
+- `display_unclarified`
+- `percent`
+- `display_today_tasks`
+- `display_weekly_summary`
+- `percent_string`
+- `get_data_for_views`
 
 ### Examples
 None Provided

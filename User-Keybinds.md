@@ -144,8 +144,8 @@ This segment will detail all of the functions `core.keybinds` exposes. All of th
 
 - `register_keybind`
 - `sync`
-- `request_keys`
 - `register_keybinds`
+- `request_keys`
 - `bind_all`
 
 ### Examples
