@@ -25,9 +25,9 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.manoeuvre` exposes. All of these functions reside in the `public` table.
 
+- `move_item_up`
 - `move_item_down`
 - `get_element_from_cursor`
-- `move_item_up`
 
 ### Examples
 None Provided
