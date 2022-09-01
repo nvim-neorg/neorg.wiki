@@ -26,16 +26,16 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
-- `get_window_size`
-- `apply_custom_options`
-- `apply_buffer_options`
 - `delete_window`
-- `create_display`
-- `create_split`
 - `invoke_key_in_selection`
 - `create_vsplit`
+- `get_window_size`
+- `create_split`
 - `create_prompt`
+- `create_display`
 - `begin_selection`
+- `apply_custom_options`
+- `apply_buffer_options`
 - `create_norg_buffer`
 
 ### Examples
