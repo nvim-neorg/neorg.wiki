@@ -76,21 +76,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_first_node_on_line`
-- `get_node_range`
-- `goto_previous_heading`
-- `get_tag_info`
-- `find_parent`
-- `get_all_nodes`
-- `tree_map_rec`
-- `tree_map`
-- `get_first_node_recursive`
-- `get_document_metadata`
-- `goto_next_heading`
-- `get_document_root`
 - `get_ts_utils`
+- `get_tag_info`
+- `get_document_root`
+- `get_all_nodes`
+- `tree_map`
+- `goto_next_heading`
+- `tree_map_rec`
+- `get_document_metadata`
+- `get_first_node_recursive`
+- `goto_previous_heading`
 - `get_node_text`
+- `get_node_range`
 - `get_first_node`
+- `get_first_node_on_line`
+- `find_parent`
 
 ### Examples
 None Provided
@@ -112,6 +112,7 @@ This module does not import any other files.
 ### Required by
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
 - [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer) - Enhances the basic Neorg experience by using icons instead of text.
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.

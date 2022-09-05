@@ -8,13 +8,15 @@ This module creates five commands.
 - `:Neorg journal yesterday`
 - `:Neorg journal tomorrow`
 With this commands you can open the config files for the dates.
-
 - `Neorg journal custom`
 This command requires a date as an argument.
 The date should have to format yyyy-mm-dd.
-
 - `:Neorg journal template`
 This command creates a template file which will be used whenever a new journal entry is created.
+- `:Neorg journal toc update`
+This command creates or updates a TOC file containing all the entries located in the journal folder, named after the workspace index.
+- `:Neorg journal toc open`
+This command opens the TOC file without updating it.
 
 ## Configuration
 
@@ -85,6 +87,21 @@ use your journal_folder template
 </dd>
 </dl>
 
+
+<dl>
+<dt>
+toc_format
+</dt>
+
+<dd>
+formatter function used to generate the toc file
+receives a table that contains tables like { yy, mm, dd, link, title }
+must return a table of strings
+
+  Default value: `nil`
+</dd>
+</dl>
+
 ## Keybinds
 This module defines no keybinds.
 
@@ -109,7 +126,16 @@ This segment will detail all of the functions `core.norg.journal` exposes. All o
 No public functions exposed.
 
 ### Examples
-None Provided
+#### Changing TOC format to divide year in quarters
+```lua
+-- In your ["core.norg.journal"] options, change toc_format to a function like this:
+```
+
+#### toc_format
+```lua
+-- Convert the entries into a certain format
+```
+
 
 ## Extra Info
 ### Version
@@ -123,6 +149,7 @@ This module does not import any other files.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
 ### Required by
 This module isn't required by any other module.
