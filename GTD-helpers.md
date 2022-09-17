@@ -28,10 +28,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.gtd.helpers` exposes. All of these functions reside in the `public` table.
 
-- `get_gtd_excluded_files`
 - `is_processed`
-- `state_to_text`
+- `get_gtd_excluded_files`
 - `get_gtd_files`
+- `state_to_text`
 
 ### Examples
 None Provided
