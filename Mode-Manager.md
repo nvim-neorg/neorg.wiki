@@ -67,10 +67,10 @@ This segment will detail all of the functions `core.mode` exposes. All of these 
 
 - `get_modes`
 - `set_mode`
-- `add_mode`
-- `set_previous_mode`
 - `get_previous_mode`
 - `get_mode`
+- `add_mode`
+- `set_previous_mode`
 
 ### Examples
 None Provided
