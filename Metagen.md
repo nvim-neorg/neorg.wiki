@@ -23,6 +23,19 @@ One of "none", "auto" or "empty"
 
 <dl>
 <dt>
+update_date
+</dt>
+
+<dd>
+Whether updated date field should be automatically updated on save if required
+
+  Default value: `true`
+</dd>
+</dl>
+
+
+<dl>
+<dt>
 tab
 </dt>
 
@@ -90,6 +103,7 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
 - `construct_metadata`
+- `update_metadata`
 - `inject_metadata`
 - `is_metadata_present`
 

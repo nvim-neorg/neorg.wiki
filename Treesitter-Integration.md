@@ -76,21 +76,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `tree_map_rec`
-- `get_node_range`
-- `get_document_metadata`
 - `get_document_root`
-- `get_node_text`
-- `get_first_node`
-- `get_ts_utils`
-- `goto_previous_query_match`
-- `find_parent`
+- `get_document_metadata`
 - `get_tag_info`
-- `get_first_node_on_line`
-- `get_first_node_recursive`
-- `get_all_nodes`
-- `tree_map`
+- `get_first_node`
+- `goto_previous_query_match`
 - `goto_next_query_match`
+- `find_parent`
+- `get_all_nodes`
+- `get_first_node_on_line`
+- `get_ts_utils`
+- `tree_map`
+- `get_node_text`
+- `tree_map_rec`
+- `get_first_node_recursive`
+- `get_node_range`
 
 ### Examples
 None Provided
