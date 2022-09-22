@@ -30,13 +30,13 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
-- [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) - Marks the task under the cursor as "undone"
-- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) - Switches the task under the cursor between a select few states
 - [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) - Marks the task under the cursor as "pending"
-- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) - Marks the task under the cursor as "important"
-- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) - Marks the task under the cursor as "done"
 - [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) - Marks the task under the cursor as "recurring"
+- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) - Marks the task under the cursor as "done"
+- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) - Switches the task under the cursor between a select few states
 - [`gth`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L26) - Marks the task under the cursor as "on_hold"
+- [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) - Marks the task under the cursor as "important"
+- [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) - Marks the task under the cursor as "undone"
 - [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) - Marks the task under the cursor as "cancelled"
 
 ## How to Apply
@@ -63,18 +63,18 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
-- `get_list_item_from_cursor`
-- `get_todo_item_type`
-- `make_all`
 - `update_parent`
+- `get_todo_item_type`
+- `get_list_item_from_cursor`
+- `make_all`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.13**.
-The current Neorg version is **0.0.13**.
+This module supports at least version **0.0.14**.
+The current Neorg version is **0.0.14**.
 
 ### Imports
 This module does not import any other files.

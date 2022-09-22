@@ -28,21 +28,21 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.gtd.queries` exposes. All of these functions reside in the `public` table.
 
-- `modify`
-- `update`
-- `delete`
-- `diff_with_today`
-- `get_tag`
-- `add_metadata`
 - `get_end_project`
-- `sort_by`
-- `insert`
+- `diff_with_today`
+- `get`
+- `date_converter`
 - `get_end_document_content`
 - `get_at_cursor`
-- `create`
-- `date_converter`
-- `get`
+- `delete`
+- `modify`
+- `insert`
+- `get_tag`
 - `starting_after_today`
+- `update`
+- `sort_by`
+- `add_metadata`
+- `create`
 
 ### Examples
 #### Get all tasks and projets from buffer
@@ -61,7 +61,7 @@ print(tasks, projects)
 ## Extra Info
 ### Version
 This module supports at least version **0.0.8**.
-The current Neorg version is **0.0.13**.
+The current Neorg version is **0.0.14**.
 
 ### Imports
 - [`core.gtd.queries.helpers`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/gtd/queries/helpers.lua)
