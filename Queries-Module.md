@@ -27,13 +27,13 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `query_from_tree`
-- `get_temp_buf`
-- `find_parent_node`
 - `extract_nodes`
 - `query_nodes_from_buf`
-- `apply_temp_changes`
+- `get_temp_buf`
+- `find_parent_node`
 - `delete_content`
+- `apply_temp_changes`
+- `query_from_tree`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
