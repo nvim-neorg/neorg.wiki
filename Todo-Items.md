@@ -30,14 +30,14 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
-- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) - Switches the task under the cursor between a select few states
 - [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) - Marks the task under the cursor as "undone"
 - [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) - Marks the task under the cursor as "important"
 - [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) - Marks the task under the cursor as "pending"
-- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) - Marks the task under the cursor as "recurring"
+- [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) - Switches the task under the cursor between a select few states
 - [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) - Marks the task under the cursor as "done"
-- [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) - Marks the task under the cursor as "cancelled"
+- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) - Marks the task under the cursor as "recurring"
 - [`gth`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L26) - Marks the task under the cursor as "on_hold"
+- [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) - Marks the task under the cursor as "cancelled"
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -63,9 +63,9 @@ The order of cycling between todo items
 ### Public API
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
+- `get_list_item_from_cursor`
 - `make_all`
 - `update_parent`
-- `get_list_item_from_cursor`
 - `get_todo_item_type`
 
 ### Examples

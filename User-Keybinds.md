@@ -144,9 +144,9 @@ This segment will detail all of the functions `core.keybinds` exposes. All of th
 
 - `request_keys`
 - `bind_all`
+- `register_keybinds`
 - `sync`
 - `register_keybind`
-- `register_keybinds`
 
 ### Examples
 #### Create keybinds in your module
