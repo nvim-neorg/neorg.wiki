@@ -49,8 +49,8 @@ If you want to tweak your parser configs you can do so here.
 </dl>
 
 ## Keybinds
-- [`j`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L77) - Closes the TOC split
 - [`k`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L80) - Closes the TOC split
+- [`j`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L77) - Closes the TOC split
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -76,21 +76,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_document_metadata`
-- `goto_next_query_match`
-- `get_tag_info`
-- `get_node_range`
-- `get_first_node_recursive`
-- `get_first_node`
-- `tree_map`
-- `find_parent`
-- `goto_previous_query_match`
-- `get_first_node_on_line`
-- `get_node_text`
-- `get_all_nodes`
-- `get_document_root`
-- `get_ts_utils`
 - `tree_map_rec`
+- `get_first_node_recursive`
+- `get_document_metadata`
+- `get_node_text`
+- `get_ts_utils`
+- `get_first_node`
+- `get_all_nodes`
+- `goto_previous_query_match`
+- `find_parent`
+- `get_tag_info`
+- `get_first_node_on_line`
+- `get_node_range`
+- `get_document_root`
+- `tree_map`
+- `goto_next_query_match`
 
 ### Examples
 None Provided
