@@ -46,17 +46,17 @@ This segment will detail all of the functions `core.storage` exposes. All of the
 
 - `remove`
 - `retrieve`
+- `sync`
 - `store`
 - `flush`
-- `sync`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.14**.
-The current Neorg version is **0.0.14**.
+This module supports at least version **0.0.15**.
+The current Neorg version is **0.0.15**.
 
 ### Imports
 This module does not import any other files.

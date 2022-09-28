@@ -26,24 +26,24 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.scanner` exposes. All of these functions reside in the `public` table.
 
+- `current`
+- `halt`
+- `initialize_new`
 - `end_session`
 - `lookbehind`
-- `current`
-- `skip`
-- `halt`
-- `mark_end`
-- `lookahead`
 - `backtrack`
 - `advance`
-- `initialize_new`
+- `skip`
+- `mark_end`
+- `lookahead`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.14**.
-The current Neorg version is **0.0.14**.
+This module supports at least version **0.0.15**.
+The current Neorg version is **0.0.15**.
 
 ### Imports
 This module does not import any other files.

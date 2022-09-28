@@ -44,8 +44,8 @@ This segment will detail all of the functions `core.presenter` exposes. All of t
 
 - `next_page`
 - `previous_page`
-- `present`
 - `close`
+- `present`
 
 ### Examples
 None Provided
@@ -53,7 +53,7 @@ None Provided
 ## Extra Info
 ### Version
 This module supports at least version **0.0.8**.
-The current Neorg version is **0.0.14**.
+The current Neorg version is **0.0.15**.
 
 ### Imports
 This module does not import any other files.
