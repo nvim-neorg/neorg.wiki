@@ -42,6 +42,12 @@ Where to place the TOC (`"left"`/`"right"`)
 - [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L90) - Keys for closing the current display
 
 ## How to Apply
+- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
+  You can load the module with:
+  ```lua
+  ["core.defaults"] = {},
+  ```
+  In your Neorg setup.
 - To manually load the module, place this code in your Neorg setup:
   ```lua
   ["core.norg.qol.toc"] = {

@@ -33,9 +33,9 @@ This segment will detail all of the functions `core.neorgcmd` exposes. All of th
 
 - `add_commands_from_table`
 - `add_commands`
-- `sync`
 - `set_completion_callback`
 - `add_commands_from_file`
+- `sync`
 
 ### Examples
 #### Adding a Neorg command

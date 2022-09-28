@@ -193,11 +193,11 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
+- `trigger_code_block_highlights`
 - `trigger_icons`
+- `foldtext`
 - `_set_extmark`
 - `toggle_concealer`
-- `foldtext`
-- `trigger_code_block_highlights`
 - `get_old_extmarks`
 
 ### Examples
