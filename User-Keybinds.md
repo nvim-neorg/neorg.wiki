@@ -143,10 +143,10 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
 - `request_keys`
-- `sync`
+- `register_keybind`
 - `register_keybinds`
 - `bind_all`
-- `register_keybind`
+- `sync`
 
 ### Examples
 #### Create keybinds in your module
