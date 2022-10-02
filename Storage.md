@@ -44,11 +44,11 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `store`
-- `sync`
 - `remove`
-- `retrieve`
 - `flush`
+- `sync`
+- `store`
+- `retrieve`
 
 ### Examples
 None Provided
