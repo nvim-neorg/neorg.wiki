@@ -103,9 +103,9 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.norg.esupports.metagen` exposes. All of these functions reside in the `public` table.
 
 - `is_metadata_present`
-- `inject_metadata`
-- `construct_metadata`
 - `update_metadata`
+- `construct_metadata`
+- `inject_metadata`
 
 ### Examples
 None Provided
