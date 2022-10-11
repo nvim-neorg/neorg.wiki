@@ -53,8 +53,8 @@ This segment will detail all of the functions `core.syntax` exposes. All of thes
 
 - `sync_regex_code_blocks`
 - `check_code_block_type`
-- `trigger_highlight_regex_code_block`
 - `remove_syntax`
+- `trigger_highlight_regex_code_block`
 
 ### Examples
 None Provided
