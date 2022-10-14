@@ -71,7 +71,8 @@ The current Neorg version is **0.0.15**.
 This module does not import any other files.
 
 ### Requires
-This module does not require any other modules to operate.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
 This module isn't required by any other module.

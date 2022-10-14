@@ -49,8 +49,8 @@ If you want to tweak your parser configs you can do so here.
 </dl>
 
 ## Keybinds
-- [`j`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L77) - Closes the TOC split
 - [`k`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L80) - Closes the TOC split
+- [`j`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L77) - Closes the TOC split
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -76,21 +76,21 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `get_node_text`
-- `get_first_node_on_line`
-- `get_all_nodes`
-- `get_ts_utils`
-- `goto_next_query_match`
-- `tree_map`
-- `goto_previous_query_match`
-- `tree_map_rec`
-- `get_document_metadata`
-- `get_first_node_recursive`
-- `get_node_range`
-- `get_first_node`
-- `get_tag_info`
-- `get_document_root`
 - `find_parent`
+- `goto_previous_query_match`
+- `get_tag_info`
+- `get_all_nodes`
+- `goto_next_query_match`
+- `get_first_node`
+- `tree_map_rec`
+- `tree_map`
+- `get_first_node_on_line`
+- `get_document_metadata`
+- `get_document_root`
+- `get_node_range`
+- `get_node_text`
+- `get_first_node_recursive`
+- `get_ts_utils`
 
 ### Examples
 None Provided
@@ -116,6 +116,7 @@ This module does not import any other files.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
 - [`core.queries.native`](https://github.com/nvim-neorg/neorg/wiki/Queries-Module) - TS wrapper in order to fetch nodes using a custom table.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
+- [`core.norg.esupports.indent`](https://github.com/nvim-neorg/neorg/wiki/Indent) - A set of instructions for Neovim to indent Neorg documents.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
 - [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
