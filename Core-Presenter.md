@@ -20,9 +20,9 @@ Zen mode plugin to use. Currenly suppported:
 </dl>
 
 ## Keybinds
+- [`h`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L129) - *No description*
 - [`q`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L132) - *No description*
 - [`l`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L128) - *No description*
-- [`h`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L129) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
