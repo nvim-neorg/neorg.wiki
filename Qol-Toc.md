@@ -65,12 +65,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
-- `display_toc`
-- `generate_toc`
-- `toqflist`
 - `follow_link_toc`
-- `close`
+- `display_toc`
+- `toqflist`
+- `generate_toc`
 - `find_toc`
+- `close`
 
 ### Examples
 None Provided
