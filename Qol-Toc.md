@@ -38,8 +38,8 @@ Where to place the TOC (`"left"`/`"right"`)
 </dl>
 
 ## Keybinds
-- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L90) - Keys for closing the current display
-- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L98) - *No description*
+- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L101) - *No description*
+- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L109) - *No description*
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -67,10 +67,10 @@ This segment will detail all of the functions `core.norg.qol.toc` exposes. All o
 
 - `follow_link_toc`
 - `find_toc`
-- `toqflist`
 - `display_toc`
-- `close`
 - `generate_toc`
+- `toqflist`
+- `close`
 
 ### Examples
 None Provided
