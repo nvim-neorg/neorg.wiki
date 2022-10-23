@@ -119,23 +119,23 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `add_workspace`
-- `get_workspace_match`
-- `touch_file`
 - `update_cwd`
-- `get_current_workspace`
-- `get_workspace`
+- `touch_file`
 - `open_workspace`
-- `sync`
-- `create_file`
-- `file_exists`
-- `get_workspaces`
-- `get_file_bufnr`
 - `set_last_workspace`
-- `get_norg_files`
-- `open_file`
-- `get_workspace_names`
 - `set_workspace`
+- `sync`
+- `open_file`
+- `get_workspaces`
+- `get_workspace_names`
+- `get_current_workspace`
+- `file_exists`
+- `get_file_bufnr`
+- `add_workspace`
+- `get_norg_files`
+- `create_file`
+- `get_workspace_match`
+- `get_workspace`
 
 ### Examples
 None Provided
