@@ -27,15 +27,15 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
 - `apply_buffer_options`
-- `create_split`
-- `create_vsplit`
 - `begin_selection`
+- `create_prompt`
 - `get_window_size`
+- `delete_window`
 - `create_display`
 - `apply_custom_options`
-- `create_prompt`
 - `create_norg_buffer`
-- `delete_window`
+- `create_split`
+- `create_vsplit`
 - `invoke_key_in_selection`
 
 ### Examples
@@ -46,7 +46,7 @@ This segment will detail all of the functions `core.ui` exposes. All of these fu
 
 #### title
 ```lua
-return self:text(text, "TSTitle")
+return self:text(text, "@text.title")
 ```
 
 
