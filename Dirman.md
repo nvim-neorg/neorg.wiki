@@ -121,21 +121,21 @@ This segment will detail all of the functions `core.norg.dirman` exposes. All of
 
 - `add_workspace`
 - `get_workspace_match`
+- `touch_file`
+- `update_cwd`
 - `file_exists`
 - `create_file`
 - `sync`
-- `open_file`
-- `open_workspace`
-- `set_last_workspace`
-- `get_workspace_names`
-- `update_cwd`
-- `touch_file`
-- `set_workspace`
 - `get_current_workspace`
-- `get_workspaces`
-- `get_file_bufnr`
+- `set_last_workspace`
+- `open_workspace`
+- `open_file`
 - `get_workspace`
+- `get_workspaces`
+- `get_workspace_names`
+- `get_file_bufnr`
 - `get_norg_files`
+- `set_workspace`
 
 ### Examples
 None Provided
