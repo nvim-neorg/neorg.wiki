@@ -65,10 +65,10 @@ The order of cycling between todo items
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
 - `update_parent`
+- `make_all`
 - `get_list_item_from_cursor`
 - `task_cycle`
 - `get_todo_item_type`
-- `make_all`
 
 ### Examples
 None Provided
