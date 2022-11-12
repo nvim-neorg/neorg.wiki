@@ -20,9 +20,9 @@ Zen mode plugin to use. Currenly suppported:
 </dl>
 
 ## Keybinds
-- [`l`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L145) - *No description*
 - [`h`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L146) - *No description*
 - [`q`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L149) - *No description*
+- [`l`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L145) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -43,9 +43,9 @@ Zen mode plugin to use. Currenly suppported:
 This segment will detail all of the functions `core.presenter` exposes. All of these functions reside in the `public` table.
 
 - `close`
-- `previous_page`
-- `next_page`
 - `present`
+- `next_page`
+- `previous_page`
 
 ### Examples
 None Provided
