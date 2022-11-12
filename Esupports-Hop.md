@@ -51,9 +51,9 @@ This segment will detail all of the functions `core.norg.esupports.hop` exposes.
 - `locate_anchor_declaration_target`
 - `parse_link`
 - `lookahead_link_node`
-- `extract_link_node`
-- `locate_link_target`
 - `follow_link`
+- `locate_link_target`
+- `extract_link_node`
 
 ### Examples
 None Provided
