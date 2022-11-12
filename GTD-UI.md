@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L127) - *No description*
-- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L120) - *No description*
-- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L124) - *No description*
-- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L126) - *No description*
+- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L128) - *No description*
+- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L130) - *No description*
+- [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L131) - *No description*
+- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L124) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,23 +31,23 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `get_callback`
-- `display_someday`
-- `percent`
-- `display_today_tasks`
 - `percent_string`
 - `display_all_tasks`
-- `display_messages`
-- `display_waiting_for`
-- `display_projects`
-- `get_data_for_views`
-- `edit_task_at_cursor`
 - `show_capture_popup`
-- `show_views_popup`
-- `display_weekly_summary`
+- `display_projects`
 - `edit_task`
-- `display_contexts`
+- `get_callback`
+- `display_waiting_for`
+- `show_views_popup`
+- `display_today_tasks`
 - `display_unclarified`
+- `display_contexts`
+- `percent`
+- `edit_task_at_cursor`
+- `display_someday`
+- `display_messages`
+- `display_weekly_summary`
+- `get_data_for_views`
 
 ### Examples
 None Provided

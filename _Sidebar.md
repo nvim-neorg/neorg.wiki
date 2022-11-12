@@ -22,6 +22,7 @@
 - [`core.export.markdown`](https://github.com/nvim-neorg/neorg/wiki/Markdown-Export)
 - [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration)
+- `core.itero`
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module)
