@@ -27,13 +27,13 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `extract_nodes`
-- `delete_content`
 - `find_parent_node`
-- `query_from_tree`
+- `extract_nodes`
 - `apply_temp_changes`
+- `query_from_tree`
 - `query_nodes_from_buf`
 - `get_temp_buf`
+- `delete_content`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -71,8 +71,8 @@ print(nodes, extracted_nodes)
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.15**.
-The current Neorg version is **0.0.15**.
+This module supports at least version **0.0.16**.
+The current Neorg version is **0.0.16**.
 
 ### Imports
 This module does not import any other files.

@@ -51,18 +51,18 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.syntax` exposes. All of these functions reside in the `public` table.
 
-- `sync_regex_code_blocks`
 - `check_code_block_type`
 - `trigger_highlight_regex_code_block`
 - `remove_syntax`
+- `sync_regex_code_blocks`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.15**.
-The current Neorg version is **0.0.15**.
+This module supports at least version **0.0.16**.
+The current Neorg version is **0.0.16**.
 
 ### Imports
 This module does not import any other files.

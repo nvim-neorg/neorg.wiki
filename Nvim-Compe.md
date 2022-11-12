@@ -28,19 +28,19 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.integrations.nvim-compe` exposes. All of these functions reside in the `public` table.
 
-- `create_abstracted_context`
 - `determine`
-- `create_source`
-- `complete`
 - `confirm`
+- `complete`
+- `create_source`
+- `create_abstracted_context`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.15**.
-The current Neorg version is **0.0.15**.
+This module supports at least version **0.0.16**.
+The current Neorg version is **0.0.16**.
 
 ### Imports
 This module does not import any other files.
