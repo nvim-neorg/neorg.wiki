@@ -31,13 +31,13 @@ The order of cycling between todo items
 </dl>
 
 ## Keybinds
+- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) - Marks the task under the cursor as "done"
 - [`gth`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L26) - Marks the task under the cursor as "on_hold"
 - [`<C-Space>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L41) - Switches the task under the cursor between a select few states
 - [`gtc`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L30) - Marks the task under the cursor as "cancelled"
 - [`gtu`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L14) - Marks the task under the cursor as "undone"
-- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) - Marks the task under the cursor as "recurring"
 - [`gtp`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L18) - Marks the task under the cursor as "pending"
-- [`gtd`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L22) - Marks the task under the cursor as "done"
+- [`gtr`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L34) - Marks the task under the cursor as "recurring"
 - [`gti`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L38) - Marks the task under the cursor as "important"
 
 ## How to Apply
@@ -65,10 +65,10 @@ The order of cycling between todo items
 This segment will detail all of the functions `core.norg.qol.todo_items` exposes. All of these functions reside in the `public` table.
 
 - `update_parent`
-- `make_all`
 - `task_cycle`
-- `get_todo_item_type`
 - `get_list_item_from_cursor`
+- `get_todo_item_type`
+- `make_all`
 
 ### Examples
 None Provided
