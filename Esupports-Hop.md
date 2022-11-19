@@ -51,17 +51,17 @@ This segment will detail all of the functions `core.norg.esupports.hop` exposes.
 - `lookahead_link_node`
 - `locate_anchor_declaration_target`
 - `parse_link`
-- `follow_link`
 - `locate_link_target`
 - `extract_link_node`
+- `follow_link`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.16**.
-The current Neorg version is **0.0.16**.
+This module supports at least version **0.0.17**.
+The current Neorg version is **0.0.17**.
 
 ### Imports
 This module does not import any other files.

@@ -35,8 +35,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.16**.
-The current Neorg version is **0.0.16**.
+This module supports at least version **0.0.17**.
+The current Neorg version is **0.0.17**.
 
 ### Imports
 This module does not import any other files.

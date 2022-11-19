@@ -76,29 +76,29 @@ If you want to tweak your parser configs you can do so here.
 ### Public API
 This segment will detail all of the functions `core.integrations.treesitter` exposes. All of these functions reside in the `public` table.
 
-- `tree_map`
-- `goto_next_query_match`
-- `get_document_metadata`
-- `get_ts_utils`
-- `get_all_nodes`
-- `get_node_range`
-- `get_first_node`
-- `get_first_node_recursive`
-- `goto_previous_query_match`
-- `get_tag_info`
-- `find_parent`
-- `get_node_text`
-- `get_first_node_on_line`
-- `get_document_root`
 - `tree_map_rec`
+- `get_first_node`
+- `get_ts_utils`
+- `get_node_range`
+- `get_document_root`
+- `get_node_text`
+- `goto_previous_query_match`
+- `find_parent`
+- `get_tag_info`
+- `get_first_node_on_line`
+- `get_first_node_recursive`
+- `get_all_nodes`
+- `goto_next_query_match`
+- `tree_map`
+- `get_document_metadata`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.16**.
-The current Neorg version is **0.0.16**.
+This module supports at least version **0.0.17**.
+The current Neorg version is **0.0.17**.
 
 ### Imports
 This module does not import any other files.

@@ -53,16 +53,16 @@ This segment will detail all of the functions `core.syntax` exposes. All of thes
 
 - `check_code_block_type`
 - `trigger_highlight_regex_code_block`
-- `remove_syntax`
 - `sync_regex_code_blocks`
+- `remove_syntax`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.16**.
-The current Neorg version is **0.0.16**.
+This module supports at least version **0.0.17**.
+The current Neorg version is **0.0.17**.
 
 ### Imports
 This module does not import any other files.
