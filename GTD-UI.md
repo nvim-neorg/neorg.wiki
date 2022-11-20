@@ -8,10 +8,10 @@ This module is like a sub-module for `core.gtd.base`, exposing public functions 
 ## Configuration
 This module exposes no customization options.
 ## Keybinds
-- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L126) - *No description*
-- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L130) - *No description*
-- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L132) - *No description*
-- [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L133) - *No description*
+- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L127) - *No description*
+- [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L131) - *No description*
+- [`e`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L133) - *No description*
+- [`<Tab>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L134) - *No description*
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -31,23 +31,23 @@ This module exposes no customization options.
 ### Public API
 This segment will detail all of the functions `core.gtd.ui` exposes. All of these functions reside in the `public` table.
 
-- `get_callback`
-- `display_unclarified`
+- `get_data_for_views`
 - `display_waiting_for`
 - `show_capture_popup`
+- `show_views_popup`
+- `display_today_tasks`
+- `display_messages`
 - `display_contexts`
 - `percent`
-- `display_all_tasks`
 - `display_weekly_summary`
-- `get_data_for_views`
-- `display_today_tasks`
-- `percent_string`
+- `get_callback`
+- `display_all_tasks`
+- `display_projects`
 - `display_someday`
 - `edit_task`
-- `display_projects`
-- `display_messages`
-- `show_views_popup`
 - `edit_task_at_cursor`
+- `display_unclarified`
+- `percent_string`
 
 ### Examples
 None Provided

@@ -104,8 +104,8 @@ This segment will detail all of the functions `core.norg.esupports.metagen` expo
 
 - `inject_metadata`
 - `is_metadata_present`
-- `update_metadata`
 - `construct_metadata`
+- `update_metadata`
 
 ### Examples
 None Provided
