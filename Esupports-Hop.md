@@ -49,10 +49,10 @@ List of strings specifying which filetypes to open in an external application
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
 - `parse_link`
-- `locate_anchor_declaration_target`
-- `locate_link_target`
 - `follow_link`
 - `extract_link_node`
+- `locate_anchor_declaration_target`
+- `locate_link_target`
 - `lookahead_link_node`
 
 ### Examples
