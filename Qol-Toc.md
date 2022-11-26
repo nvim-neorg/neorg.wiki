@@ -38,8 +38,8 @@ Where to place the TOC (`"left"`/`"right"`)
 </dl>
 
 ## Keybinds
-- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L108) - *No description*
 - [`<Esc>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L116) - *No description*
+- [`<CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L108) - *No description*
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -65,12 +65,12 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
+- `display_toc`
+- `close`
 - `find_toc`
+- `follow_link_toc`
 - `toqflist`
 - `generate_toc`
-- `display_toc`
-- `follow_link_toc`
-- `close`
 
 ### Examples
 None Provided
