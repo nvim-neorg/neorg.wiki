@@ -146,7 +146,7 @@ No public functions exposed.
 ## Extra Info
 ### Version
 This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.17**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 This module does not import any other files.

@@ -95,11 +95,11 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.highlights` exposes. All of these functions reside in the `public` table.
 
+- `add_dim`
 - `clear_highlights`
 - `trigger_highlights`
-- `dim_color`
 - `get_attribute`
-- `add_dim`
+- `dim_color`
 - `add_highlights`
 
 ### Examples
@@ -107,8 +107,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.17**.
-The current Neorg version is **0.0.17**.
+This module supports at least version **0.0.18**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 This module does not import any other files.

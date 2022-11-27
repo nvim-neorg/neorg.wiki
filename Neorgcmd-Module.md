@@ -31,10 +31,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.neorgcmd` exposes. All of these functions reside in the `public` table.
 
-- `add_commands`
-- `add_commands_from_file`
 - `add_commands_from_table`
+- `add_commands_from_file`
 - `set_completion_callback`
+- `add_commands`
 - `sync`
 
 ### Examples
@@ -46,8 +46,8 @@ This segment will detail all of the functions `core.neorgcmd` exposes. All of th
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.17**.
-The current Neorg version is **0.0.17**.
+This module supports at least version **0.0.18**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 This module does not import any other files.

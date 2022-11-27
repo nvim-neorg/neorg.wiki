@@ -65,20 +65,20 @@ Where to place the TOC (`"left"`/`"right"`)
 ### Public API
 This segment will detail all of the functions `core.norg.qol.toc` exposes. All of these functions reside in the `public` table.
 
+- `generate_toc`
 - `display_toc`
-- `close`
-- `find_toc`
 - `follow_link_toc`
 - `toqflist`
-- `generate_toc`
+- `close`
+- `find_toc`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.17**.
-The current Neorg version is **0.0.17**.
+This module supports at least version **0.0.18**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 This module does not import any other files.

@@ -17,7 +17,6 @@ require('neorg').setup {
                     my_ws = "~/neorg", -- Format: <name_of_workspace> = <path_to_workspace_root>
                     my_other_notes = "~/work/notes",
                 },
-                autochdir = true, -- Automatically change the directory to the current workspace's root every time
                 index = "index.norg", -- The name of the main (root) .norg file
             }
         }
@@ -26,6 +25,10 @@ require('neorg').setup {
 ```
 
 To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
+
+### Changing the current working directory
+After a recent update dirman will no longer change the current working directory after switching workspace.
+To get the best experience it's recommended to set the `autochdir` Neovim option.
 
 ## Configuration
 
@@ -41,19 +44,6 @@ The list of active workspaces
   ```lua
   
   ```
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-autochdir
-</dt>
-
-<dd>
-Automatically change the directory to the root of the workspace every time
-
-  Default value: `false`
 </dd>
 </dl>
 
@@ -77,9 +67,7 @@ default_workspace
 </dt>
 
 <dd>
-The default workspace to load into when running `:NeorgStart`
-This is only used whenever Neorg does not remember your previous
-workspace
+The default workspace to set whenever Neovim starts.
 
   Default value: `nil`
 </dd>
@@ -92,9 +80,12 @@ open_last_workspace
 </dt>
 
 <dd>
-Whether to open the last workspace when running `:NeorgStart`
+Whether to open the last workspace's index file when `nvim` is executed
+without arguments.
+May also be set to the string `"default"`, due to which Neorg will always
+open up the index file for the workspace defined in `default_workspace`.
 
-  Default value: `true`
+  Default value: `false`
 </dd>
 </dl>
 
@@ -119,31 +110,31 @@ Whether to open the last workspace when running `:NeorgStart`
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `get_workspace`
-- `set_workspace`
-- `file_exists`
-- `create_file`
-- `get_file_bufnr`
-- `get_norg_files`
-- `open_workspace`
-- `open_file`
-- `set_last_workspace`
-- `get_workspace_match`
-- `touch_file`
-- `get_workspaces`
-- `sync`
-- `update_cwd`
 - `add_workspace`
+- `get_workspace_match`
+- `file_exists`
+- `set_closest_workspace_match`
+- `touch_file`
+- `set_last_workspace`
+- `open_workspace`
+- `get_workspace`
 - `get_current_workspace`
 - `get_workspace_names`
+- `set_workspace`
+- `sync`
+- `get_norg_files`
+- `open_file`
+- `get_file_bufnr`
+- `create_file`
+- `get_workspaces`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.17**.
-The current Neorg version is **0.0.17**.
+This module supports at least version **0.0.18**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 This module does not import any other files.

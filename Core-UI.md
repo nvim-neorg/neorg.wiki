@@ -27,16 +27,16 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
 - `apply_buffer_options`
-- `create_prompt`
+- `invoke_key_in_selection`
 - `create_vsplit`
 - `create_split`
 - `get_window_size`
 - `create_display`
 - `apply_custom_options`
 - `create_norg_buffer`
-- `begin_selection`
 - `delete_window`
-- `invoke_key_in_selection`
+- `create_prompt`
+- `begin_selection`
 
 ### Examples
 #### Create a selection popup
@@ -52,8 +52,8 @@ return self:text(text, "@text.title")
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.17**.
-The current Neorg version is **0.0.17**.
+This module supports at least version **0.0.18**.
+The current Neorg version is **0.0.18**.
 
 ### Imports
 - [`core.ui.selection_popup`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/ui/selection_popup.lua)
