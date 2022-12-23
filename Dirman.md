@@ -110,23 +110,23 @@ open up the index file for the workspace defined in `default_workspace`.
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `add_workspace`
-- `open_file`
-- `set_closest_workspace_match`
-- `get_current_workspace`
-- `sync`
-- `get_workspace`
+- `set_workspace`
+- `set_last_workspace`
 - `open_workspace`
-- `create_file`
+- `open_file`
 - `get_workspace_names`
 - `get_file_bufnr`
-- `file_exists`
 - `get_norg_files`
-- `set_workspace`
-- `touch_file`
-- `get_workspaces`
+- `add_workspace`
 - `get_workspace_match`
-- `set_last_workspace`
+- `set_closest_workspace_match`
+- `sync`
+- `get_current_workspace`
+- `get_workspaces`
+- `get_workspace`
+- `file_exists`
+- `create_file`
+- `touch_file`
 
 ### Examples
 None Provided

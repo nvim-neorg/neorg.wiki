@@ -27,12 +27,12 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
-- `delete_content`
-- `query_from_tree`
 - `get_temp_buf`
+- `query_from_tree`
 - `apply_temp_changes`
 - `find_parent_node`
 - `query_nodes_from_buf`
+- `delete_content`
 - `extract_nodes`
 
 ### Examples
