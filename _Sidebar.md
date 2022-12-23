@@ -21,7 +21,6 @@
 - [`core.export`](https://github.com/nvim-neorg/neorg/wiki/Exporting-Files)
 - [`core.export.markdown`](https://github.com/nvim-neorg/neorg/wiki/Markdown-Export)
 - [`core.fs`](https://github.com/nvim-neorg/neorg/wiki/Filesystem)
-- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done)
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration)
 - `core.itero`
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
@@ -41,5 +40,4 @@
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter)
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
-- `core.upgrade`
 </details>

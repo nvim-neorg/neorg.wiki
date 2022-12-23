@@ -21,8 +21,8 @@ List of strings specifying which filetypes to open in an external application
 </dl>
 
 ## Keybinds
-- [`gF`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L63) - Move to the previous heading in the document
-- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L66) (with "vsplit") - Hop to the target of the TOC link
+- [`gF`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L51) - Move to the previous heading in the document
+- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L54) (with "vsplit") - Hop to the target of the TOC link
 
 ## How to Apply
 - This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
@@ -48,20 +48,20 @@ List of strings specifying which filetypes to open in an external application
 ### Public API
 This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
 
-- `parse_link`
 - `locate_anchor_declaration_target`
+- `lookahead_link_node`
 - `follow_link`
 - `extract_link_node`
 - `locate_link_target`
-- `lookahead_link_node`
+- `parse_link`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 This module does not import any other files.

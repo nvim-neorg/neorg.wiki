@@ -27,16 +27,16 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.ui` exposes. All of these functions reside in the `public` table.
 
 - `apply_buffer_options`
-- `create_display`
-- `create_prompt`
-- `get_window_size`
 - `invoke_key_in_selection`
+- `create_split`
+- `create_display`
+- `get_window_size`
 - `apply_custom_options`
 - `create_norg_buffer`
-- `create_split`
+- `create_prompt`
+- `create_vsplit`
 - `delete_window`
 - `begin_selection`
-- `create_vsplit`
 
 ### Examples
 #### Create a selection popup
@@ -52,8 +52,8 @@ return self:text(text, "@text.title")
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 - [`core.ui.selection_popup`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/ui/selection_popup.lua)
@@ -63,7 +63,6 @@ The current Neorg version is **0.0.18**.
 This module does not require any other modules to operate.
 
 ### Required by
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.norg.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News) - Handles the displaying of Neorg news and other forms of media in a popup.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.

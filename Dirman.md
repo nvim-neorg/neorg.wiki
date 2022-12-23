@@ -90,7 +90,7 @@ open up the index file for the workspace defined in `default_workspace`.
 </dl>
 
 ## Keybinds
-- [`<NeorgLeader> + nn`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L57) - Creates a new .norg file to take notes in
+- [`<NeorgLeader> + nn`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L45) - Creates a new .norg file to take notes in
 
 ## How to Apply
 - To manually load the module, place this code in your Neorg setup:
@@ -110,31 +110,31 @@ open up the index file for the workspace defined in `default_workspace`.
 ### Public API
 This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
 
-- `set_workspace`
-- `set_last_workspace`
-- `open_workspace`
-- `get_workspaces`
-- `get_workspace_names`
-- `get_file_bufnr`
-- `get_norg_files`
+- `open_file`
 - `add_workspace`
 - `touch_file`
-- `get_current_workspace`
-- `open_file`
-- `get_workspace`
+- `set_workspace`
 - `set_closest_workspace_match`
+- `get_current_workspace`
+- `get_workspace_names`
+- `set_last_workspace`
+- `open_workspace`
+- `get_workspace`
 - `file_exists`
-- `get_workspace_match`
-- `sync`
 - `create_file`
+- `sync`
+- `get_file_bufnr`
+- `get_workspace_match`
+- `get_norg_files`
+- `get_workspaces`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 This module does not import any other files.
@@ -148,7 +148,3 @@ This module does not import any other files.
 
 ### Required by
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
-- [`core.gtd.base`](https://github.com/nvim-neorg/neorg/wiki/Getting-Things-Done) - Manages your tasks with Neorg using the Getting Things Done methodology.
-- [`core.gtd.helpers`](https://github.com/nvim-neorg/neorg/wiki/GTD-helpers) - Nice helpers for GTD modules.
-- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

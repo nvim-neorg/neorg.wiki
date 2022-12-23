@@ -27,13 +27,13 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.queries.native` exposes. All of these functions reside in the `public` table.
 
+- `find_parent_node`
+- `delete_content`
 - `apply_temp_changes`
 - `query_nodes_from_buf`
-- `find_parent_node`
-- `extract_nodes`
-- `delete_content`
-- `query_from_tree`
 - `get_temp_buf`
+- `extract_nodes`
+- `query_from_tree`
 
 ### Examples
 #### Get the content of all todo_item1 in a norg file
@@ -71,8 +71,8 @@ print(nodes, extracted_nodes)
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 This module does not import any other files.
@@ -82,5 +82,3 @@ This module does not import any other files.
 
 ### Required by
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
-- [`core.gtd.queries`](https://github.com/nvim-neorg/neorg/wiki/GTD-Queries) - Gets tasks, projects and useful information for the GTD system.
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.

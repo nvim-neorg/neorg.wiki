@@ -9,15 +9,15 @@ It's also directly responsible for displaying completion levels
 in situations like this:
 ```norg
 * Do Some Things
-- [ ] Thing A
-- [ ] Thing B
+- ( ) Thing A
+- ( ) Thing B
 ```
 
 Where it will display this instead:
 ```norg
 * Do Some Things (0 of 2) [0% complete]
-- [ ] Thing A
-- [ ] Thing B
+- ( ) Thing A
+- ( ) Thing B
 ```
 
 Once anticonceal (https://github.com/neovim/neovim/pull/9496) is
@@ -83,12 +83,25 @@ dim_code_blocks
 </dt>
 
 <dd>
-If you want to dim code blocks
+Options related to dimming code block backgrounds
 
   Default Value:
   ```lua
   
   ```
+</dd>
+</dl>
+
+
+<dl>
+<dt>
+enabled
+</dt>
+
+<dd>
+Whether you want to dim code blocks
+
+  Default value: `true`
 </dd>
 </dl>
 
@@ -172,6 +185,41 @@ block.
 </dd>
 </dl>
 
+
+<dl>
+<dt>
+folds
+</dt>
+
+<dd>
+If true, Neorg will enable folding by default for `.norg` documents.
+You may use the inbuilt Neovim folding options like `foldnestmax`,
+`foldlevelstart` and others to then tune the behaviour to your liking.
+
+Set to `false` if you do not want Neorg setting anything.
+
+  Default value: `true`
+</dd>
+</dl>
+
+
+<dl>
+<dt>
+performance
+</dt>
+
+<dd>
+Options related to concealer performance.
+These options are put into effect when the concealer
+has to deal with very large files.
+
+  Default Value:
+  ```lua
+  
+  ```
+</dd>
+</dl>
+
 ## Keybinds
 This module defines no keybinds.
 
@@ -194,19 +242,19 @@ This module defines no keybinds.
 This segment will detail all of the functions `core.norg.concealer` exposes. All of these functions reside in the `public` table.
 
 - `trigger_icons`
-- `get_old_extmarks`
-- `foldtext`
-- `trigger_code_block_highlights`
 - `toggle_concealer`
+- `get_old_extmarks`
 - `_set_extmark`
+- `trigger_code_block_highlights`
+- `foldtext`
 
 ### Examples
 None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 - [`core.norg.concealer.preset_basic`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/norg/concealer/preset_basic.lua)

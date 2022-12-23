@@ -44,10 +44,10 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.storage` exposes. All of these functions reside in the `public` table.
 
-- `remove`
 - `store`
-- `flush`
 - `sync`
+- `remove`
+- `flush`
 - `retrieve`
 
 ### Examples
@@ -55,8 +55,8 @@ None Provided
 
 ## Extra Info
 ### Version
-This module supports at least version **0.0.18**.
-The current Neorg version is **0.0.18**.
+This module supports at least version **1.0.0**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 This module does not import any other files.

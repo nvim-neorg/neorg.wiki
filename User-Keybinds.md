@@ -142,11 +142,11 @@ This module defines no keybinds.
 ### Public API
 This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
 
-- `register_keybinds`
 - `request_keys`
-- `sync`
-- `register_keybind`
+- `register_keybinds`
 - `bind_all`
+- `register_keybind`
+- `sync`
 
 ### Examples
 #### Create keybinds in your module
@@ -163,7 +163,7 @@ This segment will detail all of the functions `core.keybinds` exposes. All of th
 ## Extra Info
 ### Version
 This module supports at least version **0.0.9**.
-The current Neorg version is **0.0.18**.
+The current Neorg version is **1.0.0**.
 
 ### Imports
 - [`core.keybinds.keybinds`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/keybinds/keybinds.lua)
@@ -174,7 +174,6 @@ The current Neorg version is **0.0.18**.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
 ### Required by
-- [`core.gtd.ui`](https://github.com/nvim-neorg/neorg/wiki/GTD-UI) - Nicely displays GTD related information.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
