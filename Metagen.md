@@ -20,6 +20,7 @@
   <h6>
   
   Custom delimiter between tag and value
+  
   </h6>
   
   ```lua
@@ -35,6 +36,7 @@
   <h6>
   
   How to generate a tabulation inside the `@document.meta` tag
+  
   </h6>
   
   ```lua
@@ -50,6 +52,7 @@
   <h6>
   
   Custom template to use for generating content inside `@document.meta` tag
+  
   </h6>
   
   
@@ -291,6 +294,7 @@
   - None generates no metadata
   - Auto generates metadata if it is not present
   - Empty generates metadata only for new files/buffers.
+  
   </h6>
   
   ```lua
@@ -306,6 +310,7 @@
   <h6>
   
   Whether updated date field should be automatically updated on save if required
+  
   </h6>
   
   ```lua

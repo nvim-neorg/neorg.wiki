@@ -37,6 +37,7 @@ This command opens the TOC file without updating it.
   <h6>
   
   The name for the folder in which the journal files are put
+  
   </h6>
   
   ```lua
@@ -55,6 +56,7 @@ This command opens the TOC file without updating it.
   can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
   a lua string with the format given to `os.date()` or a lua function
   that returns a lua string with the same format.
+  
   </h6>
   
   ```lua
@@ -70,6 +72,7 @@ This command opens the TOC file without updating it.
   <h6>
   
   The name of the template file
+  
   </h6>
   
   ```lua
@@ -87,6 +90,7 @@ This command opens the TOC file without updating it.
   Formatter function used to generate the toc file
   receives a table that contains tables like { yy, mm, dd, link, title }
   must return a table of strings
+  
   </h6>
   
   ```lua
@@ -102,6 +106,7 @@ This command opens the TOC file without updating it.
   <h6>
   
   Use your journal_folder template
+  
   </h6>
   
   ```lua
@@ -117,6 +122,7 @@ This command opens the TOC file without updating it.
   <h6>
   
   Which workspace to use for the journal files, default is the current
+  
   </h6>
   
   ```lua

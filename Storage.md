@@ -20,6 +20,7 @@
   <h6>
   
   Full path to store data (saved in mpack data format)
+  
   </h6>
   
   ```lua

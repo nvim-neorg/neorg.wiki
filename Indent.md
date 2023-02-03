@@ -388,6 +388,7 @@
      <h6>
      
      For any object that can exist under headings
+     
      </h6>
      
      ```lua
@@ -402,6 +403,7 @@
      <h6>
      
      For any object that should be indented under a list
+     
      </h6>
      
      ```lua

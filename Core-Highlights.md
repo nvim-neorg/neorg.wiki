@@ -20,6 +20,7 @@
   <h6>
   
   Where and how to dim TS types
+  
   </h6>
   
   
@@ -171,6 +172,7 @@
   <h6>
   
   The TS highlights for each Neorg type
+  
   </h6>
   
   
@@ -1885,6 +1887,7 @@
          The + tells Neorg to link to an existing hl
          You may also supply any arguments you would to :highlight here
          Example: ["heading"] = "gui=underline",
+         
          </h6>
          
          ```lua
@@ -3386,6 +3389,7 @@
   - When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
   
   Default value: "cancelled".
+  
   </h6>
   
   ```lua

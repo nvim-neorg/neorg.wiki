@@ -30,6 +30,7 @@ which can be used by the user to switch modes.
   <h6>
   
   Stores the current mode
+  
   </h6>
   
   ```lua
@@ -45,6 +46,7 @@ which can be used by the user to switch modes.
   <h6>
   
   Stores the previous mode
+  
   </h6>
   
   ```lua

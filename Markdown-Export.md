@@ -27,6 +27,7 @@ like your markdown to be exported (i.e. do you want to support certain extension
   Used by the exporter to know what extension to use
   when creating markdown files.
   The default is recommended, although you can change it.
+  
   </h6>
   
   ```lua
@@ -46,6 +47,7 @@ like your markdown to be exported (i.e. do you want to support certain extension
   You can also set this value to `"all"` to enable all extensions.
   The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-items-extended`,
   `definition-lists`, `mathematics` and 'metadata'.
+  
   </h6>
   
   
@@ -62,6 +64,7 @@ like your markdown to be exported (i.e. do you want to support certain extension
   Data about how to render mathematics.
   The default is recommended as it is the most common, although certain flavours
   of markdown use different syntax.
+  
   </h6>
   
   
@@ -142,6 +145,7 @@ like your markdown to be exported (i.e. do you want to support certain extension
   Data about how to render metadata
   There are a few ways to render metadata blocks, but this is the most
   common.
+  
   </h6>
   
   

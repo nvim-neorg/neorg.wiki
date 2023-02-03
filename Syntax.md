@@ -26,6 +26,7 @@
   <h6>
   
   Same behaviour as https://github.com/nvim-neorg/neorg/wiki/Concealer
+  
   </h6>
   
   

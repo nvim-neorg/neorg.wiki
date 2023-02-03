@@ -48,6 +48,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   <h6>
   
   Options related to dimming code block backgrounds
+  
   </h6>
   
   
@@ -60,6 +61,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      Will adapt based on the `conceallevel` option.
      If `conceallevel` > 0, then only the content will be dimmed,
      else the whole code block will be dimmed.
+     
      </h6>
      
      ```lua
@@ -75,6 +77,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      If `true` will conceal the `@code` and `@end` portion of the code
      block.
+     
      </h6>
      
      ```lua
@@ -90,6 +93,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      If true will only dim the content of the code block,
      not the code block itself.
+     
      </h6>
      
      ```lua
@@ -104,6 +108,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      <h6>
      
      Whether you want to dim code blocks
+     
      </h6>
      
      ```lua
@@ -120,6 +125,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      Additional padding to apply to either the left or the right.
      Making these values negative is undefined behaviour (it may work, but
      it's not officially supported).
+     
      </h6>
      
      
@@ -161,6 +167,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      When set to `content`, will only span as far as the longest line
      within the code block.
+     
      </h6>
      
      ```lua
@@ -183,6 +190,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   `foldlevelstart` and others to then tune the behaviour to your liking.
   
   Set to `false` if you do not want Neorg setting anything.
+  
   </h6>
   
   ```lua
@@ -200,6 +208,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   Which icon preset to use
   Go to [imports](#imports) to see which ones are currently defined
   E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
+  
   </h6>
   
   ```lua
@@ -215,6 +224,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   <h6>
   
   Configuration for icons: their looks and behaviours are contained here
+  
   </h6>
   
   
@@ -2578,6 +2588,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   Options related to concealer performance.
   These options are put into effect when the concealer
   has to deal with very large files.
+  
   </h6>
   
   

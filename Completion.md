@@ -31,6 +31,7 @@ page for the engine you selected ([`nvim-cmp`](https://github.com/nvim-neorg/neo
   Possible values:
   - [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
   - [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
+  
   </h6>
   
   ```lua

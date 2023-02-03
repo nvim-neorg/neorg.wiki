@@ -49,6 +49,7 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   <h6>
   
   The default workspace to set whenever Neovim starts.
+  
   </h6>
   
   ```lua
@@ -64,6 +65,7 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   <h6>
   
   The name for the index file
+  
   </h6>
   
   ```lua
@@ -82,6 +84,7 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   without arguments.
   May also be set to the string `"default"`, due to which Neorg will always
   open up the index file for the workspace defined in `default_workspace`.
+  
   </h6>
   
   ```lua
@@ -97,6 +100,7 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   <h6>
   
   The list of active workspaces
+  
   </h6>
   
   

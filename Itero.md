@@ -22,6 +22,7 @@
   A list of strings detailing what nodes can be "iterated".
   Usually doesn't need to be changed, unless you want to disable some
   items from being iterable.
+  
   </h6>
   
   
@@ -80,6 +81,7 @@
   <h6>
   
   Which items to retain extensions for
+  
   </h6>
   
   

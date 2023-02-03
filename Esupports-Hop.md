@@ -20,6 +20,7 @@
   <h6>
   
   List of strings specifying which filetypes to open in an external application
+  
   </h6>
   
   

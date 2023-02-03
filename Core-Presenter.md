@@ -23,6 +23,7 @@
   
   - `zen-mode` - https://github.com/folke/zen-mode.nvim
   - `truezen` - https://github.com/Pocco81/TrueZen.nvim
+  
   </h6>
   
   ```lua

@@ -21,6 +21,7 @@
   
   If true will auto-configure the parsers to use the recommended setup.
   Sometimes `nvim-treesitter`'s repositories lag behind and this is the only good fix.
+  
   </h6>
   
   ```lua
@@ -36,6 +37,7 @@
   <h6>
   
   If true will automatically install parsers if they are not present.
+  
   </h6>
   
   ```lua
@@ -52,6 +54,7 @@
   
   Configurations for each parser as expected by `nvim-treesitter`.
   If you want to tweak your parser configs you can do so here.
+  
   </h6>
   
   

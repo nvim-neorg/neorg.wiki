@@ -40,6 +40,7 @@ It takes 3 arguments:
   
   The directory to export to when running `:Neorg export directory`.
   The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+  
   </h6>
   
   ```lua

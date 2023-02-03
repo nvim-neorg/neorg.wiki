@@ -32,6 +32,7 @@ Some available keybinds
   <h6>
   
   The order of cycling between todo items
+  
   </h6>
   
   
