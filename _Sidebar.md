@@ -28,6 +28,7 @@
 - [`core.neorgcmd.commands.module.load`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List)
 - [`core.neorgcmd.commands.return`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-return)
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion)
+- [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer)
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman)
 - [`core.norg.dirman.utils`](https://github.com/nvim-neorg/neorg/wiki/Dirman-Utils)
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop)

@@ -61,6 +61,7 @@ and are not critical to editing `.norg` files. Below is a list of all modules th
 - [`core.integrations.truezen`](https://github.com/nvim-neorg/neorg/wiki/Truezen-Integration) - Integrates the TrueZen module for use within Neorg.
 - [`core.integrations.zen_mode`](https://github.com/nvim-neorg/neorg/wiki/ZenMode-Integration) - Integrates and exposes the functionality of `zen-mode` in Neorg.
 - [`core.norg.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
+- [`core.norg.concealer`](https://github.com/nvim-neorg/neorg/wiki/Concealer) - Enhances the basic Neorg experience by using icons instead of text.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.norg.dirman.utils`](https://github.com/nvim-neorg/neorg/wiki/Dirman-Utils) - A set of utilities for the @core.norg.dirman module.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
