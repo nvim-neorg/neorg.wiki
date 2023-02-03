@@ -32,6 +32,6 @@
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.fs`](https://github.com/nvim-neorg/neorg/wiki/Filesystem) - A cross-platform set of utilities to traverse filesystems.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
