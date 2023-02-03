@@ -1,7 +1,17 @@
-# The `core.tangle` Module
-An Advanced Code Block Exporter.
+<div align="center">
 
-## Overview
+# `core.tangle`
+
+### 
+
+
+
+
+
+</div>
+
+# Overview
+
 The goal of this module is to allow users to spit out the contents of code blocks into
 many different files. This is the primary component required for a literate configuration in Neorg.
 
@@ -142,51 +152,12 @@ print("Ayo")
 ```
 The first code block will be tangled to `./output.lua`, the second code block will also be tangled to `./output.lua` and the third code block will be ignored.
 
-## Configuration
-This module exposes no customization options.
-## Keybinds
-This module defines no keybinds.
+# Configuration
 
-## How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
-  ```lua
-  ["core.defaults"] = {},
-  ```
-  In your Neorg setup.
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.tangle"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.tangle` to your liking.
+This module provides no configuration options!
 
----
+# Required Modules
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.tangle` exposes. All of these functions reside in the `public` table.
-
-- `tangle`
-
-### Examples
-None Provided
-
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
-
-### Imports
-This module does not import any other files.
-
-### Requires
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
-### Required by
-This module isn't required by any other module.

@@ -1,7 +1,17 @@
-# Journal module for Neorg
-Easily create files for a journal.
+<div align="center">
 
-## Overview
+# `core.norg.journal`
+
+### Journal module for Neorg
+
+
+
+
+
+</div>
+
+# Overview
+
 How to use this module:
 This module creates five commands.
 - `:Neorg journal today`
@@ -18,144 +28,108 @@ This command creates or updates a TOC file containing all the entries located in
 - `:Neorg journal toc open`
 This command opens the TOC file without updating it.
 
-## Configuration
+# Configuration
 
-<dl>
-<dt>
-workspace
-</dt>
-
-<dd>
-which workspace to use for the journal files, default is the current
-
-  Default value: `nil`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-journal_folder
-</dt>
-
-<dd>
-the name for the folder in which the journal files are put
-
-  Default value: `"journal"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-strategy
-</dt>
-
-<dd>
-The strategy to use to create directories
-can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
-a lua string with the format given to `os.date()` or a lua function
-that returns a lua string with the same format.
-
-  Default value: `"nested"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-template_name
-</dt>
-
-<dd>
-the name of the template file
-
-  Default value: `"template.norg"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-use_template
-</dt>
-
-<dd>
-use your journal_folder template
-
-  Default value: `true`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-toc_format
-</dt>
-
-<dd>
-formatter function used to generate the toc file
-receives a table that contains tables like { yy, mm, dd, link, title }
-must return a table of strings
-
-  Default value: `nil`
-</dd>
-</dl>
-
-## Keybinds
-This module defines no keybinds.
-
-## How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
+* <details open>
+  
+  <summary><code>journal_folder</code> (string)</summary>
+  
+  <h6>
+  
+  The name for the folder in which the journal files are put
+  </h6>
+  
   ```lua
-  ["core.defaults"] = {},
+  "journal"
   ```
-  In your Neorg setup.
-- To manually load the module, place this code in your Neorg setup:
+  
+  </details>
+
+* <details open>
+  
+  <summary><code>strategy</code> (string)</summary>
+  
+  <h6>
+  
+  The strategy to use to create directories
+  can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
+  a lua string with the format given to `os.date()` or a lua function
+  that returns a lua string with the same format.
+  </h6>
+  
   ```lua
-  ["core.norg.journal"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  "nested"
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.journal` to your liking.
+  
+  </details>
 
----
+* <details open>
+  
+  <summary><code>template_name</code> (string)</summary>
+  
+  <h6>
+  
+  The name of the template file
+  </h6>
+  
+  ```lua
+  "template.norg"
+  ```
+  
+  </details>
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.norg.journal` exposes. All of these functions reside in the `public` table.
+* <details open>
+  
+  <summary><code>toc_format</code> (nil)</summary>
+  
+  <h6>
+  
+  Formatter function used to generate the toc file
+  receives a table that contains tables like { yy, mm, dd, link, title }
+  must return a table of strings
+  </h6>
+  
+  ```lua
+  nil
+  ```
+  
+  </details>
 
-No public functions exposed.
+* <details open>
+  
+  <summary><code>use_template</code> (boolean)</summary>
+  
+  <h6>
+  
+  Use your journal_folder template
+  </h6>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
 
-### Examples
-#### Changing TOC format to divide year in quarters
-```lua
--- In your ["core.norg.journal"] options, change toc_format to a function like this:
-```
+* <details open>
+  
+  <summary><code>workspace</code> (nil)</summary>
+  
+  <h6>
+  
+  Which workspace to use for the journal files, default is the current
+  </h6>
+  
+  ```lua
+  nil
+  ```
+  
+  </details>
 
-#### toc_format
-```lua
--- Convert the entries into a certain format
-```
 
+# Required Modules
 
-## Extra Info
-### Version
-This module supports at least version **0.0.9**.
-The current Neorg version is **1.0.0**.
-
-### Imports
-This module does not import any other files.
-
-### Requires
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
-### Required by
-This module isn't required by any other module.

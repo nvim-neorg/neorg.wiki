@@ -1,7 +1,17 @@
-# Directory manager for Neorg.
-This module is be responsible for managing directories full of .norg files.
+<div align="center">
 
-## Overview
+# `core.norg.dirman`
+
+### Directory manager for Neorg.
+
+
+
+
+
+</div>
+
+# Overview
+
 It will provide other modules the ability to see which directories the user is in,
 automatically changing directories, and other API bits and bobs that will allow things like telescope.nvim integration.
 
@@ -30,121 +40,90 @@ To query the current workspace, run `:Neorg workspace`. To set the workspace, ru
 After a recent update dirman will no longer change the current working directory after switching workspace.
 To get the best experience it's recommended to set the `autochdir` Neovim option.
 
-## Configuration
+# Configuration
 
-<dl>
-<dt>
-workspaces
-</dt>
-
-<dd>
-The list of active workspaces
-
-  Default Value:
-  ```lua
+* <details open>
   
-  ```
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-index
-</dt>
-
-<dd>
-The name for the index file
-
-  Default value: `"index.norg"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-default_workspace
-</dt>
-
-<dd>
-The default workspace to set whenever Neovim starts.
-
-  Default value: `nil`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-open_last_workspace
-</dt>
-
-<dd>
-Whether to open the last workspace's index file when `nvim` is executed
-without arguments.
-May also be set to the string `"default"`, due to which Neorg will always
-open up the index file for the workspace defined in `default_workspace`.
-
-  Default value: `false`
-</dd>
-</dl>
-
-## Keybinds
-- [`<NeorgLeader> + nn`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L45) - Creates a new .norg file to take notes in
-
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
+  <summary><code>default_workspace</code> (nil)</summary>
+  
+  <h6>
+  
+  The default workspace to set whenever Neovim starts.
+  </h6>
+  
   ```lua
-  ["core.norg.dirman"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  nil
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.dirman` to your liking.
+  
+  </details>
 
----
+* <details open>
+  
+  <summary><code>index</code> (string)</summary>
+  
+  <h6>
+  
+  The name for the index file
+  </h6>
+  
+  ```lua
+  "index.norg"
+  ```
+  
+  </details>
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.norg.dirman` exposes. All of these functions reside in the `public` table.
+* <details open>
+  
+  <summary><code>open_last_workspace</code> (boolean)</summary>
+  
+  <h6>
+  
+  Whether to open the last workspace's index file when `nvim` is executed
+  without arguments.
+  May also be set to the string `"default"`, due to which Neorg will always
+  open up the index file for the workspace defined in `default_workspace`.
+  </h6>
+  
+  ```lua
+  false
+  ```
+  
+  </details>
 
-- `set_workspace`
-- `set_last_workspace`
-- `open_workspace`
-- `open_file`
-- `get_workspace_names`
-- `get_file_bufnr`
-- `get_norg_files`
-- `add_workspace`
-- `get_workspace_match`
-- `set_closest_workspace_match`
-- `sync`
-- `get_current_workspace`
-- `get_workspaces`
-- `get_workspace`
-- `file_exists`
-- `create_file`
-- `touch_file`
+* <details open>
+  
+  <summary><code>workspaces</code> (table)</summary>
+  
+  <h6>
+  
+  The list of active workspaces
+  </h6>
+  
+  
+   * <details>
+     
+     <summary><code>default</code> (string)</summary>
+     
+     <br>
+     
+     ```lua
+     vim.fn.getcwd()
+     ```
+     
+     </details>
+  
+  
+  </details>
 
-### Examples
-None Provided
 
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
+# Required Modules
 
-### Imports
-This module does not import any other files.
-
-### Requires
-- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 - [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
+- [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 
-### Required by
+# Required By
+
 - [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.

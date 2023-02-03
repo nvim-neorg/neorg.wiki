@@ -1,52 +1,22 @@
-# Integrating Neorg with `nvim-compe`
-A module for integrating nvim-compe with Neorg.
+<div align="center">
 
-## Overview
+# `core.integrations.nvim-compe`
+
+### Integrating Neorg with `nvim-compe`
+
+
+
+
+
+</div>
+
+# Overview
+
 A module for integrating nvim-compe with Neorg.
 Works with core.norg.completion to provide intelligent completions.
 
-## Configuration
-This module exposes no customization options.
-## Keybinds
-This module defines no keybinds.
+# Configuration
 
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.integrations.nvim-compe"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.integrations.nvim-compe` to your liking.
+This module provides no configuration options!
 
----
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.integrations.nvim-compe` exposes. All of these functions reside in the `public` table.
-
-- `complete`
-- `create_abstracted_context`
-- `determine`
-- `confirm`
-- `create_source`
-
-### Examples
-None Provided
-
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
-
-### Imports
-This module does not import any other files.
-
-### Requires
-This module does not require any other modules to operate.
-
-### Required by
-This module isn't required by any other module.

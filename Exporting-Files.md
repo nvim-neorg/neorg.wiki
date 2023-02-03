@@ -1,7 +1,17 @@
-# Converting Neorg Files to other Filetypes with `core.export`
-Exports Neorg documents into any other supported filetype.
+<div align="center">
 
-## Overview
+# `core.export`
+
+### Converting Neorg Files to other Filetypes with `core.export`
+
+
+
+
+
+</div>
+
+# Overview
+
 All export functionality is provided by the `:Neorg export` command.
 
 To export the currently opened buffer to another file format, you should use the `:Neorg export to-file` command.
@@ -20,58 +30,26 @@ It takes 3 arguments:
 - `output-dir` (optional) - a custom output directory to use. If not provided will fall back to `config.public.export_dir`
   (see [configuration](#configuration)).
 
-## Configuration
+# Configuration
 
-<dl>
-<dt>
-export_dir
-</dt>
-
-<dd>
-The directory to export to when running `:Neorg export directory`.
-The string can be formatted with the special keys: `<export-dir>` and `<language>`.
-
-  Default value: `"<export-dir>/<language>-export"`
-</dd>
-</dl>
-
-## Keybinds
-This module defines no keybinds.
-
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
+* <details open>
+  
+  <summary><code>export_dir</code> (string)</summary>
+  
+  <h6>
+  
+  The directory to export to when running `:Neorg export directory`.
+  The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+  </h6>
+  
   ```lua
-  ["core.export"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  "<export-dir>/<language>-export"
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.export` to your liking.
+  
+  </details>
 
----
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.export` exposes. All of these functions reside in the `public` table.
+# Required Modules
 
-- `get_converter`
-- `export`
-
-### Examples
-None Provided
-
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
-
-### Imports
-This module does not import any other files.
-
-### Requires
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
-### Required by
-This module isn't required by any other module.

@@ -1,47 +1,25 @@
-# Provides `:Neorg load ...` command
-Load a new module dynamically.
+<div align="center">
 
-## Overview
-After loading the module run `:Neorg module load <module_path>` to dynamically load in a new module.
+# `core.neorgcmd.commands.module.list`
 
-## Configuration
-This module exposes no customization options.
-## Keybinds
-This module defines no keybinds.
+### Provides `:Neorg list` command
 
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.neorgcmd.commands.module.load"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.neorgcmd.commands.module.load` to your liking.
 
----
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.neorgcmd.commands.module.load` exposes. All of these functions reside in the `public` table.
 
-No public functions exposed.
 
-### Examples
-None Provided
+</div>
 
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
+# Overview
 
-### Imports
-This module does not import any other files.
+After module is loaded execute `:Neorg module list` to see a primitive list of currently loaded modules.
 
-### Requires
+# Configuration
+
+This module provides no configuration options!
+
+# Required Modules
+
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 
-### Required by
-This module isn't required by any other module.

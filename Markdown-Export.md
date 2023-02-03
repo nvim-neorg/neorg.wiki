@@ -1,119 +1,178 @@
-# Neorg's Markdown Exporter
-Interface for `core.export` to allow exporting to markdown.
+<div align="center">
 
-## Overview
+# `core.export.markdown`
+
+### Neorg's Markdown Exporter
+
+
+
+
+
+</div>
+
+# Overview
+
 This module exists as an interface for `core.export` to export `.norg` files to MD.
 As a user the only reason you would ever have to touch this module is to configure *how* you'd
 like your markdown to be exported (i.e. do you want to support certain extensions during the export).
 
-## Configuration
+# Configuration
 
-<dl>
-<dt>
-extensions
-</dt>
-
-<dd>
-Any extensions you may want to use when exporting to markdown. By
-default no extensions are loaded (the exporter is commonmark compliant).
-You can also set this value to `"all"` to enable all extensions.
-The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-items-extended`,
-`definition-lists`, `mathematics` and 'metadata'.
-
-  Default Value:
-  ```lua
+* <details open>
   
-  ```
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-mathematics
-</dt>
-
-<dd>
-Data about how to render mathematics.
-The default is recommended as it is the most common, although certain flavours
-of markdown use different syntax.
-
-  Default Value:
-  ```lua
+  <summary><code>extension</code> (string)</summary>
   
-  ```
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-metadata
-</dt>
-
-<dd>
-Data about how to render metadata
-There are a few ways to render metadata blocks, but this is the most
-common.
-
-  Default Value:
-  ```lua
+  <h6>
   
-  ```
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-extension
-</dt>
-
-<dd>
-Used by the exporter to know what extension to use
-when creating markdown files.
-The default is recommended, although you can change it.
-
-  Default value: `"md"`
-</dd>
-</dl>
-
-## Keybinds
-This module defines no keybinds.
-
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
+  Used by the exporter to know what extension to use
+  when creating markdown files.
+  The default is recommended, although you can change it.
+  </h6>
+  
   ```lua
-  ["core.export.markdown"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  "md"
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.export.markdown` to your liking.
+  
+  </details>
 
----
+* <details open>
+  
+  <summary><code>extensions</code> (empty list)</summary>
+  
+  <h6>
+  
+  Any extensions you may want to use when exporting to markdown. By
+  default no extensions are loaded (the exporter is commonmark compliant).
+  You can also set this value to `"all"` to enable all extensions.
+  The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-items-extended`,
+  `definition-lists`, `mathematics` and 'metadata'.
+  </h6>
+  
+  
+  
+  
+  </details>
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.export.markdown` exposes. All of these functions reside in the `public` table.
+* <details open>
+  
+  <summary><code>mathematics</code> (table)</summary>
+  
+  <h6>
+  
+  Data about how to render mathematics.
+  The default is recommended as it is the most common, although certain flavours
+  of markdown use different syntax.
+  </h6>
+  
+  
+   * <details>
+     
+     <summary><code>block</code> (table)</summary>
+     
+     <br>
+     
+     
+       * <details>
+         
+         <summary><code>end</code> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "$$"
+         ```
+         
+         </details>
+       * <details>
+         
+         <summary><code>start</code> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "$$"
+         ```
+         
+         </details>
+     
+     
+     </details>
+   * <details>
+     
+     <summary><code>inline</code> (table)</summary>
+     
+     <br>
+     
+     
+       * <details>
+         
+         <summary><code>end</code> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "$"
+         ```
+         
+         </details>
+       * <details>
+         
+         <summary><code>start</code> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "$"
+         ```
+         
+         </details>
+     
+     
+     </details>
+  
+  
+  </details>
 
-No public functions exposed.
+* <details open>
+  
+  <summary><code>metadata</code> (table)</summary>
+  
+  <h6>
+  
+  Data about how to render metadata
+  There are a few ways to render metadata blocks, but this is the most
+  common.
+  </h6>
+  
+  
+   * <details>
+     
+     <summary><code>end</code> (string)</summary>
+     
+     <br>
+     
+     ```lua
+     "---"
+     ```
+     
+     </details>
+   * <details>
+     
+     <summary><code>start</code> (string)</summary>
+     
+     <br>
+     
+     ```lua
+     "---"
+     ```
+     
+     </details>
+  
+  
+  </details>
 
-### Examples
-None Provided
 
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
+# Required Modules
 
-### Imports
-This module does not import any other files.
-
-### Requires
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 
-### Required by
-This module isn't required by any other module.

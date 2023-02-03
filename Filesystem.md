@@ -1,47 +1,21 @@
-# Module for Filesystem Operations
-A cross-platform set of utilities to traverse filesystems.
+<div align="center">
 
-## Overview
+# `core.fs`
 
-## Configuration
-This module exposes no customization options.
-## Keybinds
-This module defines no keybinds.
+### Module for Filesystem Operations
 
-## How to Apply
-- To manually load the module, place this code in your Neorg setup:
-  ```lua
-  ["core.fs"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
-  ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.fs` to your liking.
 
----
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.fs` exposes. All of these functions reside in the `public` table.
 
-- `copy_directory`
-- `directory_map`
 
-### Examples
-None Provided
+</div>
 
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
 
-### Imports
-This module does not import any other files.
+# Configuration
 
-### Requires
-This module does not require any other modules to operate.
+This module provides no configuration options!
 
-### Required by
-This module isn't required by any other module.
+
+# Required By
+
+- [`core.upgrade`](https://github.com/nvim-neorg/neorg/wiki/Upgrade) - Converts old versions of the Norg syntax to newer ones.

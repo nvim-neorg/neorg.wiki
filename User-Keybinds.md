@@ -1,7 +1,17 @@
-# The Keybinds Module
-Module for managing keybindings with Neorg mode support.
+<div align="center">
 
-## Overview
+# `core.keybinds`
+
+### The Keybinds Module
+
+
+
+
+
+</div>
+
+# Overview
+
 
 ### Disabling Default Keybinds
 By default when you load the `core.keybinds` module all keybinds will be enabled.
@@ -46,139 +56,99 @@ every keybind bit by bit.
 }
 ```
 
-## Configuration
+# Configuration
 
-<dl>
-<dt>
-default_keybinds
-</dt>
-
-<dd>
-Use the default keybinds provided in https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua
-
-  Default value: `true`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-neorg_leader
-</dt>
-
-<dd>
-Prefix for some Neorg keybinds
-
-  Default value: `"<LocalLeader>"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-hook
-</dt>
-
-<dd>
-Function to be invoked that allows the user to change their keybinds
-
-  Default value: `nil`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-keybind_preset
-</dt>
-
-<dd>
-The keybind preset to use
-
-  Default value: `"neorg"`
-</dd>
-</dl>
-
-
-<dl>
-<dt>
-keybind_presets
-</dt>
-
-<dd>
-An array of functions, each one corresponding to a separate preset
-
-  Default Value:
-  ```lua
+* <details open>
   
-  ```
-</dd>
-</dl>
-
-## Keybinds
-This module defines no keybinds.
-
-## How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
+  <summary><code>default_keybinds</code> (boolean)</summary>
+  
+  <h6>
+  
+  Use the default keybinds provided in https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua
+  </h6>
+  
   ```lua
-  ["core.defaults"] = {},
+  true
   ```
-  In your Neorg setup.
-- To manually load the module, place this code in your Neorg setup:
+  
+  </details>
+
+* <details open>
+  
+  <summary><code>hook</code> (nil)</summary>
+  
+  <h6>
+  
+  Function to be invoked that allows the user to change their keybinds
+  </h6>
+  
   ```lua
-  ["core.keybinds"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  nil
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.keybinds` to your liking.
+  
+  </details>
 
----
+* <details open>
+  
+  <summary><code>keybind_preset</code> (string)</summary>
+  
+  <h6>
+  
+  The keybind preset to use
+  </h6>
+  
+  ```lua
+  "neorg"
+  ```
+  
+  </details>
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.keybinds` exposes. All of these functions reside in the `public` table.
+* <details open>
+  
+  <summary><code>keybind_presets</code> (empty list)</summary>
+  
+  <h6>
+  
+  An array of functions, each one corresponding to a separate preset
+  </h6>
+  
+  
+  
+  
+  </details>
 
-- `register_keybind`
-- `bind_all`
-- `register_keybinds`
-- `sync`
-- `request_keys`
-
-### Examples
-#### Create keybinds in your module
-```lua
--- The process of defining a keybind is only a tiny bit more involved than defining e.g. an autocommand. Let's see what differs in creating a keybind rather than creating an autocommand:
-```
-
-#### Attach some keys to the create keybind
-```lua
--- To invoke a keybind, we can then use :Neorg keybind norg test.module.my_keybind.
-```
+* <details open>
+  
+  <summary><code>neorg_leader</code> (string)</summary>
+  
+  <h6>
+  
+  Prefix for some Neorg keybinds
+  </h6>
+  
+  ```lua
+  "<LocalLeader>"
+  ```
+  
+  </details>
 
 
-## Extra Info
-### Version
-This module supports at least version **0.0.9**.
-The current Neorg version is **1.0.0**.
+# Required Modules
 
-### Imports
-- [`core.keybinds.keybinds`](https://github.com/nvim-neorg/neorg/tree/main/lua/neorg/modules/core/keybinds/keybinds.lua)
-
-### Requires
-- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
+- [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 
-### Required by
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+# Required By
+
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
-- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
-- [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
+- [`core.itero`](https://github.com/nvim-neorg/neorg/wiki/Itero) - Module designed to continue lists, headings and other iterables.
+- [`core.looking-glass`](https://github.com/nvim-neorg/neorg/wiki/Looking-Glass) - Allows for editing of code blocks within a separate buffer.
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
-- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
+- [`core.promo`](https://github.com/nvim-neorg/neorg/wiki/Promo) - Promotes or demotes nestable items within Neorg files.
+- [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
+- [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.

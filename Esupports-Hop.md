@@ -1,76 +1,61 @@
-# Jump from Neorg links
-"Hop" between Neorg links, following them with a single keypress.
+<div align="center">
 
-## Overview
+# `core.norg.esupports.hop`
 
-## Configuration
+### Jump from Neorg links
 
-<dl>
-<dt>
-external_filetypes
-</dt>
 
-<dd>
-List of strings specifying which filetypes to open in an external application
 
-  Default Value:
-  ```lua
+
+
+</div>
+
+
+# Configuration
+
+* <details open>
   
-  ```
-</dd>
-</dl>
+  <summary><code>external_filetypes</code> (empty list)</summary>
+  
+  <h6>
+  
+  List of strings specifying which filetypes to open in an external application
+  </h6>
+  
+  
+  
+  
+  </details>
 
-## Keybinds
-- [`gF`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L51) - Move to the previous heading in the document
-- [`<M-CR>`](https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua#L54) (with "vsplit") - Hop to the target of the TOC link
-
-## How to Apply
-- This module is already present in the [`core.defaults`](https://github.com/nvim-neorg/neorg/wiki/Defaults) metamodule.
-  You can load the module with:
+* <details open>
+  
+  <summary><code>fuzzing_threshold</code> (number)</summary>
+  
+  <br>
+  
   ```lua
-  ["core.defaults"] = {},
+  0.5
   ```
-  In your Neorg setup.
-- To manually load the module, place this code in your Neorg setup:
+  
+  </details>
+
+* <details open>
+  
+  <summary><code>lookahead</code> (boolean)</summary>
+  
+  <br>
+  
   ```lua
-  ["core.norg.esupports.hop"] = {
-     config = { -- Note that this table is optional and doesn't need to be provided
-         -- Configuration here
-     }
-  }
+  true
   ```
-  Consult the [configuration](#Configuration) section to see how you can configure `core.norg.esupports.hop` to your liking.
+  
+  </details>
 
----
 
-# Technical Information
-## Developer Usage
-### Public API
-This segment will detail all of the functions `core.norg.esupports.hop` exposes. All of these functions reside in the `public` table.
+# Required Modules
 
-- `locate_anchor_declaration_target`
-- `lookahead_link_node`
-- `follow_link`
-- `locate_link_target`
-- `extract_link_node`
-- `parse_link`
-
-### Examples
-None Provided
-
-## Extra Info
-### Version
-This module supports at least version **1.0.0**.
-The current Neorg version is **1.0.0**.
-
-### Imports
-This module does not import any other files.
-
-### Requires
-- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
+- [`core.norg.dirman.utils`](https://github.com/nvim-neorg/neorg/wiki/Dirman-Utils) - A set of utilities for the @core.norg.dirman module.
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
-- `core.norg.dirman.utils` - undocumented module
 
-### Required by
-- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/Qol-Toc) - Generates a Table of Content from the Neorg file.
