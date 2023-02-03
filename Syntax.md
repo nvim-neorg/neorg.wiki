@@ -25,7 +25,11 @@
   
   <h6>
   
+  <div>
+  
   Same behaviour as https://github.com/nvim-neorg/neorg/wiki/Concealer
+  
+  </div>
   
   </h6>
   

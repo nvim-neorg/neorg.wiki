@@ -19,7 +19,11 @@
   
   <h6>
   
+  <div>
+  
   List of strings specifying which filetypes to open in an external application
+  
+  </div>
   
   </h6>
   

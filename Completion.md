@@ -26,11 +26,15 @@ page for the engine you selected ([`nvim-cmp`](https://github.com/nvim-neorg/neo
   
   <h6>
   
+  <div>
+  
   The engine to use for completion.
   
   Possible values:
   - [`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
   - [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
+  
+  </div>
   
   </h6>
   

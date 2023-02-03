@@ -48,7 +48,11 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   
   <h6>
   
+  <div>
+  
   The default workspace to set whenever Neovim starts.
+  
+  </div>
   
   </h6>
   
@@ -64,7 +68,11 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   
   <h6>
   
+  <div>
+  
   The name for the index file
+  
+  </div>
   
   </h6>
   
@@ -80,10 +88,14 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   
   <h6>
   
+  <div>
+  
   Whether to open the last workspace's index file when `nvim` is executed
   without arguments.
   May also be set to the string `"default"`, due to which Neorg will always
   open up the index file for the workspace defined in `default_workspace`.
+  
+  </div>
   
   </h6>
   
@@ -99,7 +111,11 @@ To get the best experience it's recommended to set the `autochdir` Neovim option
   
   <h6>
   
+  <div>
+  
   The list of active workspaces
+  
+  </div>
   
   </h6>
   

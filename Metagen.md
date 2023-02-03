@@ -19,7 +19,11 @@
   
   <h6>
   
+  <div>
+  
   Custom delimiter between tag and value
+  
+  </div>
   
   </h6>
   
@@ -35,7 +39,11 @@
   
   <h6>
   
+  <div>
+  
   How to generate a tabulation inside the `@document.meta` tag
+  
+  </div>
   
   </h6>
   
@@ -51,7 +59,11 @@
   
   <h6>
   
+  <div>
+  
   Custom template to use for generating content inside `@document.meta` tag
+  
+  </div>
   
   </h6>
   
@@ -290,10 +302,14 @@
   
   <h6>
   
+  <div>
+  
   One of "none", "auto" or "empty"
   - None generates no metadata
   - Auto generates metadata if it is not present
   - Empty generates metadata only for new files/buffers.
+  
+  </div>
   
   </h6>
   
@@ -309,7 +325,11 @@
   
   <h6>
   
+  <div>
+  
   Whether updated date field should be automatically updated on save if required
+  
+  </div>
   
   </h6>
   

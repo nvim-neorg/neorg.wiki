@@ -36,7 +36,11 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   The name for the folder in which the journal files are put
+  
+  </div>
   
   </h6>
   
@@ -52,10 +56,14 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   The strategy to use to create directories
   can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
   a lua string with the format given to `os.date()` or a lua function
   that returns a lua string with the same format.
+  
+  </div>
   
   </h6>
   
@@ -71,7 +79,11 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   The name of the template file
+  
+  </div>
   
   </h6>
   
@@ -87,9 +99,13 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   Formatter function used to generate the toc file
   receives a table that contains tables like { yy, mm, dd, link, title }
   must return a table of strings
+  
+  </div>
   
   </h6>
   
@@ -105,7 +121,11 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   Use your journal_folder template
+  
+  </div>
   
   </h6>
   
@@ -121,7 +141,11 @@ This command opens the TOC file without updating it.
   
   <h6>
   
+  <div>
+  
   Which workspace to use for the journal files, default is the current
+  
+  </div>
   
   </h6>
   

@@ -38,8 +38,12 @@ It takes 3 arguments:
   
   <h6>
   
+  <div>
+  
   The directory to export to when running `:Neorg export directory`.
   The string can be formatted with the special keys: `<export-dir>` and `<language>`.
+  
+  </div>
   
   </h6>
   

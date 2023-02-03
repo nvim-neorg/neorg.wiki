@@ -19,7 +19,11 @@
   
   <h6>
   
+  <div>
+  
   Full path to store data (saved in mpack data format)
+  
+  </div>
   
   </h6>
   

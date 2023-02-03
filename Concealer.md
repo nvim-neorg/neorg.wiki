@@ -47,7 +47,11 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <h6>
   
+  <div>
+  
   Options related to dimming code block backgrounds
+  
+  </div>
   
   </h6>
   
@@ -58,9 +62,13 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      Will adapt based on the `conceallevel` option.
      If `conceallevel` > 0, then only the content will be dimmed,
      else the whole code block will be dimmed.
+     
+     </div>
      
      </h6>
      
@@ -75,8 +83,12 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      If `true` will conceal the `@code` and `@end` portion of the code
      block.
+     
+     </div>
      
      </h6>
      
@@ -91,8 +103,12 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      If true will only dim the content of the code block,
      not the code block itself.
+     
+     </div>
      
      </h6>
      
@@ -107,7 +123,11 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      Whether you want to dim code blocks
+     
+     </div>
      
      </h6>
      
@@ -122,9 +142,13 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      Additional padding to apply to either the left or the right.
      Making these values negative is undefined behaviour (it may work, but
      it's not officially supported).
+     
+     </div>
      
      </h6>
      
@@ -160,6 +184,8 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <h6>
      
+     <div>
+     
      The width to use for code block backgrounds.
      
      When set to `fullwidth` (the default), will create a background
@@ -167,6 +193,8 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      When set to `content`, will only span as far as the longest line
      within the code block.
+     
+     </div>
      
      </h6>
      
@@ -185,11 +213,15 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <h6>
   
+  <div>
+  
   If true, Neorg will enable folding by default for `.norg` documents.
   You may use the inbuilt Neovim folding options like `foldnestmax`,
   `foldlevelstart` and others to then tune the behaviour to your liking.
   
   Set to `false` if you do not want Neorg setting anything.
+  
+  </div>
   
   </h6>
   
@@ -205,9 +237,13 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <h6>
   
+  <div>
+  
   Which icon preset to use
   Go to [imports](#imports) to see which ones are currently defined
   E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
+  
+  </div>
   
   </h6>
   
@@ -223,7 +259,11 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <h6>
   
+  <div>
+  
   Configuration for icons: their looks and behaviours are contained here
+  
+  </div>
   
   </h6>
   
@@ -2585,9 +2625,13 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <h6>
   
+  <div>
+  
   Options related to concealer performance.
   These options are put into effect when the concealer
   has to deal with very large files.
+  
+  </div>
   
   </h6>
   

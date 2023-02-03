@@ -19,8 +19,12 @@
   
   <h6>
   
+  <div>
+  
   Whether to prompt the user to back up their file
   every time they want to upgrade a `.norg` document.
+  
+  </div>
   
   </h6>
   

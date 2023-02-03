@@ -64,7 +64,11 @@ every keybind bit by bit.
   
   <h6>
   
+  <div>
+  
   Use the default keybinds provided in https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/keybinds.lua
+  
+  </div>
   
   </h6>
   
@@ -80,7 +84,11 @@ every keybind bit by bit.
   
   <h6>
   
+  <div>
+  
   Function to be invoked that allows the user to change their keybinds
+  
+  </div>
   
   </h6>
   
@@ -96,7 +104,11 @@ every keybind bit by bit.
   
   <h6>
   
+  <div>
+  
   The keybind preset to use
+  
+  </div>
   
   </h6>
   
@@ -112,7 +124,11 @@ every keybind bit by bit.
   
   <h6>
   
+  <div>
+  
   An array of functions, each one corresponding to a separate preset
+  
+  </div>
   
   </h6>
   
@@ -127,7 +143,11 @@ every keybind bit by bit.
   
   <h6>
   
+  <div>
+  
   Prefix for some Neorg keybinds
+  
+  </div>
   
   </h6>
   

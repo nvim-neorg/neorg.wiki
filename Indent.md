@@ -387,7 +387,11 @@
      
      <h6>
      
+     <div>
+     
      For any object that can exist under headings
+     
+     </div>
      
      </h6>
      
@@ -402,7 +406,11 @@
      
      <h6>
      
+     <div>
+     
      For any object that should be indented under a list
+     
+     </div>
      
      </h6>
      

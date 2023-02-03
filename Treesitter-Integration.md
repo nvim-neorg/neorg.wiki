@@ -19,8 +19,12 @@
   
   <h6>
   
+  <div>
+  
   If true will auto-configure the parsers to use the recommended setup.
   Sometimes `nvim-treesitter`'s repositories lag behind and this is the only good fix.
+  
+  </div>
   
   </h6>
   
@@ -36,7 +40,11 @@
   
   <h6>
   
+  <div>
+  
   If true will automatically install parsers if they are not present.
+  
+  </div>
   
   </h6>
   
@@ -52,8 +60,12 @@
   
   <h6>
   
+  <div>
+  
   Configurations for each parser as expected by `nvim-treesitter`.
   If you want to tweak your parser configs you can do so here.
+  
+  </div>
   
   </h6>
   

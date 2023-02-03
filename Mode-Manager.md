@@ -29,7 +29,11 @@ which can be used by the user to switch modes.
   
   <h6>
   
+  <div>
+  
   Stores the current mode
+  
+  </div>
   
   </h6>
   
@@ -45,7 +49,11 @@ which can be used by the user to switch modes.
   
   <h6>
   
+  <div>
+  
   Stores the previous mode
+  
+  </div>
   
   </h6>
   

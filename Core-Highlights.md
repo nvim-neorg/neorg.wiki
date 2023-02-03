@@ -19,7 +19,11 @@
   
   <h6>
   
+  <div>
+  
   Where and how to dim TS types
+  
+  </div>
   
   </h6>
   
@@ -171,7 +175,11 @@
   
   <h6>
   
+  <div>
+  
   The TS highlights for each Neorg type
+  
+  </div>
   
   </h6>
   
@@ -1884,9 +1892,13 @@
          
          <h6>
          
+         <div>
+         
          The + tells Neorg to link to an existing hl
          You may also supply any arguments you would to :highlight here
          Example: ["heading"] = "gui=underline",
+         
+         </div>
          
          </h6>
          
@@ -3382,6 +3394,8 @@
   
   <h6>
   
+  <div>
+  
   This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
   - When set to `false` the content of TODO items will not be coloured in any special way.
   - When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
@@ -3389,6 +3403,8 @@
   - When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
   
   Default value: "cancelled".
+  
+  </div>
   
   </h6>
   
