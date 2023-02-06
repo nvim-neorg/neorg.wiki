@@ -2,7 +2,7 @@
 
 # `core.neorgcmd.commands.module.load`
 
-### Provides `:Neorg load ...` command
+### Provides the `:Neorg load ...` Command
 
 
 
@@ -12,7 +12,8 @@
 
 # Overview
 
-After loading the module run `:Neorg module load <module_path>` to dynamically load in a new module.
+Upon exection (`:Neorg module load <module_path>`) dynamically docks a new module
+into the current Neorg environment. Useful to include modules as a one-off.
 
 # Configuration
 

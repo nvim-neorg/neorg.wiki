@@ -2,14 +2,21 @@
 
 # `core.norg.esupports.metagen`
 
-### Generate Neorg metadata
+### Manually Writing Metadata? No Thanks
 
-
+The metagen module automatically places relevant metadata at the top of your `.norg` files.
 
 
 
 </div>
 
+# Overview
+
+The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg update-metadata`.
+
+- The `inject-metadata` command will remove any existing metadata and overwrite it with fresh information.
+- The `update-metadata` preserves existing info, updating things like the `updated` fields (when the file
+  was last edited) as well as a few other non-destructive fields.
 
 # Configuration
 
@@ -72,7 +79,15 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The title field generates a title for the file based on the filename.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -104,7 +119,15 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The description field is always kept empty for the user to fill in.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -136,7 +159,15 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The authors field is autopopulated by querying the current user's system username.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -168,7 +199,15 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The categories field is always kept empty for the user to fill in.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -200,7 +239,15 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The created field is populated with the current date as returned by `os.date`.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -232,7 +279,16 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     When creating fresh, new metadata, the updated field is populated the same way
+     as the `created` date.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -264,7 +320,16 @@
      
      <summary> (list)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The version field determines which Norg version was used when
+     the file was created.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -305,9 +370,9 @@
   <div>
   
   One of "none", "auto" or "empty"
-  - None generates no metadata
-  - Auto generates metadata if it is not present
-  - Empty generates metadata only for new files/buffers.
+  - "none" generates no metadata
+  - "auto" generates metadata if it is not present
+  - "empty" generates metadata only for new files/buffers.
   
   </div>
   
@@ -343,6 +408,6 @@
 # Required Modules
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 

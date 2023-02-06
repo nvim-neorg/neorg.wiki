@@ -2,11 +2,11 @@
 
 # `core.integrations.treesitter`
 
-### TreeSitter integration in Neorg
+### Snazzy Treesitter Integration
 
 
 
-
+![module-showcase](https://user-images.githubusercontent.com/76052559/151668244-9805afc4-8c50-4925-85ec-1098aff5ede6.gif)
 
 </div>
 
@@ -22,7 +22,8 @@
   <div>
   
   If true will auto-configure the parsers to use the recommended setup.
-  Sometimes `nvim-treesitter`'s repositories lag behind and this is the only good fix.
+  Set to false only if you know what you're doing, or if the setting messes
+  with your personal configuration.
   
   </div>
   
@@ -42,7 +43,7 @@
   
   <div>
   
-  If true will automatically install parsers if they are not present.
+  If true will automatically install Norg parsers if they are not present.
   
   </div>
   
@@ -62,8 +63,8 @@
   
   <div>
   
-  Configurations for each parser as expected by `nvim-treesitter`.
-  If you want to tweak your parser configs you can do so here.
+  Configurations for each parser as required by `nvim-treesitter`.
+  If you would like to tweak your parser configs you may do so here.
   
   </div>
   
@@ -74,7 +75,15 @@
      
      <summary><code>norg</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Configuration for the mainline norg parser.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -149,7 +158,16 @@
      
      <summary><code>norg_meta</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Configuration for the metadata parser (used to parse the contents
+     of `@document.meta` blocks).
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -233,9 +251,9 @@
 - [`core.norg.esupports.hop`](https://github.com/nvim-neorg/neorg/wiki/Esupports-Hop) - "Hop" between Neorg links, following them with a single keypress.
 - [`core.norg.esupports.indent`](https://github.com/nvim-neorg/neorg/wiki/Indent) - A set of instructions for Neovim to indent Neorg documents.
 - [`core.norg.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen) - A Neorg module for generating document metadata automatically.
-- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily create files for a journal.
+- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily track a journal within Neorg.
 - [`core.norg.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre) - A Neorg module for moving around different elements up and down.
-- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/TOC) - Generates a table of contents for a given Neorg buffer.
+- [`core.norg.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/TOC) - Generates a table of contents for a given Norg buffer.
 - [`core.norg.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.promo`](https://github.com/nvim-neorg/neorg/wiki/Promo) - Promotes or demotes nestable items within Neorg files.

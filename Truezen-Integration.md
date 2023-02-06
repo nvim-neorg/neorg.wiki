@@ -10,6 +10,9 @@
 
 </div>
 
+# Overview
+
+This is a basic wrapper around truezen that allows one to toggle the atraxis mode programatically.
 
 # Configuration
 

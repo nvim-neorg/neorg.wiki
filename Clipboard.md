@@ -2,7 +2,7 @@
 
 # `core.clipboard`
 
-### Clipboard Module
+### Quality of Life Features for the Clipboard
 
 
 
@@ -12,7 +12,8 @@
 
 # Overview
 
-TODO
+The clipboard module is a minimal and generic module allowing to overwrite or add special behaviour to the
+`y` (yank) keybind in Neovim.
 
 # Configuration
 
@@ -20,5 +21,5 @@ This module provides no configuration options!
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

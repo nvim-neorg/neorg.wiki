@@ -2,42 +2,21 @@
 
 # `core.norg.concealer`
 
-### Concealer Module for Neorg
+### Display Markup as Icons, not Text
 
+The concealer module converts verbose markup elements into beautified icons for your viewing pleasure.
 
-
-
+![module-showcase](https://user-images.githubusercontent.com/76052559/216767027-726b451d-6da1-4d09-8fa4-d08ec4f93f54.png)
 
 </div>
 
 # Overview
 
-This module handles the iconification and concealing of several different
-syntax elements in your document.
+"Concealing" is the process of hiding away from plain sight. When writing raw Norg, long strings like
+`***** Hello` or `$$ Definition` can be distracting and sometimes unpleasant when sifting through large notes.
 
-Once anticonceal (https://github.com/neovim/neovim/pull/9496) is
-a thing, punctuation can be added (without removing the whitespace
-between the icon and actual text) like so:
-
-```lua
-icon = module.private.ordered_concealing.punctuation.dot(
-    module.private.ordered_concealing.icon_renderer.numeric
-)
-```
-
-Note: this will produce icons like `1.`, `2.`, etc.
-
-You can even chain multiple punctuation wrappers like so:
-
-```lua
-icon = module.private.ordered_concealing.punctuation.parenthesis(
-    module.private.ordered_concealing.punctuation.dot(
-        module.private.ordered_concealing.icon_renderer.numeric
-    )
-)
-```
-
-Note: this will produce icons like `1.)`, `2.)`, etc.
+To reduce the amount of cognitive load required to "parse" Norg documents with your own eyes, this module
+masks, or sometimes completely hides many categories of markup.
 
 # Configuration
 
@@ -49,7 +28,8 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <div>
   
-  Options related to dimming code block backgrounds
+  Options that control the behaviour of code block dimming
+  (placing a darker background behind `@code` tags).
   
   </div>
   
@@ -64,7 +44,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <div>
      
-     Will adapt based on the `conceallevel` option.
+     Will adapt the behaviour of based on the `conceallevel` option.
      If `conceallevel` > 0, then only the content will be dimmed,
      else the whole code block will be dimmed.
      
@@ -85,7 +65,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <div>
      
-     If `true` will conceal the `@code` and `@end` portion of the code
+     If `true` will conceal (hide) the `@code` and `@end` portion of the code
      block.
      
      </div>
@@ -105,8 +85,8 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <div>
      
-     If true will only dim the content of the code block,
-     not the code block itself.
+     If true will only dim the content of the code block (without the
+     `@code` and `@end` lines), not the entirety of the code block itself.
      
      </div>
      
@@ -125,7 +105,7 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <div>
      
-     Whether you want to dim code blocks
+     Whether to enable code block dimming
      
      </div>
      
@@ -144,9 +124,9 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <div>
      
-     Additional padding to apply to either the left or the right.
-     Making these values negative is undefined behaviour (it may work, but
-     it's not officially supported).
+     Additional padding to apply to either the left or the right. Making
+     these values negative is considered undefined behaviour (it is
+     likely to work, but it's not officially supported).
      
      </div>
      
@@ -239,9 +219,12 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <div>
   
-  Which icon preset to use
-  Go to [imports](#imports) to see which ones are currently defined
-  E.g `core.norg.concealer.preset_diamond` will be `preset = "diamond"`
+  Which icon preset to use.
+  
+  The currently available icon presets are:
+  - "basic" - use a mixture of icons (includes cute flower icons!)
+  - "diamond" - use diamond shapes for headings
+  - "varied" - use a mix of round and diamond shapes for headings; no cute flower icons though :(
   
   </div>
   
@@ -261,7 +244,14 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
   
   <div>
   
-  Configuration for icons: their looks and behaviours are contained here
+  Configuration for icons.
+  
+  This table contains the full configuration set for each icon, including
+  its query (where to be placed), render functions (how to be placed) and
+  characters to use.
+  
+  For most use cases, the only values that you should be changing are the `enabled` and
+  `icon` fields.
   
   </div>
   
@@ -2640,7 +2630,19 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <summary><code>increment</code> (number)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     How many lines each "chunk" of a file should take up.
+     
+     When the size of the buffer is greater than this value,
+     the buffer is then broken up into equal chunks and operations
+     are done individually on those chunks.
+     
+     </div>
+     
+     </h6>
      
      ```lua
      1250
@@ -2651,7 +2653,16 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <summary><code>interval</code> (number)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     How long the concealer should wait before starting to conceal
+     a new chunk.
+     
+     </div>
+     
+     </h6>
      
      ```lua
      500
@@ -2662,7 +2673,19 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <summary><code>max_debounce</code> (number)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     The maximum amount of recalculations that take place at a single time.
+     More operations than this count will be dropped.
+     
+     Especially useful when e.g. holding down `x` in a buffer, forcing
+     hundreds of recalculations at a time.
+     
+     </div>
+     
+     </h6>
      
      ```lua
      5
@@ -2673,7 +2696,16 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
      
      <summary><code>timeout</code> (number)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     How long the concealer should wait before starting to conceal
+     the buffer.
+     
+     </div>
+     
+     </h6>
      
      ```lua
      0
@@ -2688,5 +2720,5 @@ Note: this will produce icons like `1.)`, `2.)`, etc.
 # Required Modules
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

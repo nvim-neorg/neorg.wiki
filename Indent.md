@@ -2,7 +2,7 @@
 
 # `core.norg.esupports.indent`
 
-### Proper Indents with `core.norg.esupports.indent`
+### Formatting on the Fly
 
 
 
@@ -10,6 +10,18 @@
 
 </div>
 
+# Overview
+
+`core.norg.esupport.indent` uses Norg's format to unambiguously determine
+the indentation level for the current line.
+
+The indent calculation is aided by [treesitter](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration), which
+means that the quality of indents is "limited" by the quality of the produced syntax tree,
+which will get better and better with time.
+
+To reindent a file, you may use the inbuilt Neovim `=` opeartor.
+Indent levels are also calculated as you type, but may not be entirely correct
+due to incomplete syntax trees (if you find any such examples, then file an issue!).
 
 # Configuration
 
@@ -17,7 +29,15 @@
   
   <summary><code>format_on_enter</code> (boolean)</summary>
   
-  <br>
+  <h6>
+  
+  <div>
+  
+  When true, will reformat the current line every time you press `<CR>` (Enter).
+  
+  </div>
+  
+  </h6>
   
   ```lua
   true
@@ -29,7 +49,16 @@
   
   <summary><code>format_on_escape</code> (boolean)</summary>
   
-  <br>
+  <h6>
+  
+  <div>
+  
+  When true, will reformat the current line every time you press `<Esc>` (i.e. every
+  time you leave insert mode).
+  
+  </div>
+  
+  </h6>
   
   ```lua
   true
@@ -41,14 +70,36 @@
   
   <summary><code>indents</code> (table)</summary>
   
-  <br>
+  <h6>
+  
+  <div>
+  
+  The table of indentations.
+  
+  This table describes a set of node types and how they should be indented
+  when encountered in the syntax tree.
+  
+  It also allows for certain nodes to be given properties (modifiers), which
+  can additively stack indentation given more complex circumstances.
+  
+  </div>
+  
+  </h6>
   
   
    * <details>
      
      <summary><code>_</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Default behaviour for every other node not explicitly defined.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -90,7 +141,17 @@
      
      <summary><code>heading1</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -111,7 +172,17 @@
      
      <summary><code>heading2</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -132,7 +203,17 @@
      
      <summary><code>heading3</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -153,7 +234,17 @@
      
      <summary><code>heading4</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -174,7 +265,17 @@
      
      <summary><code>heading5</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -195,7 +296,17 @@
      
      <summary><code>heading6</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for headings.
+     
+     In "idiomatic norg", headings should not be indented.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -216,7 +327,15 @@
      
      <summary><code>paragraph_segment</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for paragraph segments (lines of text).
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -311,7 +430,15 @@
      
      <summary><code>ranged_tag_content</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Ranged tag contents' indentation should be calculated by Neovim itself.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -332,7 +459,15 @@
      
      <summary><code>ranged_tag_end</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     `@end` tags should always be indented as far as the beginning `@` ranged verbatim tag.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -353,7 +488,20 @@
      
      <summary><code>strong_paragraph_delimiter</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Indent behaviour for strong paragraph delimiters.
+     
+     The indentation of these should be determined based on the heading level
+     that it is a part of. Since the `strong_paragraph_delimiter` node isn't actually
+     a child of the previous heading in the syntax tree some extra work is required to
+     make it indent as expected.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -378,7 +526,17 @@
   
   <summary><code>modifiers</code> (table)</summary>
   
-  <br>
+  <h6>
+  
+  <div>
+  
+  Apart from indents, modifiers may also be defined.
+  
+  These are repeatable instructions for nodes that share common traits.
+  
+  </div>
+  
+  </h6>
   
   
    * <details>
@@ -427,7 +585,16 @@
   
   <summary><code>tweaks</code> (empty list)</summary>
   
-  <br>
+  <h6>
+  
+  <div>
+  
+  Tweaks are user defined `node_name` => `indent_level` mappings,
+  allowing the user to overwrite the indentation level for certain nodes.
+  
+  </div>
+  
+  </h6>
   
   
   
@@ -438,5 +605,5 @@
 # Required Modules
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

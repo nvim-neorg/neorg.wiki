@@ -10,6 +10,9 @@
 
 </div>
 
+# Overview
+
+This is a basic wrapper around `zen_mode` that allows one to toggle the zen mode programatically.
 
 # Configuration
 

@@ -2,7 +2,7 @@
 
 # `core.norg.qol.todo_items`
 
-### Todo Items
+### Todo Item Swiss Army Knife
 
 
 
@@ -12,16 +12,23 @@
 
 # Overview
 
-Some available keybinds
-    - `todo.task_done`
-    - `todo.task_undone`
-    - `todo.task_pending`
-    - `todo.task_on_hold`
-    - `todo.task_cancelled`
-    - `todo.task_recurring`
-    - `todo.task_important`
-    - `todo.task_cycle`
-    - `todo.task_cycle_reverse`
+This module handles the whole concept of toggling TODO items, as well as updating
+parent and/or children items alongside the current item.
+
+The following keybinds are exposed:
+- `core.norg.qol.todo_items.todo.task_done` (`gtd`)
+- `core.norg.qol.todo_items.todo.task_undone` (`gtu`)
+- `core.norg.qol.todo_items.todo.task_pending` (`gtp`)
+- `core.norg.qol.todo_items.todo.task_on_hold` (`gth`)
+- `core.norg.qol.todo_items.todo.task_cancelled` (`gtc`)
+- `core.norg.qol.todo_items.todo.task_recurring` (`gtr`)
+- `core.norg.qol.todo_items.todo.task_important` (`gti`)
+- `core.norg.qol.todo_items.todo.task_cycle` (`<C-Space>`)
+- `core.norg.qol.todo_items.todo.task_cycle_reverse` (no default keybind)
+
+With your cursor on a line that contains an item with a TODO attribute, press
+any of the above keys to toggle the state of that particular item.
+Parent items of the same type and children items of the same type are update accordingly.
 
 # Configuration
 
@@ -33,7 +40,7 @@ Some available keybinds
   
   <div>
   
-  The order of cycling between todo items
+  The order of cycling between todo items.
   
   </div>
   
@@ -143,6 +150,6 @@ Some available keybinds
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 

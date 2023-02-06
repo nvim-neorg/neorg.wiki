@@ -12,9 +12,10 @@
 
 # Overview
 
-This module exists as an interface for `core.export` to export `.norg` files to MD.
+This module exists as an interface for `core.export` to export `.norg` files to Markdown.
 As a user the only reason you would ever have to touch this module is to configure *how* you'd
 like your markdown to be exported (i.e. do you want to support certain extensions during the export).
+To learn more about configuration, consult the [relevant section](#configuration).
 
 # Configuration
 
@@ -84,7 +85,21 @@ like your markdown to be exported (i.e. do you want to support certain extension
      
      <summary><code>block</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Block-level mathematics are represented as such:
+     
+     ```md
+     $$
+     \frac{3, 2}
+     $$
+     ```
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -116,7 +131,15 @@ like your markdown to be exported (i.e. do you want to support certain extension
      
      <summary><code>inline</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Inline mathematics are represented `$like this$`.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -194,5 +217,5 @@ like your markdown to be exported (i.e. do you want to support certain extension
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

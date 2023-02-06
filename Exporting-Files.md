@@ -2,7 +2,7 @@
 
 # `core.export`
 
-### Converting Neorg Files to other Filetypes with `core.export`
+### Convert Neorg Files to other Filetypes with `core.export`
 
 
 
@@ -11,6 +11,10 @@
 </div>
 
 # Overview
+
+When sending files to people not invested in Neorg it's nice to be able to use a format
+that *they* use. The `core.export` module is a backend module providing functionality
+to write your own exporter for any given filetype.
 
 All export functionality is provided by the `:Neorg export` command.
 
@@ -56,5 +60,5 @@ It takes 3 arguments:
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

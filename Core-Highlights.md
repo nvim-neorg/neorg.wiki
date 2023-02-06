@@ -2,7 +2,7 @@
 
 # `core.highlights`
 
-### Neorg module for managing highlight groups
+### No Colour Means no Productivity
 
 
 
@@ -10,6 +10,10 @@
 
 </div>
 
+# Overview
+
+`core.highlights` maps all possible highlight groups available throughout
+Neorg under a single tree of highlights: `@neorg.*`.
 
 # Configuration
 
@@ -21,7 +25,20 @@
   
   <div>
   
-  Where and how to dim TS types
+  Handles the dimming of certain highlight groups.
+  
+  It sometimes is favourable to use an existing highlight group,
+  but to dim or brighten it a little bit.
+  
+  To do so, you may use this table, which, similarly to the `highlights` table,
+  will concatenate nested trees to form a highlight group name.
+  
+  The difference is, however, that the leaves of the tree are a table, not a single string.
+  This table has three possible fields:
+  - `reference` - which highlight to use as reference for the dimming.
+  - `percentage` - by how much to darken the reference highlight. This value may be between
+  `-100` and `100`, where negative percentages brighten the reference highlight, whereas
+  positive values dim the highlight by the given percentage.
   
   </div>
   
@@ -177,7 +194,30 @@
   
   <div>
   
-  The TS highlights for each Neorg type
+  The TS highlights for each Neorg type.
+  
+  The `highlights` table is a large collection of nested trees. At the leaves of each of these
+  trees is the final highlight to apply to that tree. For example: `"+@comment"` tells Neorg to
+  link to an existing highlight group `@comment` (denoted by the `+` prefix). When no prefix is
+  found, the string is treated as arguments passed to `:highlight`, for example: `gui=bold
+  fg=#000000`.
+  
+  Nested trees concatenate, thus:
+  ```lua
+  tags = {
+  ranged_verbatim = {
+  begin = "+@comment",
+  },
+  }
+  ```
+  matches the highlight group:
+  ```lua
+  @neorg.tags.ranged_verbatim.begin
+  ```
+  and converts into the following command:
+  ```vim
+  highlight! link @neorg.tags.ranged_verbatim.begin @comment
+  ```
   
   </div>
   
@@ -188,7 +228,15 @@
      
      <summary><code>anchors</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for the anchor syntax: `[name]{location}`.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -240,7 +288,15 @@
      
      <summary><code>definitions</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for definitions (`$ Definition`).
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -294,7 +350,18 @@
      
      <summary><code>delimiters</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for all the delimiter types. These include:
+     - `---` - the weak delimiter
+     - `===` - the strong delimiter
+     - `___` - the horizontal rule
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -337,7 +404,15 @@
      
      <summary><code>error</code> (string)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     In case of errors in the syntax tree, use the following highlight.
+     
+     </div>
+     
+     </h6>
      
      ```lua
      "+@error"
@@ -348,7 +423,15 @@
      
      <summary><code>footnotes</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for footnotes (`^ My Footnote`).
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -402,7 +485,15 @@
      
      <summary><code>headings</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for each individual heading level.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -929,7 +1020,15 @@
      
      <summary><code>lists</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for all the possible levels of ordered and unordered lists.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -1341,41 +1440,19 @@
      </details>
    * <details>
      
-     <summary><code>markers</code> (table)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary><code>prefix</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "+@label"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>title</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "+@none"
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
      <summary><code>markup</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for inline markup.
+     
+     This is all the highlights like `bold`, `italic` and so on.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -1627,7 +1704,20 @@
      
      <summary><code>modifiers</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Inline modifiers.
+     
+     This includes:
+     - `~` - the trailing modifier
+     - All link characters (`{`, `}`, `[`, `]`, `<`, `>`)
+     - The escape character (`\`)
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -1670,7 +1760,15 @@
      
      <summary><code>quotes</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for all the possible levels of quotes.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -1872,7 +1970,15 @@
      
      <summary><code>selection_window</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights displayed in Neorg selection window popups.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -1890,17 +1996,7 @@
          
          <summary><code>heading</code> (string)</summary>
          
-         <h6>
-         
-         <div>
-         
-         The + tells Neorg to link to an existing hl
-         You may also supply any arguments you would to :highlight here
-         Example: ["heading"] = "gui=underline",
-         
-         </div>
-         
-         </h6>
+         <br>
          
          ```lua
          "+@annotation"
@@ -1947,14 +2043,32 @@
      
      <summary><code>tags</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights displayed in all sorts of tag types.
+     
+     These include: `@`, `.`, `|`, `#`, `+` and `=`.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
          
          <summary><code>carryover</code> (table)</summary>
          
-         <br>
+         <h6>
+         
+         <div>
+         
+         Highlights for the carryover (`#`, `+`) tags.
+         
+         </div>
+         
+         </h6>
          
          
             * <details>
@@ -2018,7 +2132,17 @@
          
          <summary><code>comment</code> (table)</summary>
          
-         <br>
+         <h6>
+         
+         <div>
+         
+         Highlights for the content of any tag named `comment`.
+         
+         Most prominent use case is for the `#comment` carryover tag.
+         
+         </div>
+         
+         </h6>
          
          
             * <details>
@@ -2039,7 +2163,15 @@
          
          <summary><code>ranged_verbatim</code> (table)</summary>
          
-         <br>
+         <h6>
+         
+         <div>
+         
+         Highlights for the `@` verbatim tags.
+         
+         </div>
+         
+         </h6>
          
          
             * <details>
@@ -2290,7 +2422,19 @@
      
      <summary><code>todo_items</code> (table)</summary>
      
-     <br>
+     <h6>
+     
+     <div>
+     
+     Highlights for TODO items.
+     
+     This strictly covers the `( )` component of any detached modifier. In other words, these
+     highlights only bother with highlighting the brackets and the content within, but not the
+     object containing the TODO item itself.
+     
+     </div>
+     
+     </h6>
      
      
        * <details>
@@ -3396,13 +3540,13 @@
   
   <div>
   
+  How to change the colour of TODO items depending on their state.
+  
   This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
   - When set to `false` the content of TODO items will not be coloured in any special way.
   - When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
   - When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
   - When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
-  
-  Default value: "cancelled".
   
   </div>
   
@@ -3421,4 +3565,4 @@
 
 # Required By
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.

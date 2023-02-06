@@ -2,9 +2,9 @@
 
 # `core.norg.journal`
 
-### Journal module for Neorg
+### Dear diary...
 
-
+The journal module allows you to take personal notes with zero friction.
 
 
 
@@ -12,21 +12,19 @@
 
 # Overview
 
-How to use this module:
-This module creates five commands.
-- `:Neorg journal today`
-- `:Neorg journal yesterday`
-- `:Neorg journal tomorrow`
-With this commands you can open the config files for the dates.
-- `Neorg journal custom`
-This command requires a date as an argument.
-The date should have to format yyyy-mm-dd.
-- `:Neorg journal template`
-This command creates a template file which will be used whenever a new journal entry is created.
-- `:Neorg journal toc update`
-This command creates or updates a TOC file containing all the entries located in the journal folder, named after the workspace index.
-- `:Neorg journal toc open`
-This command opens the TOC file without updating it.
+The journal module exposes a total of six commands.
+The first three, `:Neorg journal today|yesterday|tomorrow`, allow you to access entries
+for a given time relative to today. A file will be opened with the respective date as a `.norg` file.
+
+The fourth command, `:Neorg journal custom`, allows you to specify a custom date as an argument.
+The date must be formatted according to the `YYYY-mm-dd` format, e.g. `2023-01-01`.
+
+The `:Neorg journal template` command creates a template file which will be used as the base whenever
+a new journal entry is created.
+
+Last but not least, the `:Neorg journal toc open|update` commands open or create/update a Table of Contents
+file found in the root of the journal. This file contains links to all other journal entries, alongside
+their titles.
 
 # Configuration
 
@@ -38,7 +36,7 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  The name for the folder in which the journal files are put
+  The name for the folder in which the journal files are put.
   
   </div>
   
@@ -58,8 +56,8 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  The strategy to use to create directories
-  can be "flat" (2022-03-02.norg), "nested" (2022/03/02.norg),
+  The strategy to use to create directories.
+  May be "flat" (`2022-03-02.norg`), "nested" (`2022/03/02.norg`),
   a lua string with the format given to `os.date()` or a lua function
   that returns a lua string with the same format.
   
@@ -81,7 +79,7 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  The name of the template file
+  The name of the template file to use when running `:Neorg journal template`.
   
   </div>
   
@@ -101,9 +99,10 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  Formatter function used to generate the toc file
-  receives a table that contains tables like { yy, mm, dd, link, title }
-  must return a table of strings
+  Formatter function used to generate the toc file.
+  Receives a table that contains tables like { yy, mm, dd, link, title }.
+  
+  The function must return a table of strings.
   
   </div>
   
@@ -123,7 +122,7 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  Use your journal_folder template
+  Whether to apply the template file to new journal entries.
   
   </div>
   
@@ -143,7 +142,11 @@ This command opens the TOC file without updating it.
   
   <div>
   
-  Which workspace to use for the journal files, default is the current
+  Which workspace to use for the journal files, the default behaviour
+  is to use the current workspace.
+  
+  It is recommended to set this to a static workspace, but the most optimal
+  behaviour may vary from workflow to workflow.
   
   </div>
   
@@ -158,7 +161,7 @@ This command opens the TOC file without updating it.
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) - Module for managing keybindings with Neorg mode support.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 - [`core.norg.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.

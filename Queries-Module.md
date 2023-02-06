@@ -2,7 +2,7 @@
 
 # `core.queries.native`
 
-### Queries Module
+### Queries Made Easy
 
 
 
@@ -12,7 +12,8 @@
 
 # Overview
 
-This module uses tree-like tables in order to fetch useful informations from a TS tree.
+The `core.queries.native` module provides useful Treesitter wrappers
+to query information from Norg documents.
 
 # Configuration
 
@@ -20,7 +21,7 @@ This module provides no configuration options!
 
 # Required Modules
 
-- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate TreeSitter into Neorg.
+- [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 
 # Required By
 
