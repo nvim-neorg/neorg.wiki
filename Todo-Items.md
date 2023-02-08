@@ -34,6 +34,37 @@ Parent items of the same type and children items of the same type are update acc
 
 * <details open>
   
+  <summary><code>create_todo_items</code> (boolean)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  When `true`, will automatically create a TODO extension for an item
+  if it does not exist and an operation is performed on that item.
+  
+  Given the following example:
+  ```norg
+  - Test Item
+  ```
+  With this option set to true, performing an operation (like pressing `<C-space>`
+  or `gtu` or what have you) will convert the non-todo item into one:
+  ```norg
+  - ( ) Test Item
+  ```
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><code>create_todo_parents</code> (boolean)</summary>
   
   <h6>
@@ -74,7 +105,10 @@ Parent items of the same type and children items of the same type are update acc
   
   <div>
   
-  The order of cycling between todo items.
+  The default order of TODO item cycling when cycling via
+  `<C-Space>`.
+  
+  Defaults to the following order: `undone`, `done`, `pending`.
   
   </div>
   
@@ -171,6 +205,95 @@ Parent items of the same type and children items of the same type are update acc
          
          ```lua
          "-"
+         ```
+         
+         </details>
+     
+     
+     </details>
+  
+  
+  </details>
+
+* <details open>
+  
+  <summary><code>order_with_children</code> (list)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  The default order of TODO item cycling when the item
+  has nested children with TODO items.
+  
+  When cycling through TODO items with children it's not
+  always sensible to follow the same schema as the `order` table.
+  
+  Defaults to the following order: `undone`, `done`.
+  
+  </div>
+  
+  </h6>
+  
+  
+   * <details>
+     
+     <summary> (list)</summary>
+     
+     <br>
+     
+     
+       * <details>
+         
+         <summary> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "undone"
+         ```
+         
+         </details>
+       * <details>
+         
+         <summary> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         " "
+         ```
+         
+         </details>
+     
+     
+     </details>
+   * <details>
+     
+     <summary> (list)</summary>
+     
+     <br>
+     
+     
+       * <details>
+         
+         <summary> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "done"
+         ```
+         
+         </details>
+       * <details>
+         
+         <summary> (string)</summary>
+         
+         <br>
+         
+         ```lua
+         "x"
          ```
          
          </details>
