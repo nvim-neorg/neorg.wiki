@@ -34,6 +34,40 @@ Parent items of the same type and children items of the same type are update acc
 
 * <details open>
   
+  <summary><code>create_todo_parents</code> (boolean)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  When set to `true`, will automatically convert parent
+  items to TODOs whenever a child item's TODO state is updated.
+  
+  For instance, given the following example:
+  ```norg
+  - Text
+  -- ( ) Child text
+  ```
+  
+  When this option is `true` and the child's state is updated to e.g.
+  `(x)` via the `gtd` keybind, the new output becomes:
+  ```norg
+  - (x) Text
+  -- (x) Child text
+  ```
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  false
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><code>order</code> (list)</summary>
   
   <h6>
