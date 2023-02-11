@@ -113,6 +113,27 @@ workspace. To get the best experience it's recommended to set the `autochdir` Ne
 
 * <details open>
   
+  <summary><code>use_popup</code> (boolean)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  Whether to use core.ui.text_popup for `dirman.new.note` event.
+  if `false`, will use vim's default `vim.ui.input` instead.
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><code>workspaces</code> (table)</summary>
   
   <h6>
