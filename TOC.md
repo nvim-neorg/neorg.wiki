@@ -25,7 +25,27 @@ Norg document. The TOC view updates automatically when switching buffers.
 
 # Configuration
 
-This module provides no configuration options!
+* <details open>
+  
+  <summary><code>close_after_use</code> (boolean)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  If `true`, will close the Table of Contents after an entry in the table
+  is picked.
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  false
+  ```
+  
+  </details>
+
 
 # Required Modules
 
