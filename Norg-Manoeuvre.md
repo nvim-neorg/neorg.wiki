@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.manoeuvre`
+# `core.manoeuvre`
 
 ### Move around elements easily
 

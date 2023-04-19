@@ -1,10 +1,10 @@
 <div align="center">
 
-# `core.norg.news`
+# `core.news`
 
 ### It's like newspapers about Neorg... but digital!
 
-`core.norg.news` displays information about any breaking changes or important information about the state of Neorg.
+`core.news` displays information about any breaking changes or important information about the state of Neorg.
 
 
 

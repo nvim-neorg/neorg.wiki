@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.concealer`
+# `core.concealer`
 
 ### Display Markup as Icons, not Text
 

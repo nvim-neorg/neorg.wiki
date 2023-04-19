@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.qol.todo_items`
+# `core.qol.todo_items`
 
 ### Todo Item Swiss Army Knife
 
@@ -16,15 +16,15 @@ This module handles the whole concept of toggling TODO items, as well as updatin
 parent and/or children items alongside the current item.
 
 The following keybinds are exposed:
-- `core.norg.qol.todo_items.todo.task_done` (`gtd`)
-- `core.norg.qol.todo_items.todo.task_undone` (`gtu`)
-- `core.norg.qol.todo_items.todo.task_pending` (`gtp`)
-- `core.norg.qol.todo_items.todo.task_on_hold` (`gth`)
-- `core.norg.qol.todo_items.todo.task_cancelled` (`gtc`)
-- `core.norg.qol.todo_items.todo.task_recurring` (`gtr`)
-- `core.norg.qol.todo_items.todo.task_important` (`gti`)
-- `core.norg.qol.todo_items.todo.task_cycle` (`<C-Space>`)
-- `core.norg.qol.todo_items.todo.task_cycle_reverse` (no default keybind)
+- `core.qol.todo_items.todo.task_done` (`gtd`)
+- `core.qol.todo_items.todo.task_undone` (`gtu`)
+- `core.qol.todo_items.todo.task_pending` (`gtp`)
+- `core.qol.todo_items.todo.task_on_hold` (`gth`)
+- `core.qol.todo_items.todo.task_cancelled` (`gtc`)
+- `core.qol.todo_items.todo.task_recurring` (`gtr`)
+- `core.qol.todo_items.todo.task_important` (`gti`)
+- `core.qol.todo_items.todo.task_cycle` (`<C-Space>`)
+- `core.qol.todo_items.todo.task_cycle_reverse` (no default keybind)
 
 With your cursor on a line that contains an item with a TODO attribute, press
 any of the above keys to toggle the state of that particular item.

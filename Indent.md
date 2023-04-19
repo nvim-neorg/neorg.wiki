@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.esupports.indent`
+# `core.esupports.indent`
 
 ### Formatting on the Fly
 
@@ -12,7 +12,7 @@
 
 # Overview
 
-`core.norg.esupports.indent` uses Norg's format to unambiguously determine
+`core.esupports.indent` uses Norg's format to unambiguously determine
 the indentation level for the current line.
 
 The indent calculation is aided by [treesitter](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration), which

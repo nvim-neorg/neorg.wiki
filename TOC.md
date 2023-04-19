@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.qol.toc`
+# `core.qol.toc`
 
 ### A Bird's Eye View of Norg Documents
 

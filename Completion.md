@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.completion`
+# `core.completion`
 
 ### Get completions in Neorg files
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.esupports.metagen`
+# `core.esupports.metagen`
 
 ### Manually Writing Metadata? No Thanks
 

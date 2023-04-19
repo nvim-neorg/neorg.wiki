@@ -1,6 +1,6 @@
 <div align="center">
 
-# `core.norg.dirman`
+# `core.dirman`
 
 ### The Most Critical Component of any Organized Workflow
 
@@ -12,19 +12,19 @@ The `dirman` module handles different collections of notes in separate directori
 
 # Overview
 
-`core.norg.dirman` provides other modules the ability to see which directories the user is in, where
+`core.dirman` provides other modules the ability to see which directories the user is in, where
 each note collection is stored and how to interact with it.
 
 When writing notes, it is often crucial to have notes on a certain topic be isolated from notes on another topic.
 Dirman achieves this with a concept of "workspaces", which are named directories full of `.norg` notes.
 
-To use `core.norg.dirman`, simply load up the module in your configuration and specify the directories you would like to be managed for you:
+To use `core.dirman`, simply load up the module in your configuration and specify the directories you would like to be managed for you:
 
 ```lua
 require('neorg').setup {
     load = {
         ["core.defaults"] = {},
-        ["core.norg.dirman"] = {
+        ["core.dirman"] = {
             config = {
                 workspaces = {
                     my_ws = "~/neorg", -- Format: <name_of_workspace> = <path_to_workspace_root>
@@ -40,7 +40,7 @@ require('neorg').setup {
 To query the current workspace, run `:Neorg workspace`. To set the workspace, run `:Neorg workspace <workspace_name>`.
 
 ### Changing the Current Working Directory
-After a recent update `core.norg.dirman` will no longer change the current working directory after switching
+After a recent update `core.dirman` will no longer change the current working directory after switching
 workspace. To get the best experience it's recommended to set the `autochdir` Neovim option.
 
 # Configuration
@@ -176,4 +176,4 @@ workspace. To get the best experience it's recommended to set the `autochdir` Ne
 
 # Required By
 
-- [`core.norg.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily track a journal within Neorg.
+- [`core.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily track a journal within Neorg.
