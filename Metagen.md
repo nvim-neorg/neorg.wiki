@@ -350,7 +350,7 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
          <br>
          
          ```lua
-         require("neorg.config").version
+         require("neorg.config").norg_version
          ```
          
          </details>
