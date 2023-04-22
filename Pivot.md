@@ -4,7 +4,7 @@
 
 ### Ordered or Unordered?
 
-That is the question. Now you no longer have to ask!
+That ~~is~~ was the question. Now you no longer have to ask!
 
 
 
