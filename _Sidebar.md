@@ -36,7 +36,6 @@
 - [`core.neorgcmd.commands.module.list`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List)
 - [`core.neorgcmd.commands.module.load`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-List)
 - [`core.neorgcmd.commands.return`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-return)
-- [`core.news`](https://github.com/nvim-neorg/neorg/wiki/Displaying-News)
 - [`core.pivot`](https://github.com/nvim-neorg/neorg/wiki/Pivot)
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter)
 - [`core.promo`](https://github.com/nvim-neorg/neorg/wiki/Promo)
