@@ -2315,7 +2315,7 @@ masks, or sometimes completely hides many categories of markup.
               <br>
               
               ```lua
-              ""
+              "󰄬"
               ```
               
               </details>
@@ -2412,7 +2412,7 @@ masks, or sometimes completely hides many categories of markup.
               <br>
               
               ```lua
-              ""
+              "󰥔"
               ```
               
               </details>
