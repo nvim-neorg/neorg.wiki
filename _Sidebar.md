@@ -47,6 +47,8 @@
 - [`core.summary`](https://github.com/nvim-neorg/neorg/wiki/Summary)
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
+- [`core.tempus`](https://github.com/nvim-neorg/neorg/wiki/Tempus)
+- [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar)
 - [`core.upgrade`](https://github.com/nvim-neorg/neorg/wiki/Upgrade)
 
 </details>
