@@ -15,9 +15,6 @@
 
 This module provides no configuration options!
 
-# Required Modules
-
-- [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar) - Opens an interactive calendar for date-related tasks.
 
 # Required By
 
