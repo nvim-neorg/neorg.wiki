@@ -18,6 +18,8 @@ The concealer module converts verbose markup elements into beautified icons for 
 To reduce the amount of cognitive load required to "parse" Norg documents with your own eyes, this module
 masks, or sometimes completely hides many categories of markup.
 
+Concealer depends on [Nerd Font >=v3.0.1](https://github.com/ryanoasis/nerd-fonts/releases/latest).
+
 # Configuration
 
 * <details open>
