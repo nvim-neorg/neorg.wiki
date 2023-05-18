@@ -2446,128 +2446,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -2582,128 +2467,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -2718,128 +2488,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -2854,128 +2509,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -2990,128 +2530,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -3126,128 +2551,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -3262,128 +2572,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
@@ -3398,128 +2593,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
          
             * <details>
               
-              <summary><code>1</code> (table)</summary>
+              <summary><code>content</code> (string)</summary>
               
               <br>
               
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>2</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>3</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>4</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>5</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
-              
-              </details>
-            * <details>
-              
-              <summary><code>6</code> (table)</summary>
-              
-              <br>
-              
-              
-                  * <details>
-                    
-                    <summary><code>content</code> (string)</summary>
-                    
-                    <br>
-                    
-                    ```lua
-                    "+@none"
-                    ```
-                    
-                    </details>
-              
+              ```lua
+              "+@none"
+              ```
               
               </details>
          
