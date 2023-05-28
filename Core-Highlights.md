@@ -2281,6 +2281,17 @@ Neorg under a single tree of highlights: `@neorg.*`.
                     </details>
                   * <details>
                     
+                    <summary><code>number</code> (string)</summary>
+                    
+                    <br>
+                    
+                    ```lua
+                    "+@number"
+                    ```
+                    
+                    </details>
+                  * <details>
+                    
                     <summary><code>object</code> (table)</summary>
                     
                     <br>
