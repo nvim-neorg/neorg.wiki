@@ -81,92 +81,92 @@ To learn more about configuration, consult the [relevant section](#configuration
   </h6>
   
   
-   * <details>
-     
-     <summary><code>block</code> (table)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     Block-level mathematics are represented as such:
-     
-     ```md
-     $$
-     \frac{3, 2}
-     $$
-     ```
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary><code>end</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "$$"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>start</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "$$"
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary><code>inline</code> (table)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     Inline mathematics are represented `$like this$`.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary><code>end</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "$"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>start</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "$"
-         ```
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary><code>block</code> (table)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    Block-level mathematics are represented as such:
+    
+    ```md
+    $$
+    \frac{3, 2}
+    $$
+    ```
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary><code>end</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "$$"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>start</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "$$"
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary><code>inline</code> (table)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    Inline mathematics are represented `$like this$`.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary><code>end</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "$"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>start</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "$"
+      ```
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>
@@ -188,28 +188,28 @@ To learn more about configuration, consult the [relevant section](#configuration
   </h6>
   
   
-   * <details>
-     
-     <summary><code>end</code> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "---"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary><code>start</code> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "---"
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary><code>end</code> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "---"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary><code>start</code> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "---"
+    ```
+    
+    </details>
   
   
   </details>

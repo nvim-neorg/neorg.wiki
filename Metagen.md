@@ -75,288 +75,288 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
   </h6>
   
   
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The title field generates a title for the file based on the filename.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "title"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (function)</summary>
-         
-         <br>
-         
-         ```lua
-         function()
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The description field is always kept empty for the user to fill in.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "description"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         ""
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The authors field is autopopulated by querying the current user's system username.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "authors"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (function)</summary>
-         
-         <br>
-         
-         ```lua
-         require("neorg.external.helpers").get_username
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The categories field is always kept empty for the user to fill in.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "categories"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         ""
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The created field is populated with the current date as returned by `os.date`.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "created"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (function)</summary>
-         
-         <br>
-         
-         ```lua
-         function()
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     When creating fresh, new metadata, the updated field is populated the same way
-     as the `created` date.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "updated"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (function)</summary>
-         
-         <br>
-         
-         ```lua
-         function()
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The version field determines which Norg version was used when
-     the file was created.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "version"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         require("neorg.config").norg_version
-         ```
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The title field generates a title for the file based on the filename.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "title"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (function)</summary>
+      
+      <br>
+      
+      ```lua
+      function()
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The description field is always kept empty for the user to fill in.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "description"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      ""
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The authors field is autopopulated by querying the current user's system username.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "authors"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (function)</summary>
+      
+      <br>
+      
+      ```lua
+      require("neorg.external.helpers").get_username
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The categories field is always kept empty for the user to fill in.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "categories"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      ""
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The created field is populated with the current date as returned by `os.date`.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "created"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (function)</summary>
+      
+      <br>
+      
+      ```lua
+      function()
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    When creating fresh, new metadata, the updated field is populated the same way
+    as the `created` date.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "updated"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (function)</summary>
+      
+      <br>
+      
+      ```lua
+      function()
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The version field determines which Norg version was used when
+    the file was created.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "version"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      require("neorg.config").norg_version
+      ```
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>

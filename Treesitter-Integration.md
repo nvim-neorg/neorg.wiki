@@ -71,162 +71,162 @@
   </h6>
   
   
-   * <details>
-     
-     <summary><code>norg</code> (table)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     Configuration for the mainline norg parser.
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary><code>branch</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "main"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>files</code> (list)</summary>
-         
-         <br>
-         
-         
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "src/parser.c"
-              ```
-              
-              </details>
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "src/scanner.cc"
-              ```
-              
-              </details>
-         
-         
-         </details>
-       * <details>
-         
-         <summary><code>revision</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "6348056b999f06c2c7f43bb0a5aa7cfde5302712"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>url</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "https://github.com/nvim-neorg/tree-sitter-norg"
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary><code>norg_meta</code> (table)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     Configuration for the metadata parser (used to parse the contents
-     of `@document.meta` blocks).
-     
-     </div>
-     
-     </h6>
-     
-     
-       * <details>
-         
-         <summary><code>branch</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "main"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>files</code> (list)</summary>
-         
-         <br>
-         
-         
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "src/parser.c"
-              ```
-              
-              </details>
-         
-         
-         </details>
-       * <details>
-         
-         <summary><code>revision</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "a479d1ca05848d0b51dd25bc9f71a17e0108b240"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary><code>url</code> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "https://github.com/nvim-neorg/tree-sitter-norg-meta"
-         ```
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary><code>norg</code> (table)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    Configuration for the mainline norg parser.
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary><code>branch</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "main"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>files</code> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "src/parser.c"
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "src/scanner.cc"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    * <details>
+      
+      <summary><code>revision</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "6348056b999f06c2c7f43bb0a5aa7cfde5302712"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>url</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "https://github.com/nvim-neorg/tree-sitter-norg"
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary><code>norg_meta</code> (table)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    Configuration for the metadata parser (used to parse the contents
+    of `@document.meta` blocks).
+    
+    </div>
+    
+    </h6>
+    
+    
+    * <details>
+      
+      <summary><code>branch</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "main"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>files</code> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "src/parser.c"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    * <details>
+      
+      <summary><code>revision</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "a479d1ca05848d0b51dd25bc9f71a17e0108b240"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><code>url</code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "https://github.com/nvim-neorg/tree-sitter-norg-meta"
+      ```
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>

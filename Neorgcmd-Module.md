@@ -40,39 +40,39 @@ which walks you through the necessary steps.
   </h6>
   
   
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "module.list"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "module.load"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "return"
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "module.list"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "module.load"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "return"
+    ```
+    
+    </details>
   
   
   </details>
@@ -93,17 +93,17 @@ which walks you through the necessary steps.
   </h6>
   
   
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "default"
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "default"
+    ```
+    
+    </details>
   
   
   </details>

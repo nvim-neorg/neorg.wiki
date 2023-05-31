@@ -25,144 +25,144 @@ There is no available successor to this module yet.
   <br>
   
   
-   * <details>
-     
-     <summary><code>headings</code> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "heading%d"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "heading%d"
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary><code>todo_items</code> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "todo_item%d"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (list)</summary>
-         
-         <br>
-         
-         
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "todo_item%d"
-              ```
-              
-              </details>
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "unordered_list%d"
-              ```
-              
-              </details>
-         
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary><code>unordered_list_elements</code> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "unordered_list%d"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (list)</summary>
-         
-         <br>
-         
-         
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "todo_item%d"
-              ```
-              
-              </details>
-            * <details>
-              
-              <summary> (string)</summary>
-              
-              <br>
-              
-              ```lua
-              "unordered_list%d"
-              ```
-              
-              </details>
-         
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary><code>headings</code> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "heading%d"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "heading%d"
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary><code>todo_items</code> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "todo_item%d"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "todo_item%d"
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "unordered_list%d"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary><code>unordered_list_elements</code> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "unordered_list%d"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "todo_item%d"
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "unordered_list%d"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>

@@ -150,17 +150,17 @@ workspace. To get the best experience it's recommended to set the `autochdir` Ne
   </h6>
   
   
-   * <details>
-     
-     <summary><code>default</code> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     vim.fn.getcwd()
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary><code>default</code> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    vim.fn.getcwd()
+    ```
+    
+    </details>
   
   
   </details>

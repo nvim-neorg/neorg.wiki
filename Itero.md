@@ -57,50 +57,50 @@ the item under the cursor with the `<C-t>` and `<C-d>` bindings.
   </h6>
   
   
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "unordered_list%d"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "ordered_list%d"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "heading%d"
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary> (string)</summary>
-     
-     <br>
-     
-     ```lua
-     "quote%d"
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "unordered_list%d"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "ordered_list%d"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "heading%d"
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary> (string)</summary>
+    
+    <br>
+    
+    ```lua
+    "quote%d"
+    ```
+    
+    </details>
   
   
   </details>
@@ -124,28 +124,28 @@ the item under the cursor with the `<C-t>` and `<C-d>` bindings.
   </h6>
   
   
-   * <details>
-     
-     <summary><code>ordered_list%d</code> (boolean)</summary>
-     
-     <br>
-     
-     ```lua
-     true
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary><code>unordered_list%d</code> (boolean)</summary>
-     
-     <br>
-     
-     ```lua
-     true
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary><code>ordered_list%d</code> (boolean)</summary>
+    
+    <br>
+    
+    ```lua
+    true
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary><code>unordered_list%d</code> (boolean)</summary>
+    
+    <br>
+    
+    ```lua
+    true
+    ```
+    
+    </details>
   
   
   </details>

@@ -115,102 +115,102 @@ Parent items of the same type and children items of the same type are update acc
   </h6>
   
   
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "undone"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         " "
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "done"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "x"
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "pending"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "-"
-         ```
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "undone"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      " "
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "done"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "x"
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "pending"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "-"
+      ```
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>
@@ -236,70 +236,70 @@ Parent items of the same type and children items of the same type are update acc
   </h6>
   
   
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "undone"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         " "
-         ```
-         
-         </details>
-     
-     
-     </details>
-   * <details>
-     
-     <summary> (list)</summary>
-     
-     <br>
-     
-     
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "done"
-         ```
-         
-         </details>
-       * <details>
-         
-         <summary> (string)</summary>
-         
-         <br>
-         
-         ```lua
-         "x"
-         ```
-         
-         </details>
-     
-     
-     </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "undone"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      " "
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
+    <summary> (list)</summary>
+    
+    <br>
+    
+    
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "done"
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "x"
+      ```
+      
+      </details>
+    
+    
+    </details>
   
   
   </details>

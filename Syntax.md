@@ -43,92 +43,92 @@ Any edit is assumed to break this module.
   </h6>
   
   
-   * <details>
-     
-     <summary><code>increment</code> (number)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     How many lines each "chunk" of a file should take up.
-     
-     When the size of the buffer is greater than this value,
-     the buffer is then broken up into equal chunks and operations
-     are done individually on those chunks.
-     
-     </div>
-     
-     </h6>
-     
-     ```lua
-     1250
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary><code>interval</code> (number)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     How long the syntax module should wait before starting to conceal
-     a new chunk.
-     
-     </div>
-     
-     </h6>
-     
-     ```lua
-     500
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary><code>max_debounce</code> (number)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     The maximum amount of recalculations that take place at a single time.
-     More operations than this count will be dropped.
-     
-     Especially useful when e.g. holding down `x` in a buffer, forcing
-     hundreds of recalculations at a time.
-     
-     </div>
-     
-     </h6>
-     
-     ```lua
-     5
-     ```
-     
-     </details>
-   * <details>
-     
-     <summary><code>timeout</code> (number)</summary>
-     
-     <h6>
-     
-     <div>
-     
-     How long the syntax module should wait before starting to conceal
-     the buffer.
-     
-     </div>
-     
-     </h6>
-     
-     ```lua
-     0
-     ```
-     
-     </details>
+  * <details>
+    
+    <summary><code>increment</code> (number)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    How many lines each "chunk" of a file should take up.
+    
+    When the size of the buffer is greater than this value,
+    the buffer is then broken up into equal chunks and operations
+    are done individually on those chunks.
+    
+    </div>
+    
+    </h6>
+    
+    ```lua
+    1250
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary><code>interval</code> (number)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    How long the syntax module should wait before starting to conceal
+    a new chunk.
+    
+    </div>
+    
+    </h6>
+    
+    ```lua
+    500
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary><code>max_debounce</code> (number)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    The maximum amount of recalculations that take place at a single time.
+    More operations than this count will be dropped.
+    
+    Especially useful when e.g. holding down `x` in a buffer, forcing
+    hundreds of recalculations at a time.
+    
+    </div>
+    
+    </h6>
+    
+    ```lua
+    5
+    ```
+    
+    </details>
+  * <details>
+    
+    <summary><code>timeout</code> (number)</summary>
+    
+    <h6>
+    
+    <div>
+    
+    How long the syntax module should wait before starting to conceal
+    the buffer.
+    
+    </div>
+    
+    </h6>
+    
+    ```lua
+    0
+    ```
+    
+    </details>
   
   
   </details>
