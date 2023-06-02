@@ -1388,7 +1388,18 @@ installed on your system.
       
       <summary><code>formatters</code> (list)</summary>
       
-      <br>
+      <h6>
+      
+      <div>
+      
+      A list of lua patterns specifying how to format each
+      nesting level of an ordered list.
+      
+      `%s` is substituted with the string returned by the `generator`.
+      
+      </div>
+      
+      </h6>
       
       
       * <details>
@@ -1442,7 +1453,19 @@ installed on your system.
       
       <summary><code>generators</code> (list)</summary>
       
-      <br>
+      <h6>
+      
+      <div>
+      
+      A list of icon generators.
+      
+      Icon generators live in the `icon_generators` namespace. They create
+      a unique ID for each index in the list. This can be as simple as `1, 2, 3, 4...`
+      or `A, B, C, D...`, but one could opt for more complex generators.
+      
+      </div>
+      
+      </h6>
       
       
       * <details>
