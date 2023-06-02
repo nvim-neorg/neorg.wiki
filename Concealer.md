@@ -1386,7 +1386,7 @@ installed on your system.
     
     * <details>
       
-      <summary><code>icons</code> (list)</summary>
+      <summary><code>formatters</code> (list)</summary>
       
       <br>
       
@@ -1398,7 +1398,7 @@ installed on your system.
         <br>
         
         ```lua
-        "⒈"
+        "%s."
         ```
         
         </details>
@@ -1409,7 +1409,7 @@ installed on your system.
         <br>
         
         ```lua
-        "A"
+        "%s."
         ```
         
         </details>
@@ -1420,7 +1420,7 @@ installed on your system.
         <br>
         
         ```lua
-        "a"
+        "%s."
         ```
         
         </details>
@@ -1431,33 +1431,76 @@ installed on your system.
         <br>
         
         ```lua
-        "⑴"
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "Ⓐ"
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "ⓐ"
+        "(%s)"
         ```
         
         </details>
       
+      
+      </details>
+    * <details>
+      
+      <summary><code>generators</code> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (function)</summary>
+        
+        <br>
+        
+        ```lua
+        module.public.icon_generators.numeric
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (function)</summary>
+        
+        <br>
+        
+        ```lua
+        module.public.icon_generators.alphanumeric_uppercase
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (function)</summary>
+        
+        <br>
+        
+        ```lua
+        module.public.icon_generators.alphanumeric_lowercase
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (function)</summary>
+        
+        <br>
+        
+        ```lua
+        module.public.icon_generators.numeric
+        ```
+        
+        </details>
+      
+      
+      </details>
+    * <details>
+      
+      <summary><code>icons</code> (list)</summary>
+      
+      <br>
+      
+      ```lua
+      (not has_anticonceal) and { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" } or nil
+      ```
       
       </details>
     * <details>
@@ -1543,7 +1586,7 @@ installed on your system.
       <br>
       
       ```lua
-      module.public.icon_renderers.multilevel_ordered_on_right
+      has_anticonceal and module.public.icon_renderers.multilevel_ordered_inline_on_right                 or module.public.icon_renderers.multilevel_ordered_on_right
       ```
       
       </details>
