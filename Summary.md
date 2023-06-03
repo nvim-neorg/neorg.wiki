@@ -39,7 +39,7 @@ of each file to build up a tree of categories, titles and descriptions.
   without metadata will be ignored.
   - "headings" (UNIMPLEMENTED) - read the top level heading and use that as the title.
   files in subdirectories are treated as subheadings.
-  @type string|fun(files: string[]): string[]?
+  @type string|fun(files: string[], heading_level: number?): string[]?
   
   </div>
   
