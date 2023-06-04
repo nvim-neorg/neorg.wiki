@@ -87,3 +87,4 @@ These are modules that are only meant for developers. They are generally require
 - [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax) - Handles interaction for syntax files for code blocks.
 - [`core.tempus`](https://github.com/nvim-neorg/neorg/wiki/Tempus) - Parses and handles dates in Neorg.
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.

@@ -29,6 +29,7 @@
 - [`core.integrations.zen_mode`](https://github.com/nvim-neorg/neorg/wiki/ZenMode-Integration)
 - [`core.itero`](https://github.com/nvim-neorg/neorg/wiki/Itero)
 - [`core.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal)
+- [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
 - [`core.looking-glass`](https://github.com/nvim-neorg/neorg/wiki/Looking-Glass)
 - [`core.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
@@ -48,6 +49,7 @@
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
 - [`core.tempus`](https://github.com/nvim-neorg/neorg/wiki/Tempus)
+- [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI)
 - [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar)
 - [`core.upgrade`](https://github.com/nvim-neorg/neorg/wiki/Upgrade)
 
