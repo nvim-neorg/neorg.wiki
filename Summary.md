@@ -35,18 +35,16 @@ of each file to build up a tree of categories, titles and descriptions.
   The strategy to use to generate a summary.
   
   Possible options are:
-  - "metadata" - read the metadata to categorize and annotate files. Files
-  without metadata will be ignored.
-  - "headings" (UNIMPLEMENTED) - read the top level heading and use that as the title.
-  files in subdirectories are treated as subheadings.
-  @type string|fun(files: string[], heading_level: number?): string[]?
+  - "default" - read the metadata to categorize and annotate files. Files
+  without metadata will use the top level heading as the title. If no headings are present, the filename will be used.
+  @type string|fun(files: string[], ws_root: string, heading_level: number?): string[]?
   
   </div>
   
   </h6>
   
   ```lua
-  "metadata"
+  "default"
   ```
   
   </details>
