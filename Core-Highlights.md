@@ -1040,194 +1040,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
       
       * <details>
         
-        <summary><code>1</code> (table)</summary>
+        <summary><code>prefix</code> (string)</summary>
         
         <br>
         
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>2</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>3</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>4</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>5</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>6</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@repeat"
-          ```
-          
-          </details>
-        
+        ```lua
+        "+@repeat"
+        ```
         
         </details>
       
@@ -1242,194 +1061,13 @@ Neorg under a single tree of highlights: `@neorg.*`.
       
       * <details>
         
-        <summary><code>1</code> (table)</summary>
+        <summary><code>prefix</code> (string)</summary>
         
         <br>
         
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>2</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>3</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>4</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>5</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
-        
-        </details>
-      * <details>
-        
-        <summary><code>6</code> (table)</summary>
-        
-        <br>
-        
-        
-        * <details>
-          
-          <summary><code>content</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@none"
-          ```
-          
-          </details>
-        * <details>
-          
-          <summary><code>prefix</code> (string)</summary>
-          
-          <br>
-          
-          ```lua
-          "+@punctuation.delimiter"
-          ```
-          
-          </details>
-        
+        ```lua
+        "+@punctuation.delimiter"
+        ```
         
         </details>
       
@@ -1734,17 +1372,6 @@ Neorg under a single tree of highlights: `@neorg.*`.
     * <details>
       
       <summary><code>link</code> (string)</summary>
-      
-      <br>
-      
-      ```lua
-      "+NonText"
-      ```
-      
-      </details>
-    * <details>
-      
-      <summary><code>trailing</code> (string)</summary>
       
       <br>
       
@@ -2450,202 +2077,96 @@ Neorg under a single tree of highlights: `@neorg.*`.
     
     * <details>
       
-      <summary><code>cancelled</code> (table)</summary>
+      <summary><code>cancelled</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+NonText"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>done</code> (table)</summary>
+      <summary><code>done</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@string"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>on_hold</code> (table)</summary>
+      <summary><code>on_hold</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@text.note"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>pending</code> (table)</summary>
+      <summary><code>pending</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@namespace"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>recurring</code> (table)</summary>
+      <summary><code>recurring</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@repeat"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>uncertain</code> (table)</summary>
+      <summary><code>uncertain</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@boolean"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>undone</code> (table)</summary>
+      <summary><code>undone</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@punctuation.delimiter"
+      ```
       
       </details>
     * <details>
       
-      <summary><code>urgent</code> (table)</summary>
+      <summary><code>urgent</code> (string)</summary>
       
       <br>
       
-      
-      * <details>
-        
-        <summary><code>content</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+@none"
-        ```
-        
-        </details>
-      
+      ```lua
+      "+@text.danger"
+      ```
       
       </details>
     
     
     </details>
   
-  
-  </details>
-
-* <details open>
-  
-  <summary><code>todo_items_match_color</code> (string)</summary>
-  
-  <h6>
-  
-  <div>
-  
-  How to change the colour of TODO items depending on their state.
-  
-  This can be one of four values: `false`, `"all"`, `"except_undone"` and `"cancelled"`.
-  - When set to `false` the content of TODO items will not be coloured in any special way.
-  - When set to `"all"` the content of TODO items will directly reflect the colour of the item's TODO box.
-  - When set to `"except_undone"`, will have the same behaviour as `"all"` but will exclude undone TODO items.
-  - When set to `"cancelled"` will only highlight the content of TODO items for cancelled tasks.
-  
-  </div>
-  
-  </h6>
-  
-  ```lua
-  "cancelled"
-  ```
   
   </details>
 
