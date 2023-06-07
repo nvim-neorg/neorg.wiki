@@ -27,6 +27,31 @@ due to incomplete syntax trees (if you find any such examples, then file an issu
 
 * <details open>
   
+  <summary><code>dedent_excess</code> (boolean)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  When false will not dedent nodes, only indent them. This means that if a node
+  is indented too much to the right, it will not be touched. It will only be indented
+  if the node is to the left of the expected indentation level.
+  
+  Useful when writing documentation in the style of vimdoc, where content is indented
+  heavily to the right in comparison to the default Neorg style.
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><code>format_on_enter</code> (boolean)</summary>
   
   <h6>
