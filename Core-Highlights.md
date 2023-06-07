@@ -1148,27 +1148,6 @@ Neorg under a single tree of highlights: `@neorg.*`.
       </details>
     * <details>
       
-      <summary><code>inline_macro</code> (table)</summary>
-      
-      <br>
-      
-      
-      * <details>
-        
-        <summary><code>delimiter</code> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "+NonText"
-        ```
-        
-        </details>
-      
-      
-      </details>
-    * <details>
-      
       <summary><code>inline_math</code> (table)</summary>
       
       <br>
@@ -1296,6 +1275,27 @@ Neorg under a single tree of highlights: `@neorg.*`.
     * <details>
       
       <summary><code>underline</code> (table)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary><code>delimiter</code> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "+NonText"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    * <details>
+      
+      <summary><code>variable</code> (table)</summary>
       
       <br>
       
