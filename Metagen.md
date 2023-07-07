@@ -188,7 +188,7 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
       <br>
       
       ```lua
-      require("neorg.external.helpers").get_username
+      function()
       ```
       
       </details>
@@ -345,12 +345,12 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
       </details>
     * <details>
       
-      <summary> (string)</summary>
+      <summary> (function)</summary>
       
       <br>
       
       ```lua
-      require("neorg.config").norg_version
+      function()
       ```
       
       </details>
