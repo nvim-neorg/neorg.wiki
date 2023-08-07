@@ -89,8 +89,10 @@ It is also possible to use the name `_` as a catch all to direct output for all 
 The `delimiter` option determines how to delimit code blocks that exports to the same file.
 The following alternatives are allowed:
 
-* `heading` -- Try to determine the filetype of the code block and insert the current heading as a comment as a delimiter.
+* `heading` -- Try to determine filetype of the code block and insert the current heading as a comment as a delimiter.
   If filetype detection fails, `newline` will be used instead.
+* `file-content` -- Try to deterime filetype of the codeblock and insert the Neorg file content as a delimiter.
+  If filetype detection fails, `none` will be used instead.
 * `newline` -- Use an extra newline between blocks.
 * `none` -- Do not add delimiter. This implies that the code blocks are inserted into the tangle target as-is.
 
