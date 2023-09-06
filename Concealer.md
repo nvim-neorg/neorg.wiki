@@ -2248,6 +2248,28 @@ installed on your system.
   
   </details>
 
+* <details open>
+  
+  <summary><code>init_open_folds</code> (string)</summary>
+  
+  <h6>
+  
+  <div>
+  
+  When set to `auto`, Neorg will open all folds when opening new documents if `foldlevel` is 0.
+  When set to `always`, Neorg will always open all folds when opening new documents.
+  When set to `never`, Neorg will not do anything.
+  
+  </div>
+  
+  </h6>
+  
+  ```lua
+  "auto"
+  ```
+  
+  </details>
+
 
 # Required Modules
 
