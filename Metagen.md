@@ -261,17 +261,6 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
       ```
       
       </details>
-    * <details>
-      
-      <summary> (function)</summary>
-      
-      <br>
-      
-      ```lua
-      function()
-      ```
-      
-      </details>
     
     
     </details>
@@ -299,17 +288,6 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
       
       ```lua
       "updated"
-      ```
-      
-      </details>
-    * <details>
-      
-      <summary> (function)</summary>
-      
-      <br>
-      
-      ```lua
-      function()
       ```
       
       </details>
