@@ -70,6 +70,25 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
 
 * <details open>
   
+  <summary><h6><code>timezone</h6></code> (string)</summary>
+  
+  <div>
+  
+  Timezone information in the timestamps
+  - "utc" the timestamp is in UTC+0
+  - "local" the timestmap is in the local timezone
+  - "implicit-local" like "local", but the timezone information is omitted from the timestamp
+  
+  </div>
+  
+  ```lua
+  "local"
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><h6><code>type</h6></code> (string)</summary>
   
   <div>
