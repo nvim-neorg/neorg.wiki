@@ -18,6 +18,11 @@ The `core.summary` module exposes a single command - `:Neorg generate-workspace-
 When executed with the cursor hovering over a heading, `core.summary` will generate, you guessed it,
 a summary of the entire workspace, with links to each respective entry in that workspace.
 
+If arguments are provided then a partial summary is generated containing only categories that
+you have provided.
+E.g. `:Neorg generate-workspace-summary work todos` would only generate a
+summary of the categories `work` and `todos`.
+
 The way the summary is generated relies on the `strategy` configuration option,
 which by default consults the document metadata (see also
 [`core.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen)) or the first heading title
@@ -36,7 +41,7 @@ as a fallback to build up a tree of categories, titles and descriptions.
   Possible options are:
   - "default" - read the metadata to categorize and annotate files. Files
   without metadata will use the top level heading as the title. If no headings are present, the filename will be used.
-  @type string|fun(files: string[], ws_root: string, heading_level: number?): string[]?
+  @type string|fun(files: string[], ws_root: string, heading_level: number?, include_categories: string[]?): string[]?
   
   </div>
   
