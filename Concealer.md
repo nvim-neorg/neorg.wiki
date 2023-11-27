@@ -474,6 +474,23 @@ installed on your system.
         </details>
       * <details>
         
+        <summary><h6><code>left</h6></code> (string)</summary>
+        
+        <div>
+        
+        The starting position of horizontal lines:
+        - "window": the horizontal line starts from the first column, reaching the left of the window
+        - "here": the horizontal line starts from the node column
+        
+        </div>
+        
+        ```lua
+        "here"
+        ```
+        
+        </details>
+      * <details>
+        
         <summary><h6><code>nodes</h6></code> (list)</summary>
         
         <br>
@@ -500,7 +517,24 @@ installed on your system.
         <br>
         
         ```lua
-        module.public.icon_renderers.fill_width
+        module.public.icon_renderers.render_horizontal_line
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary><h6><code>right</h6></code> (string)</summary>
+        
+        <div>
+        
+        The ending position of horizontal lines:
+        - "window": the horizontal line ends at the last column, reaching the right of the window
+        - "textwidth": the horizontal line ends at column `textwidth` or 79 when it's set to zero
+        
+        </div>
+        
+        ```lua
+        "window"
         ```
         
         </details>
