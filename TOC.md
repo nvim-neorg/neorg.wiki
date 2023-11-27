@@ -43,6 +43,23 @@ Norg document. The TOC view updates automatically when switching buffers.
   
   </details>
 
+* <details open>
+  
+  <summary><h6><code>fit_width</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  If `true`, the width of the Table of Contents window will automatically
+  fit its longest line
+  
+  </div>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
 
 # Required Modules
 
