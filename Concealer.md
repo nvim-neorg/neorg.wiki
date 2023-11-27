@@ -847,12 +847,50 @@ installed on your system.
         </details>
       * <details>
         
+        <summary><h6><code>numeric_superscript</h6></code> (boolean)</summary>
+        
+        <div>
+        
+        When set to true, footnote link with numeric title will be
+        concealed to superscripts.
+        
+        </div>
+        
+        ```lua
+        true
+        ```
+        
+        </details>
+      * <details>
+        
         <summary><h6><code>render</h6></code> (function)</summary>
         
         <br>
         
         ```lua
         module.public.icon_renderers.on_left
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary><h6><code>render_concealed</h6></code> (function)</summary>
+        
+        <br>
+        
+        ```lua
+        module.public.icon_renderers.footnote_concealed
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary><h6><code>title_highlight</h6></code> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "@neorg.footnotes.title"
         ```
         
         </details>
