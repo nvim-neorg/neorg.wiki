@@ -60,6 +60,23 @@ Norg document. The TOC view updates automatically when switching buffers.
   
   </details>
 
+* <details open>
+  
+  <summary><h6><code>toc_filter</h6></code> (function)</summary>
+  
+  <div>
+  
+  A function that takes node type as argument and returns true if this
+  type of node should appear in the Table of Contents
+  
+  </div>
+  
+  ```lua
+  function(node_type)
+  ```
+  
+  </details>
+
 
 # Required Modules
 
