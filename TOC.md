@@ -62,6 +62,23 @@ Norg document. The TOC view updates automatically when switching buffers.
 
 * <details open>
   
+  <summary><h6><code>sync_cursorline</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  If `true`, `cursurline` will be enabled (highlighted) in the ToC window,
+  and the cursor position between ToC and content window will be synchronized.
+  
+  </div>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><h6><code>toc_filter</h6></code> (function)</summary>
   
   <div>
