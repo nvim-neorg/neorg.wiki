@@ -12,7 +12,6 @@ The TOC module geneates a table of contents for a given Norg buffer.
 
 # Overview
 
-<!-- TODO: make nested objects also appear nested within the TOC view (i.e. headings in headings) -->
 
 The TOC module exposes a single command - `:Neorg toc`. This command can be executed with one of three
 optional arguments: `left`, `right` and `qflist`.
@@ -73,23 +72,6 @@ Norg document. The TOC view updates automatically when switching buffers.
   
   ```lua
   true
-  ```
-  
-  </details>
-
-* <details open>
-  
-  <summary><h6><code>toc_filter</h6></code> (function)</summary>
-  
-  <div>
-  
-  A function that takes node type as argument and returns true if this
-  type of node should appear in the Table of Contents
-  
-  </div>
-  
-  ```lua
-  function(node_type)
   ```
   
   </details>
