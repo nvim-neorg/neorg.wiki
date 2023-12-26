@@ -41,7 +41,8 @@ as a fallback to build up a tree of categories, titles and descriptions.
   Possible options are:
   - "default" - read the metadata to categorize and annotate files. Files
   without metadata will use the top level heading as the title. If no headings are present, the filename will be used.
-  @type string|fun(files: string[], ws_root: string, heading_level: number?, include_categories: string[]?): string[]?
+  - "by_path" - Similar to "default" but uses the capitalized name of the folder containing a *.norg file as category.
+  ---@type string|fun(files: string[], ws_root: string, heading_level: number?, include_categories: string[]?): string[]?
   
   </div>
   
