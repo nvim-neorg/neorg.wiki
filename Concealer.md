@@ -224,6 +224,21 @@ installed on your system.
       </details>
     * <details>
       
+      <summary><h6><code>spell_check</h6></code> (boolean)</summary>
+      
+      <div>
+      
+      If `false` will disable spell check on code blocks when 'spell' option is switched on.
+      
+      </div>
+      
+      ```lua
+      true
+      ```
+      
+      </details>
+    * <details>
+      
       <summary><h6><code>width</h6></code> (string)</summary>
       
       <div>
