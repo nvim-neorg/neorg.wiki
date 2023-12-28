@@ -168,7 +168,22 @@ The first code block will be tangled to `./output.lua`, the second code block wi
 
 # Configuration
 
-This module provides no configuration options!
+* <details open>
+  
+  <summary><h6><code>report_on_empty</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  Notify when there is nothing to tangle (INFO) or when the content is empty (WARN).
+  
+  </div>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
 
 # Required Modules
 
