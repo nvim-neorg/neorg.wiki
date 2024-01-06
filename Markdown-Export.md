@@ -47,7 +47,7 @@ To learn more about configuration, consult the [relevant section](#configuration
   default no extensions are loaded (the exporter is commonmark compliant).
   You can also set this value to `"all"` to enable all extensions.
   The full extension list is: `todo-items-basic`, `todo-items-pending`, `todo-items-extended`,
-  `definition-lists`, `mathematics` and 'metadata'.
+  `definition-lists`, `mathematics`, `metadata` and `latex`.
   
   </div>
   
