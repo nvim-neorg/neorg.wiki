@@ -18,6 +18,21 @@ module (this usually just involves setting the `engine` field in the [configurat
 please read the corresponding wiki page for the engine you selected ([`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
 or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)) to complete setup.
 
+Completions are provided in the following cases (examples in (), `|` represents the cursor location):
+- TODO items (`- (|`)
+- @ tags (`@|`)
+- # tags (`#|`)
+- file path links (`{:|`) provides workspace relative paths (`:$/workspace/relative/path:`)
+- header links (`{*|`)
+- fuzzy header links (`{#|`)
+- footnotes (`{^|`)
+- file path + header links (`{:path:*|`)
+- file path + fuzzy header links (`{:path:#|`)
+- file path + footnotes (`{:path:^|`)
+
+Header completions will show only valid headers at the current level in the current or specified file. All
+link completions are smart about closing `:` and `}`.
+
 # Configuration
 
 * <details open>
@@ -59,5 +74,6 @@ or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)) to compl
 
 # Required Modules
 
+- [`core.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

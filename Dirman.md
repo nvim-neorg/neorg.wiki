@@ -167,4 +167,5 @@ dirman.create_file("my_file", "my_ws", {
 
 # Required By
 
+- [`core.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
 - [`core.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily track a journal within Neorg.
