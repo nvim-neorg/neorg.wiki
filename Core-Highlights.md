@@ -290,7 +290,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.emphasis"
+      "+@markup.italic"
       ```
       
       </details>
@@ -323,7 +323,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.strong"
+      "+@markup.strong"
       ```
       
       </details>
@@ -391,7 +391,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
     </div>
     
     ```lua
-    "+@error"
+    "+Error"
     ```
     
     </details>
@@ -413,7 +413,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.emphasis"
+      "+@markup.italic"
       ```
       
       </details>
@@ -446,7 +446,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.strong"
+      "+@markup.strong"
       ```
       
       </details>
@@ -974,7 +974,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
         <br>
         
         ```lua
-        "+@text.uri"
+        "+@markup.link.url"
         ```
         
         </details>
@@ -1009,7 +1009,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
         <br>
         
         ```lua
-        "+@repeat"
+        "+@keyword.repeat"
         ```
         
         </details>
@@ -1030,7 +1030,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
         <br>
         
         ```lua
-        "+@punctuation.delimiter"
+        "+@markup.list"
         ```
         
         </details>
@@ -1585,7 +1585,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@namespace"
+      "+@module"
       ```
       
       </details>
@@ -1812,7 +1812,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@float"
+          "+@number.float"
           ```
           
           </details>
@@ -1834,7 +1834,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@field"
+          "+@variable.member"
           ```
           
           </details>
@@ -1877,7 +1877,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@text.title"
+          "+@markup.heading"
           ```
           
           </details>
@@ -1888,7 +1888,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@repeat"
+          "+@keyword.repeat"
           ```
           
           </details>
@@ -1899,7 +1899,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@float"
+          "+@number.float"
           ```
           
           </details>
@@ -1921,7 +1921,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
           <br>
           
           ```lua
-          "+@float"
+          "+@number.float"
           ```
           
           </details>
@@ -2032,7 +2032,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.note"
+      "+@comment.note"
       ```
       
       </details>
@@ -2043,7 +2043,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@namespace"
+      "+@module"
       ```
       
       </details>
@@ -2054,7 +2054,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@repeat"
+      "+@keyword.repeat"
       ```
       
       </details>
@@ -2087,7 +2087,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
       <br>
       
       ```lua
-      "+@text.danger"
+      "+@comment.error"
       ```
       
       </details>
