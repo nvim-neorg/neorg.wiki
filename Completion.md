@@ -21,7 +21,7 @@ or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)) to compl
 Completions are provided in the following cases (examples in (), `|` represents the cursor location):
 - TODO items (`- (|`)
 - @ tags (`@|`)
-- # tags (`#|`)
+- \# tags (`#|`)
 - file path links (`{:|`) provides workspace relative paths (`:$/workspace/relative/path:`)
 - header links (`{*|`)
 - fuzzy header links (`{#|`)
