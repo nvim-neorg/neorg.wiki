@@ -1449,7 +1449,7 @@ make it look like this module isn't working.
       <br>
       
       ```lua
-      has_anticonceal and { "1.", "A.", "a.", "(1)", "I.", "i." } or { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" }
+      has_anticonceal and { "1.", "A.", "a.", "(1)", "I.", "i." }                 or { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" }
       ```
       
       </details>

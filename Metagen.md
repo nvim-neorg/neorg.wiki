@@ -76,7 +76,7 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
   
   Timezone information in the timestamps
   - "utc" the timestamp is in UTC+0
-  - "local" the timestmap is in the local timezone
+  - "local" the timestamp is in the local timezone
   - "implicit-local" like "local", but the timezone information is omitted from the timestamp
   
   </div>
@@ -102,6 +102,24 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
   
   ```lua
   "none"
+  ```
+  
+  </details>
+
+* <details open>
+  
+  <summary><h6><code>undojoin_updates</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  Whether or not to call :h :undojoin just before changing the timestamp in `update_metadata`
+  This will make your undo key undo the last change before writing the file in addition to the
+  timestamp change. This will move your cursor to the top of the file.
+  
+  </div>
+  
+  ```lua
+  false
   ```
   
   </details>
