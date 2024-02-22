@@ -1236,7 +1236,7 @@ make it look like this module isn't working.
       <br>
       
       ```lua
-      module.public.icon_renderers.multilevel_on_right
+      module.public.icon_renderers.multilevel_on_right(false)
       ```
       
       </details>
@@ -1354,7 +1354,7 @@ make it look like this module isn't working.
       <br>
       
       ```lua
-      module.public.icon_renderers.multilevel_on_right
+      module.public.icon_renderers.multilevel_on_right(false)
       ```
       
       </details>
@@ -1444,135 +1444,12 @@ make it look like this module isn't working.
     
     * <details>
       
-      <summary><h6><code>formatters</h6></code> (list)</summary>
-      
-      <div>
-      
-      A list of lua patterns specifying how to format each
-      nesting level of an ordered list.
-      
-      `%s` is substituted with the string returned by the `generator`.
-      
-      </div>
-      
-      
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "%s."
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "%s."
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "%s."
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (string)</summary>
-        
-        <br>
-        
-        ```lua
-        "(%s)"
-        ```
-        
-        </details>
-      
-      
-      </details>
-    * <details>
-      
-      <summary><h6><code>generators</h6></code> (list)</summary>
-      
-      <div>
-      
-      A list of icon generators.
-      
-      Icon generators live in the `icon_generators` namespace. They create
-      a unique ID for each index in the list. This can be as simple as `1, 2, 3, 4...`
-      or `A, B, C, D...`, but one could opt for more complex generators.
-      
-      </div>
-      
-      
-      * <details>
-        
-        <summary> (function)</summary>
-        
-        <br>
-        
-        ```lua
-        module.public.icon_generators.numeric
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (function)</summary>
-        
-        <br>
-        
-        ```lua
-        module.public.icon_generators.alphanumeric_uppercase
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (function)</summary>
-        
-        <br>
-        
-        ```lua
-        module.public.icon_generators.alphanumeric_lowercase
-        ```
-        
-        </details>
-      * <details>
-        
-        <summary> (function)</summary>
-        
-        <br>
-        
-        ```lua
-        module.public.icon_generators.numeric
-        ```
-        
-        </details>
-      
-      
-      </details>
-    * <details>
-      
       <summary><h6><code>icons</h6></code> (list)</summary>
       
       <br>
       
       ```lua
-      (not has_anticonceal) and { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" } or nil
+      has_anticonceal and { "1.", "A.", "a.", "(1)", "I.", "i." } or { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" }
       ```
       
       </details>
@@ -1659,7 +1536,7 @@ make it look like this module isn't working.
       <br>
       
       ```lua
-      has_anticonceal and module.public.icon_renderers.multilevel_ordered_inline_on_right                 or module.public.icon_renderers.multilevel_ordered_on_right
+      module.public.icon_renderers.multilevel_on_right(true)
       ```
       
       </details>
