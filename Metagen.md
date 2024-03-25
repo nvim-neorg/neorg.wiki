@@ -22,6 +22,23 @@ The metagen module exposes two commands - `:Neorg inject-metadata` and `:Neorg u
 
 * <details open>
   
+  <summary><h6><code>author</h6></code> (string)</summary>
+  
+  <div>
+  
+  Custom author name that overrides default value if not nil or empty
+  Default value is autopopulated by querying the current user's system username.
+  
+  </div>
+  
+  ```lua
+  ""
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><h6><code>delimiter</h6></code> (string)</summary>
   
   <div>
