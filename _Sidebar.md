@@ -30,7 +30,6 @@
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
 - [`core.latex.renderer`](https://github.com/nvim-neorg/neorg/wiki/Core-Latex-Renderer)
 - [`core.looking-glass`](https://github.com/nvim-neorg/neorg/wiki/Looking-Glass)
-- [`core.manoeuvre`](https://github.com/nvim-neorg/neorg/wiki/Norg-Manoeuvre)
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module)
 - [`core.neorgcmd.commands.return`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-return)
@@ -46,6 +45,7 @@
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax)
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
 - [`core.tempus`](https://github.com/nvim-neorg/neorg/wiki/Tempus)
+- [`core.text-objects`](https://github.com/nvim-neorg/neorg/wiki/Norg-Text-Objects)
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI)
 - [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar)
 
