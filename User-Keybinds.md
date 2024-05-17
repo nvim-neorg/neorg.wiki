@@ -154,7 +154,7 @@ to finely control what gets set and where:
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager) - Modes are a way of isolating different parts of Neorg based on the current mode.

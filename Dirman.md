@@ -160,7 +160,7 @@ dirman.create_file("my_file", "my_ws", {
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 - [`core.storage`](https://github.com/nvim-neorg/neorg/wiki/Storage) - Deals with storing persistent data across Neorg sessions.

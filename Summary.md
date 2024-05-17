@@ -53,7 +53,7 @@ as a fallback to build up a tree of categories, titles and descriptions.
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

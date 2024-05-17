@@ -2099,7 +2099,7 @@ Neorg under a single tree of highlights: `@neorg.*`.
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.autocommands`](https://github.com/nvim-neorg/neorg/wiki/Autocommands) - Handles the creation and management of Neovim's autocommands.
 

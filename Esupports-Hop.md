@@ -73,7 +73,7 @@ prompted with a set of actions that you can perform on the broken link.
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.dirman.utils`](https://github.com/nvim-neorg/neorg/wiki/Dirman-Utils) - A set of utilities for the `core.dirman` module.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.

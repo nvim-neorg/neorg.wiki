@@ -144,7 +144,7 @@ the item under the cursor with the `<C-t>` and `<C-d>` bindings.
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

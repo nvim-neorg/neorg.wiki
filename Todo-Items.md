@@ -293,7 +293,7 @@ To change the existing keybinds please refer to the [`core.keybinds`](https://gi
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 

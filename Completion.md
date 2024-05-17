@@ -72,7 +72,7 @@ link completions are smart about closing `:` and `}`.
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.dirman`](https://github.com/nvim-neorg/neorg/wiki/Dirman) - This module is be responsible for managing directories full of .norg files.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.

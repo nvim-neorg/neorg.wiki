@@ -19,7 +19,7 @@ the buffer list, and the current workspace is set to "default".
 
 This module provides no configuration options!
 
-# Required Modules
+# Dependencies
 
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.
 

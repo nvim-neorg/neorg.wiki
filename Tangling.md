@@ -185,7 +185,7 @@ The first code block will be tangled to `./output.lua`, the second code block wi
   </details>
 
 
-# Required Modules
+# Dependencies
 
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module) - This module deals with handling everything related to the `:Neorg` command.

@@ -21,7 +21,7 @@ To view keybinds and help, press `?` in the calendar view.
 
 This module provides no configuration options!
 
-# Required Modules
+# Dependencies
 
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI) - A set of public functions to help developers create and manage UI (selection popups, prompts...) in their modules.
 
