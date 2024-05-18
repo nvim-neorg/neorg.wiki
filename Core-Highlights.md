@@ -1547,6 +1547,32 @@ Neorg under a single tree of highlights: `@neorg.*`.
     </details>
   * <details>
     
+    <summary><h6><code>rendered</h6></code> (table)</summary>
+    
+    <div>
+    
+    Rendered Latex, this will dictate the foreground color of latex images rendered via
+    core.latex.renderer
+    
+    </div>
+    
+    
+    * <details>
+      
+      <summary><h6><code>latex</h6></code> (string)</summary>
+      
+      <br>
+      
+      ```lua
+      "+Normal"
+      ```
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
     <summary><h6><code>selection_window</h6></code> (table)</summary>
     
     <div>
@@ -2106,3 +2132,4 @@ Neorg under a single tree of highlights: `@neorg.*`.
 # Required By
 
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
+- [`core.latex.renderer`](https://github.com/nvim-neorg/neorg/wiki/Core-Latex-Renderer) - An experimental module for rendering latex images inline.
