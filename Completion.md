@@ -16,7 +16,7 @@
 This module is an intermediary between Neorg and the completion engine of your choice. After setting up this
 module (this usually just involves setting the `engine` field in the [configuration](#configuration) section),
 please read the corresponding wiki page for the engine you selected ([`nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
-or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)) to complete setup.
+[`coq_nvim`](@core.integrations.coq_nvim) or [`nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)) to complete setup.
 
 Completions are provided in the following cases (examples in (), `|` represents the cursor location):
 - TODO items (`- (|`)
@@ -45,6 +45,7 @@ link completions are smart about closing `:` and `}`.
   
   Possible values:
   - [`"nvim-cmp"`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
+  - [`"coq_nvim"`](@core.integrations.coq_nvim)
   - [`"nvim-compe"`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
   
   </div>

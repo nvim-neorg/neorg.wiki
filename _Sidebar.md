@@ -22,6 +22,7 @@
 - [`core.export.markdown`](https://github.com/nvim-neorg/neorg/wiki/Markdown-Export)
 - [`core.fs`](https://github.com/nvim-neorg/neorg/wiki/Filesystem)
 - [`core.highlights`](https://github.com/nvim-neorg/neorg/wiki/Core-Highlights)
+- [`core.integrations.coq_nvim`](https://github.com/nvim-neorg/neorg/wiki/Coq_nvim)
 - [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
 - [`core.integrations.nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration)

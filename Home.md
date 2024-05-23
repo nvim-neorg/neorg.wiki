@@ -83,6 +83,7 @@ These are modules that are only meant for developers. They are generally require
 - [`core.dirman.utils`](https://github.com/nvim-neorg/neorg/wiki/Dirman-Utils) - A set of utilities for the `core.dirman` module.
 - [`core.fs`](https://github.com/nvim-neorg/neorg/wiki/Filesystem) - A cross-platform set of utilities to traverse filesystems.
 - [`core.highlights`](https://github.com/nvim-neorg/neorg/wiki/Core-Highlights) - Manages your highlight groups with this module.
+- [`core.integrations.coq_nvim`](https://github.com/nvim-neorg/neorg/wiki/Coq_nvim) - A module for integrating coq_nvim with Neorg.
 - [`core.integrations.nvim-cmp`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp) - A module for integrating nvim-cmp with Neorg.
 - [`core.integrations.nvim-compe`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe) - A module for integrating nvim-compe with Neorg.
 - [`core.integrations.treesitter`](https://github.com/nvim-neorg/neorg/wiki/Treesitter-Integration) - A module designed to integrate Treesitter into Neorg.
