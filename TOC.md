@@ -4,7 +4,7 @@
 
 ### A Bird's Eye View of Norg Documents
 
-The TOC module geneates a table of contents for a given Norg buffer.
+The TOC module generates a table of contents for a given Norg buffer.
 
 
 
@@ -25,57 +25,7 @@ Norg document. The TOC view updates automatically when switching buffers.
 
 # Configuration
 
-* <details open>
-  
-  <summary><h6><code>close_after_use</h6></code> (boolean)</summary>
-  
-  <div>
-  
-  If `true`, will close the Table of Contents after an entry in the table
-  is picked.
-  
-  </div>
-  
-  ```lua
-  false
-  ```
-  
-  </details>
-
-* <details open>
-  
-  <summary><h6><code>fit_width</h6></code> (boolean)</summary>
-  
-  <div>
-  
-  If `true`, the width of the Table of Contents window will automatically
-  fit its longest line
-  
-  </div>
-  
-  ```lua
-  true
-  ```
-  
-  </details>
-
-* <details open>
-  
-  <summary><h6><code>sync_cursorline</h6></code> (boolean)</summary>
-  
-  <div>
-  
-  If `true`, `cursurline` will be enabled (highlighted) in the ToC window,
-  and the cursor position between ToC and content window will be synchronized.
-  
-  </div>
-  
-  ```lua
-  true
-  ```
-  
-  </details>
-
+This module provides no configuration options!
 
 # Dependencies
 
