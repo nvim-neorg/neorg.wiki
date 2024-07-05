@@ -25,7 +25,22 @@ Norg document. The TOC view updates automatically when switching buffers.
 
 # Configuration
 
-This module provides no configuration options!
+* <details open>
+  
+  <summary><h6><code>enter</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  Enter a ToC window opened manually (any ToC window not opened by auto_toc)
+  
+  </div>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
 
 # Dependencies
 
