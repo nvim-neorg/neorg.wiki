@@ -39,27 +39,6 @@ link completions are smart about closing `:` and `}`.
 
 * <details open>
   
-  <summary><h6><code>engine</h6></code> (nil)</summary>
-  
-  <div>
-  
-  The engine to use for completion.
-  
-  Possible values:
-  - [`"nvim-cmp"`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Cmp)
-  - [`"coq_nvim"`](@core.integrations.coq_nvim)
-  - [`"nvim-compe"`](https://github.com/nvim-neorg/neorg/wiki/Nvim-Compe)
-  
-  </div>
-  
-  ```lua
-  nil
-  ```
-  
-  </details>
-
-* <details open>
-  
   <summary><h6><code>name</h6></code> (string)</summary>
   
   <div>
