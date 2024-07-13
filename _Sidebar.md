@@ -4,6 +4,10 @@
 </div>
 
 
+- [Setup Guide](https://github.com/nvim-neorg/neorg/wiki/Setup-Guide)
+- [Tutorial](https://github.com/nvim-neorg/neorg/wiki/Tutorial)
+- [Default Keybinds](https://github.com/nvim-neorg/neorg/wiki/Default-Keybinds)
+
 <details>
 <summary><h3>Inbuilt modules:</h3></summary>
 
@@ -31,7 +35,6 @@
 - [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds)
 - [`core.latex.renderer`](https://github.com/nvim-neorg/neorg/wiki/Core-Latex-Renderer)
 - [`core.looking-glass`](https://github.com/nvim-neorg/neorg/wiki/Looking-Glass)
-- [`core.mode`](https://github.com/nvim-neorg/neorg/wiki/Mode-Manager)
 - [`core.neorgcmd`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-Module)
 - [`core.neorgcmd.commands.return`](https://github.com/nvim-neorg/neorg/wiki/Neorgcmd-return)
 - [`core.pivot`](https://github.com/nvim-neorg/neorg/wiki/Pivot)

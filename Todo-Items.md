@@ -16,23 +16,19 @@ This module handles the whole concept of toggling TODO items, as well as updatin
 parent and/or children items alongside the current item.
 
 The following keybinds are exposed:
-- `core.qol.todo_items.todo.task_done` (`<LocalLeader>td`)
-- `core.qol.todo_items.todo.task_undone` (`<LocalLeader>tu`)
-- `core.qol.todo_items.todo.task_pending` (`<LocalLeader>tp`)
-- `core.qol.todo_items.todo.task_on_hold` (`<LocalLeader>th`)
-- `core.qol.todo_items.todo.task_cancelled` (`<LocalLeader>tc`)
-- `core.qol.todo_items.todo.task_recurring` (`<LocalLeader>tr`)
-- `core.qol.todo_items.todo.task_important` (`<LocalLeader>ti`)
-- `core.qol.todo_items.todo.task_cycle` (`<C-Space>`)
-- `core.qol.todo_items.todo.task_cycle_reverse` (no default keybind)
+- `<Plug>(neorg.qol.todo_items.todo.task-done)` (`<LocalLeader>td`)
+- `<Plug>(neorg.qol.todo_items.todo.task-undone)` (`<LocalLeader>tu`)
+- `<Plug>(neorg.qol.todo_items.todo.task-pending)` (`<LocalLeader>tp`)
+- `<Plug>(neorg.qol.todo_items.todo.task-on_hold)` (`<LocalLeader>th`)
+- `<Plug>(neorg.qol.todo_items.todo.task-cancelled)` (`<LocalLeader>tc`)
+- `<Plug>(neorg.qol.todo_items.todo.task-recurring)` (`<LocalLeader>tr`)
+- `<Plug>(neorg.qol.todo_items.todo.task-important)` (`<LocalLeader>ti`)
+- `<Plug>(neorg.qol.todo_items.todo.task-cycle)` (`<C-Space>`)
+- `<Plug>(neorg.qol.todo_items.todo.task-cycle-reverse)` (no default keybind)
 
 With your cursor on a line that contains an item with a TODO attribute, press
 any of the above keys to toggle the state of that particular item.
 Parent items of the same type and children items of the same type are update accordingly.
-
-## Changing Keybinds
-
-To change the existing keybinds please refer to the [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds#setting-up-a-keybind-hook) module!
 
 # Configuration
 
@@ -79,7 +75,7 @@ To change the existing keybinds please refer to the [`core.keybinds`](https://gi
   ```
   
   When this option is `true` and the child's state is updated to e.g.
-  `(x)` via the `gtd` keybind, the new output becomes:
+  `(x)` via the `<LocaLeader>td` keybind, the new output becomes:
   ```norg
   - (x) Text
   -- (x) Child text
