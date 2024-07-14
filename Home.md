@@ -71,7 +71,6 @@ and are not critical to editing `.norg` files. Below is a list of all modules th
 - [`core.presenter`](https://github.com/nvim-neorg/neorg/wiki/Core-Presenter) - Neorg module to create gorgeous presentation slides.
 - [`core.summary`](https://github.com/nvim-neorg/neorg/wiki/Summary) - Creates links to all files in any workspace.
 - [`core.text-objects`](https://github.com/nvim-neorg/neorg/wiki/Norg-Text-Objects) - A Neorg module for moving and selecting elements of the document.
-- [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar) - Opens an interactive calendar for date-related tasks.
 
 # Developer modules
 
