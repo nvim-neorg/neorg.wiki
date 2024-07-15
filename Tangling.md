@@ -21,8 +21,10 @@ The `tangle` module currently provides a single command:
 - `:Neorg tangle current-file` - performs all possible tangling operations on the current file
 
 ### Usage Tutorial
-By default, *zero* code blocks are tangled. You must provide where you'd like to tangle each code block manually (global configuration will be discussed later).
-To do so, add a `#tangle <output-file>` tag above the code block you'd wish to export. For example:
+By default, *zero* code blocks are tangled. You must provide where you'd like to tangle each code
+block manually (global configuration will be discussed later). To do so, add a `#tangle
+<output-file>` tag above the code block you'd wish to export, where <output-file> is relative to the
+current file. For example:
 
 ```norg
 #tangle init.lua
