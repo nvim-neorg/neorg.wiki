@@ -13,16 +13,12 @@
 # Overview
 
 
-**WARNING:** Requires nvim 0.10+
-
 - Easily move items up and down in the document
 - Provides text objects for headings, tags, and lists
 
 ## Usage
 
 Users can create keybinds for some or all of the different events this module exposes. Those are:
-
-those events are:
 
 - `core.text-objects.item_up` - Moves the current "item" up
 - `core.text-objects.item_down` - same but down

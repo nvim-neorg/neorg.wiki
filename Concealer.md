@@ -1448,9 +1448,74 @@ make it look like this module isn't working.
       
       <br>
       
-      ```lua
-      has_anticonceal and { "1.", "A.", "a.", "(1)", "I.", "i." }                 or { "⒈", "A", "a", "⑴", "Ⓐ", "ⓐ" }
-      ```
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "1."
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "A."
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "a."
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "(1)"
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "I."
+        ```
+        
+        </details>
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "i."
+        ```
+        
+        </details>
+      
       
       </details>
     * <details>
