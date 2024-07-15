@@ -172,6 +172,26 @@ The first code block will be tangled to `./output.lua`, the second code block wi
 
 * <details open>
   
+  <summary><h6><code>indent_errors</h6></code> (string)</summary>
+  
+  <div>
+  
+  When text in a code block is less indented than the block itself, Neorg will not tangle that
+  block to a file. Instead it can either print or vim.notify error. By default, vim.notify is
+  loud and is more likely to create a press enter message.
+  - "notify" - Throw a normal looking error
+  - "print" - print the error
+  
+  </div>
+  
+  ```lua
+  "notify"
+  ```
+  
+  </details>
+
+* <details open>
+  
   <summary><h6><code>report_on_empty</h6></code> (boolean)</summary>
   
   <div>
@@ -182,6 +202,22 @@ The first code block will be tangled to `./output.lua`, the second code block wi
   
   ```lua
   true
+  ```
+  
+  </details>
+
+* <details open>
+  
+  <summary><h6><code>tangle_on_write</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  Tangle all code blocks in the current norg file on file write.
+  
+  </div>
+  
+  ```lua
+  false
   ```
   
   </details>
