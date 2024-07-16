@@ -168,7 +168,7 @@ items, instead of snapping all list types to a single one.
 </summary>
 
 - Maps to: `<Plug>(neorg.qol.todo-items.todo.task-ambiguous)`
-- Mnemonic: <code>mark <strong>t</strong>ask as ambiguous</code>
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>a</strong>mbiguous</code>
 
 </details>
 
