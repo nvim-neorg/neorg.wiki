@@ -9,9 +9,7 @@ A comprehensive list of all keys available in Neorg.
 
 To find out how to rebind the available keys consult the [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) wiki entry.
 
-# Preset `neorg` (default)
-
-## Available in all Files
+## Preset `neorg` / All Files
 
 ### Normal Mode
 
@@ -27,7 +25,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </details>
 
-## Available in Norg Files Only
+## Preset `neorg` / Norg Only
 
 ### Insert Mode
 
