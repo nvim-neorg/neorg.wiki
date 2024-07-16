@@ -17,7 +17,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>nn` - Create a new `.norg` file to take notes in
+
   </summary>
 
   - Default map: `<Plug>(neorg.dirman.new-note)`
@@ -31,7 +33,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<C-d>` - Demote an object recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.demote)`
@@ -40,7 +44,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<C-t>` - Promote an object recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.promote)`
@@ -49,7 +55,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<M-CR>` - Create an iteration of e.g. a list item.
+
   </summary>
 
   - Default map: `<Plug>(neorg.itero.next-iteration)`
@@ -58,7 +66,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<M-d>` - Insert a link to a date at the current cursor position.
+
   </summary>
 
   - Default map: `<Plug>(neorg.tempus.insert-date-insert-mode)`
@@ -70,7 +80,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<,` - Demote an object non-recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.demote)`
@@ -79,7 +91,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<<` - Demote an object recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.demote.nested)`
@@ -88,7 +102,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<C-Space>` - Switch the task under the cursor between a select few states
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-cycle)`
@@ -97,7 +113,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<CR>` - Hop to the destination of the link under the cursor
+
   </summary>
 
   - Default map: `<Plug>(neorg.esupports.hop.hop-link)`
@@ -106,7 +124,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>id` - Insert a link to a date at the given position.
+
   </summary>
 
   - Default map: `<Plug>(neorg.tempus.insert-date)`
@@ -116,7 +136,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>li` - Invert all items in a list. Unlike `<LocalLeader>lt`, inverting a list will respect mixed list items, instead of snapping all list types to a single one.
+
   </summary>
 
   - Default map: `<Plug>(neorg.pivot.list.invert)`
@@ -126,7 +148,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>lt` - Toggle a list from ordered <-> unordered
+
   </summary>
 
   - Default map: `<Plug>(neorg.pivot.list.toggle)`
@@ -136,7 +160,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>ta` - Mark the task under the cursor as "ambiguous"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-ambiguous)`
@@ -146,7 +172,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>tc` - Mark the task under the cursor as "cancelled"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-cancelled)`
@@ -156,7 +184,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>td` - Mark the task under the cursor as "done"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-done)`
@@ -166,7 +196,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>th` - Mark the task under the cursor as "on-hold"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-on-hold)`
@@ -176,7 +208,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>ti` - Mark the task under the cursor as "important"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-important)`
@@ -186,7 +220,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>tp` - Mark the task under the cursor as "pending"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-pending)`
@@ -196,7 +232,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>tr` - Mark the task under the cursor as "recurring"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-recurring)`
@@ -206,7 +244,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<LocalLeader>tu` - Mark the task under the cursor as "undone"
+
   </summary>
 
   - Default map: `<Plug>(neorg.qol.todo-items.todo.task-undone)`
@@ -216,7 +256,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<M-CR>` - Same as `<CR>`, except open the destination in a vertical split
+
   </summary>
 
   - Default map: `<Plug>(neorg.esupports.hop.hop-link.vsplit)`
@@ -225,7 +267,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `>.` - Promote an object non-recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.promote)`
@@ -234,7 +278,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `>>` - Promote an object recursively.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.promote.nested)`
@@ -245,7 +291,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `<` - Demote objects in range.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.demote.range)`
@@ -254,7 +302,9 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 - <details>
   <summary>
+
   #### `>` - Promote objects in range.
+
   </summary>
 
   - Default map: `<Plug>(neorg.promo.promote.range)`
