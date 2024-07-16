@@ -9,14 +9,14 @@ A comprehensive list of all keys available in Neorg.
 
 To find out how to rebind the available keys consult the [`core.keybinds`](https://github.com/nvim-neorg/neorg/wiki/User-Keybinds) wiki entry.
 
-## Preset `neorg` / All Files
+## Preset `neorg` // All Files
 
 ### Normal Mode
 
 <details>
 <summary>
 
-#### `<LocalLeader>nn` - Create a new `.norg` file to take notes in
+#### `<LocalLeader>nn` - create a new `.norg` file to take notes in
 
 </summary>
 
@@ -25,14 +25,14 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </details>
 
-## Preset `neorg` / Norg Only
+## Preset `neorg` // Norg Only
 
 ### Insert Mode
 
 <details>
 <summary>
 
-#### `<C-d>` - Demote an object recursively
+#### `<C-d>` - demote an object recursively
 
 </summary>
 
@@ -43,7 +43,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<C-t>` - Promote an object recursively
+#### `<C-t>` - promote an object recursively
 
 </summary>
 
@@ -54,7 +54,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<M-CR>` - Create an iteration of e.g. a list item
+#### `<M-CR>` - create an iteration of e.g. a list item
 
 </summary>
 
@@ -65,7 +65,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<M-d>` - Insert a link to a date at the current cursor position
+#### `<M-d>` - insert a link to a date at the current cursor position
 
 </summary>
 
@@ -79,7 +79,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<,` - Demote an object non-recursively
+#### `<,` - demote an object non-recursively
 
 </summary>
 
@@ -90,7 +90,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<<` - Demote an object recursively
+#### `<<` - demote an object recursively
 
 </summary>
 
@@ -101,7 +101,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<C-Space>` - Switch the task under the cursor between a select few states
+#### `<C-Space>` - switch the task under the cursor between a select few states
 
 </summary>
 
@@ -112,7 +112,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<CR>` - Hop to the destination of the link under the cursor
+#### `<CR>` - hop to the destination of the link under the cursor
 
 </summary>
 
@@ -123,7 +123,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<LocalLeader>id` - Insert a link to a date at the given position
+#### `<LocalLeader>id` - insert a link to a date at the given position
 
 </summary>
 
@@ -135,7 +135,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
-#### `<LocalLeader>li` - Invert all items in a list
+#### `<LocalLeader>li` - invert all items in a list
 
 </summary>
 
@@ -149,7 +149,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>lt` - Toggle a list from ordered <-> unordered
+#### `<LocalLeader>lt` - toggle a list from ordered <-> unordered
 
 </summary>
 
@@ -161,7 +161,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>ta` - Mark the task under the cursor as "ambiguous"
+#### `<LocalLeader>ta` - mark the task under the cursor as "ambiguous"
 
 </summary>
 
@@ -173,7 +173,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>tc` - Mark the task under the cursor as "cancelled"
+#### `<LocalLeader>tc` - mark the task under the cursor as "cancelled"
 
 </summary>
 
@@ -185,7 +185,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>td` - Mark the task under the cursor as "done"
+#### `<LocalLeader>td` - mark the task under the cursor as "done"
 
 </summary>
 
@@ -197,7 +197,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>th` - Mark the task under the cursor as "on-hold"
+#### `<LocalLeader>th` - mark the task under the cursor as "on-hold"
 
 </summary>
 
@@ -209,7 +209,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>ti` - Mark the task under the cursor as "important"
+#### `<LocalLeader>ti` - mark the task under the cursor as "important"
 
 </summary>
 
@@ -221,7 +221,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>tp` - Mark the task under the cursor as "pending"
+#### `<LocalLeader>tp` - mark the task under the cursor as "pending"
 
 </summary>
 
@@ -233,7 +233,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>tr` - Mark the task under the cursor as "recurring"
+#### `<LocalLeader>tr` - mark the task under the cursor as "recurring"
 
 </summary>
 
@@ -245,7 +245,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<LocalLeader>tu` - Mark the task under the cursor as "undone"
+#### `<LocalLeader>tu` - mark the task under the cursor as "undone"
 
 </summary>
 
@@ -257,7 +257,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<M-CR>` - Same as `<CR>`, except open the destination in a vertical split
+#### `<M-CR>` - same as `<CR>`, except open the destination in a vertical split
 
 </summary>
 
@@ -268,7 +268,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `>.` - Promote an object non-recursively
+#### `>.` - promote an object non-recursively
 
 </summary>
 
@@ -279,7 +279,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `>>` - Promote an object recursively
+#### `>>` - promote an object recursively
 
 </summary>
 
@@ -292,7 +292,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `<` - Demote objects in range
+#### `<` - demote objects in range
 
 </summary>
 
@@ -303,7 +303,7 @@ items, instead of snapping all list types to a single one.
 <details>
 <summary>
 
-#### `>` - Promote objects in range
+#### `>` - promote objects in range
 
 </summary>
 
