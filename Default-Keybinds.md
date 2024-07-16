@@ -22,8 +22,8 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.dirman.new-note)`
-- Mnemonic: `N`ew `N`ote
+- Maps to: `<Plug>(neorg.dirman.new-note)`
+- Mnemonic: <code><strong>n</strong>ew <strong>n</strong>ote</code>
 
 </details>
 
@@ -38,7 +38,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.demote)`
+- Maps to: `<Plug>(neorg.promo.demote)`
 
 </details>
 
@@ -49,7 +49,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.promote)`
+- Maps to: `<Plug>(neorg.promo.promote)`
 
 </details>
 
@@ -60,7 +60,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.itero.next-iteration)`
+- Maps to: `<Plug>(neorg.itero.next-iteration)`
 
 </details>
 
@@ -71,8 +71,8 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.tempus.insert-date-insert-mode)`
-- Mnemonic: `D`ate
+- Maps to: `<Plug>(neorg.tempus.insert-date-insert-mode)`
+- Mnemonic: <code><strong>d</strong>ate</code>
 
 </details>
 
@@ -85,7 +85,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.demote)`
+- Maps to: `<Plug>(neorg.promo.demote)`
 
 </details>
 
@@ -96,7 +96,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.demote.nested)`
+- Maps to: `<Plug>(neorg.promo.demote.nested)`
 
 </details>
 
@@ -107,7 +107,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-cycle)`
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-cycle)`
 
 </details>
 
@@ -118,7 +118,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.esupports.hop.hop-link)`
+- Maps to: `<Plug>(neorg.esupports.hop.hop-link)`
 
 </details>
 
@@ -129,8 +129,8 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Default map: `<Plug>(neorg.tempus.insert-date)`
-- Mnemonic: `I`nsert `D`ate
+- Maps to: `<Plug>(neorg.tempus.insert-date)`
+- Mnemonic: <code><strong>i</strong>nsert <strong>d</strong>ate</code>
 
 </details>
 
@@ -143,8 +143,8 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 Unlike `<LocalLeader>lt`, inverting a list will respect mixed list
 items, instead of snapping all list types to a single one.
-- Default map: `<Plug>(neorg.pivot.list.invert)`
-- Mnemonic: `L`ist `I`nvert
+- Maps to: `<Plug>(neorg.pivot.list.invert)`
+- Mnemonic: <code><strong>l</strong>ist <strong>i</strong>nvert</code>
 
 </details>
 
@@ -155,8 +155,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.pivot.list.toggle)`
-- Mnemonic: `L`ist `T`oggle
+- Maps to: `<Plug>(neorg.pivot.list.toggle)`
+- Mnemonic: <code><strong>l</strong>ist <strong>t</strong>oggle</code>
 
 </details>
 
@@ -167,8 +167,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-ambiguous)`
-- Mnemonic: mark `T`ask as ambiguous
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-ambiguous)`
+- Mnemonic: <code>mark <strong>t</strong>ask as ambiguous</code>
 
 </details>
 
@@ -179,8 +179,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-cancelled)`
-- Mnemonic: mark `T`ask as `C`ancelled
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-cancelled)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>c</strong>ancelled</code>
 
 </details>
 
@@ -191,8 +191,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-done)`
-- Mnemonic: mark `T`ask as `D`one
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-done)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>d</strong>one</code>
 
 </details>
 
@@ -203,8 +203,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-on-hold)`
-- Mnemonic: mark `T`ask as on `H`old
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-on-hold)`
+- Mnemonic: <code>mark <strong>t</strong>ask as on <strong>h</strong>old</code>
 
 </details>
 
@@ -215,8 +215,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-important)`
-- Mnemonic: mark `T`ask as `I`mportant
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-important)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>i</strong>mportant</code>
 
 </details>
 
@@ -227,8 +227,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-pending)`
-- Mnemonic: mark `T`ask as `P`ending
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-pending)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>p</strong>ending</code>
 
 </details>
 
@@ -239,8 +239,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-recurring)`
-- Mnemonic: mark `T`ask as `R`ecurring
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-recurring)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>r</strong>ecurring</code>
 
 </details>
 
@@ -251,8 +251,8 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.qol.todo-items.todo.task-undone)`
-- Mnemonic: mark `T`ask as `U`ndone
+- Maps to: `<Plug>(neorg.qol.todo-items.todo.task-undone)`
+- Mnemonic: <code>mark <strong>t</strong>ask as <strong>u</strong>ndone</code>
 
 </details>
 
@@ -263,7 +263,7 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.esupports.hop.hop-link.vsplit)`
+- Maps to: `<Plug>(neorg.esupports.hop.hop-link.vsplit)`
 
 </details>
 
@@ -274,7 +274,7 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.promote)`
+- Maps to: `<Plug>(neorg.promo.promote)`
 
 </details>
 
@@ -285,7 +285,7 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.promote.nested)`
+- Maps to: `<Plug>(neorg.promo.promote.nested)`
 
 </details>
 
@@ -298,7 +298,7 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.demote.range)`
+- Maps to: `<Plug>(neorg.promo.demote.range)`
 
 </details>
 
@@ -309,7 +309,7 @@ items, instead of snapping all list types to a single one.
 
 </summary>
 
-- Default map: `<Plug>(neorg.promo.promote.range)`
+- Maps to: `<Plug>(neorg.promo.promote.range)`
 
 </details>
 
