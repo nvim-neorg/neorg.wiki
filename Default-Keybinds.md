@@ -69,7 +69,7 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 
 </summary>
 
-- Maps to: `<Plug>(neorg.tempus.insert-date-insert-mode)`
+- Maps to: `<Plug>(neorg.tempus.insert-date.insert-mode)`
 - Mnemonic: <code><strong>d</strong>ate</code>
 
 </details>
