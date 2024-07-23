@@ -123,6 +123,18 @@ To find out how to rebind the available keys consult the [`core.keybinds`](https
 <details>
 <summary>
 
+#### `<LocalLeader>cm` - magnifies a code block to a separate buffer.
+
+</summary>
+
+- Maps to: `<Plug>(neorg.looking-glass.magnify-code-block)`
+- Mnemonic: <code><strong>c</strong>ode <strong>m</strong>agnify</code>
+
+</details>
+
+<details>
+<summary>
+
 #### `<LocalLeader>id` - insert a link to a date at the given position
 
 </summary>
