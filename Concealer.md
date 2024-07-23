@@ -1617,6 +1617,17 @@ make it look like this module isn't working.
     
     * <details>
       
+      <summary><h6><code>clear</h6></code> (function)</summary>
+      
+      <br>
+      
+      ```lua
+      module.public.icon_removers.quote
+      ```
+      
+      </details>
+    * <details>
+      
       <summary><h6><code>highlights</h6></code> (list)</summary>
       
       <br>
@@ -1726,7 +1737,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote1_prefix"
+        "quote1"
         ```
         
         </details>
@@ -1737,7 +1748,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote2_prefix"
+        "quote2"
         ```
         
         </details>
@@ -1748,7 +1759,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote3_prefix"
+        "quote3"
         ```
         
         </details>
@@ -1759,7 +1770,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote4_prefix"
+        "quote4"
         ```
         
         </details>
@@ -1770,7 +1781,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote5_prefix"
+        "quote5"
         ```
         
         </details>
@@ -1781,7 +1792,7 @@ make it look like this module isn't working.
         <br>
         
         ```lua
-        "quote6_prefix"
+        "quote6"
         ```
         
         </details>
@@ -1795,7 +1806,7 @@ make it look like this module isn't working.
       <br>
       
       ```lua
-      module.public.icon_renderers.multilevel_copied
+      module.public.icon_renderers.quote_concealed
       ```
       
       </details>
