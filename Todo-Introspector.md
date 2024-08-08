@@ -2,9 +2,9 @@
 
 # `core.todo-introspector`
 
-### Displays how many subtasks are done in a task
+### See Your Progress at a Glance
 
-
+The introspector module displays progress for nested tasks.
 
 
 
@@ -13,8 +13,8 @@
 # Overview
 
 
-When a todo list item has a list of subtasks this module enables virtual text in the top level item and displays the
-progress of the subtasks. By default it displays in the format of [completed/total] (progress%).
+When an item with a TODO status has children with their own TODOs this module enables virtual text in the top level item and displays the
+progress of the subtasks. By default it displays in the format of `[completed/total] (progress%)`.
 
 # Configuration
 
