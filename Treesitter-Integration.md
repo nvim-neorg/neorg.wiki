@@ -240,3 +240,4 @@
 - [`core.syntax`](https://github.com/nvim-neorg/neorg/wiki/Syntax) - Handles interaction for syntax files for code blocks.
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling) - An Advanced Code Block Exporter.
 - [`core.text-objects`](https://github.com/nvim-neorg/neorg/wiki/Norg-Text-Objects) - A Neorg module for moving and selecting elements of the document.
+- [`core.todo-introspector`](https://github.com/nvim-neorg/neorg/wiki/Todo-Introspector) - Module for displaying progress of completed subtasks in the virtual line.

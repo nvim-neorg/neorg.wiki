@@ -50,6 +50,7 @@
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling)
 - [`core.tempus`](https://github.com/nvim-neorg/neorg/wiki/Tempus)
 - [`core.text-objects`](https://github.com/nvim-neorg/neorg/wiki/Norg-Text-Objects)
+- [`core.todo-introspector`](https://github.com/nvim-neorg/neorg/wiki/Todo-Introspector)
 - [`core.ui`](https://github.com/nvim-neorg/neorg/wiki/Core-UI)
 - [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar)
 

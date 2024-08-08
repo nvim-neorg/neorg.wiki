@@ -56,6 +56,7 @@ Neorg comes with some default modules that will be automatically loaded if you r
 - [`core.qol.toc`](https://github.com/nvim-neorg/neorg/wiki/TOC) - Generates a table of contents for a given Norg buffer.
 - [`core.qol.todo_items`](https://github.com/nvim-neorg/neorg/wiki/Todo-Items) - Module for implementing todo lists.
 - [`core.tangle`](https://github.com/nvim-neorg/neorg/wiki/Tangling) - An Advanced Code Block Exporter.
+- [`core.todo-introspector`](https://github.com/nvim-neorg/neorg/wiki/Todo-Introspector) - Module for displaying progress of completed subtasks in the virtual line.
 - [`core.ui.calendar`](https://github.com/nvim-neorg/neorg/wiki/Calendar) - Opens an interactive calendar for date-related tasks.
 
 # Other Modules
