@@ -310,6 +310,52 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
     </details>
   * <details>
     
+    <summary><h6><code>macro_tag_end</h6></code> (table)</summary>
+    
+    <div>
+    
+    `=end` tags should always be indented as far as the beginning `=` ranged tag.
+    
+    </div>
+    
+    
+    * <details>
+      
+      <summary><h6><code>indent</h6></code> (number)</summary>
+      
+      <br>
+      
+      ```lua
+      0
+      ```
+      
+      </details>
+    * <details>
+      
+      <summary><h6><code>modifiers</h6></code> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "ranged-tag-end"
+        ```
+        
+        </details>
+      
+      
+      </details>
+    
+    
+    </details>
+  * <details>
+    
     <summary><h6><code>paragraph_segment</h6></code> (table)</summary>
     
     <div>
@@ -367,9 +413,13 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
     </details>
   * <details>
     
-    <summary><h6><code>ranged_tag</h6></code> (table)</summary>
+    <summary><h6><code>ranged_tag_end</h6></code> (table)</summary>
     
-    <br>
+    <div>
+    
+    `|end` tags should always be indented as far as the beginning `|` ranged tag.
+    
+    </div>
     
     
     * <details>
@@ -397,7 +447,7 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
         <br>
         
         ```lua
-        "under-headings"
+        "ranged-tag-end"
         ```
         
         </details>
@@ -409,7 +459,7 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
     </details>
   * <details>
     
-    <summary><h6><code>ranged_tag_content</h6></code> (table)</summary>
+    <summary><h6><code>ranged_verbatim_tag_content</h6></code> (table)</summary>
     
     <div>
     
@@ -434,7 +484,7 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
     </details>
   * <details>
     
-    <summary><h6><code>ranged_tag_end</h6></code> (table)</summary>
+    <summary><h6><code>ranged_verbatim_tag_end</h6></code> (table)</summary>
     
     <div>
     
@@ -445,13 +495,34 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
     
     * <details>
       
-      <summary><h6><code>indent</h6></code> (function)</summary>
+      <summary><h6><code>indent</h6></code> (number)</summary>
       
       <br>
       
       ```lua
-      function(_, node)
+      0
       ```
+      
+      </details>
+    * <details>
+      
+      <summary><h6><code>modifiers</h6></code> (list)</summary>
+      
+      <br>
+      
+      
+      * <details>
+        
+        <summary> (string)</summary>
+        
+        <br>
+        
+        ```lua
+        "ranged-tag-end"
+        ```
+        
+        </details>
+      
       
       </details>
     
@@ -504,6 +575,21 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
   </div>
   
   
+  * <details>
+    
+    <summary><h6><code>ranged-tag-end</h6></code> (function)</summary>
+    
+    <div>
+    
+    For any ranged tag end that should always be indented as far as the beginning of the ranged tag
+    
+    </div>
+    
+    ```lua
+    function(_, node)
+    ```
+    
+    </details>
   * <details>
     
     <summary><h6><code>under-headings</h6></code> (function)</summary>
