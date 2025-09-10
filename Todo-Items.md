@@ -288,6 +288,33 @@ Parent items of the same type and children items of the same type are update acc
   
   </details>
 
+* <details open>
+  
+  <summary><h6><code>update_todo_parents</h6></code> (boolean)</summary>
+  
+  <div>
+  
+  Automatically update the parent todo state when a child node is updated.
+  
+  eg:
+  ```norg
+  - ( ) parent
+  -- ( ) child
+  ```
+  Marking `-- ( ) child` as done (with a keybind) will result in:
+  ```norg
+  - (-) parent
+  -- (x) child
+  ```
+  
+  </div>
+  
+  ```lua
+  true
+  ```
+  
+  </details>
+
 
 # Dependencies
 
