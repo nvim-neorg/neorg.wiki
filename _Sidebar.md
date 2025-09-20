@@ -23,6 +23,7 @@
 - [`core.esupports.indent`](https://github.com/nvim-neorg/neorg/wiki/Indent)
 - [`core.esupports.metagen`](https://github.com/nvim-neorg/neorg/wiki/Metagen)
 - [`core.export`](https://github.com/nvim-neorg/neorg/wiki/Exporting-Files)
+- [`core.export.html`](https://github.com/nvim-neorg/neorg/wiki/HTML-Export)
 - [`core.export.markdown`](https://github.com/nvim-neorg/neorg/wiki/Markdown-Export)
 - [`core.fs`](https://github.com/nvim-neorg/neorg/wiki/Filesystem)
 - [`core.highlights`](https://github.com/nvim-neorg/neorg/wiki/Core-Highlights)
