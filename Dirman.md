@@ -179,4 +179,5 @@ mapping them):
 # Required By
 
 - [`core.completion`](https://github.com/nvim-neorg/neorg/wiki/Completion) - A wrapper to interface with several different completion engines.
+- [`core.export.html`](https://github.com/nvim-neorg/neorg/wiki/HTML-Export) - Interface for `core.export` to allow exporting to HTML.
 - [`core.journal`](https://github.com/nvim-neorg/neorg/wiki/Journal) - Easily track a journal within Neorg.

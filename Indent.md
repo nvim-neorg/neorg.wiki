@@ -551,7 +551,7 @@ and heading2 have an indentation level of 4, heading2 will not be indented an ad
       <br>
       
       ```lua
-      function(buf, _, line)
+      function(buf, _, line, _, _)
       ```
       
       </details>
