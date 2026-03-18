@@ -2269,6 +2269,25 @@ make it look like this module isn't working.
   
   </details>
 
+* <details open>
+  
+  <summary><h6><code>ordered_icons</h6></code> (nil)</summary>
+  
+  <div>
+  
+  Provide custom ordered icons for ordered lists.
+  - keys are a string matched against the first character of the values in `icons.ordered.icons`
+  - value are either a list of string icons to use (one for each index), or a function that
+  takes the index and returns the string value
+  
+  </div>
+  
+  ```lua
+  ordered_icon_table
+  ```
+  
+  </details>
+
 
 # Dependencies
 
